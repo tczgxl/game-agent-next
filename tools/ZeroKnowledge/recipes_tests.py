@@ -14,7 +14,15 @@ SCAN = "\n".join([SIGNAL, NEED, BEAT, DONE])
 class RecipeTests(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
-        cls.items = json.loads((PACK / "field-guide.json").read_text(encoding="utf-8-sig"))["items"]
+        catalog = PACK / "field-guide.json"
+        if catalog.is_file():
+            cls.items = json.loads(catalog.read_text(encoding="utf-8-sig"))["items"]
+        else:
+            # Use the published recipes as the ID vocabulary on a clean checkout.
+            # A local catalogue additionally validates every ID and product name.
+            rows = json.loads((PACK / "recipes.json").read_text(encoding="utf-8-sig"))["entries"]
+            cls.items = {n["item"]: {"name": n["item"]} for row in rows for n in row["needs"]}
+            cls.items.update({row["id"]: {"name": row["name"]} for row in rows})
         cls.entries = read_entries(cls.items, (HERE / "recipes.txt").read_text(encoding="utf-8-sig"))
 
     def test_published(self):

@@ -12,7 +12,10 @@ class StoryTests(unittest.TestCase):
             return json.loads((story.PACK / name).read_text(encoding="utf-8-sig"))
         cls.pack = read("story.json")
         cls.entries = {q["id"]: q for q in cls.pack["entries"]}
-        cls.items = read("field-guide.json")["items"]
+        if (story.PACK / "field-guide.json").is_file():
+            cls.items = read("field-guide.json")["items"]
+        else:
+            cls.items = None
 
     def test_structure(self):
         self.assertEqual(self.pack["version"], "1.5.2")
@@ -26,7 +29,9 @@ class StoryTests(unittest.TestCase):
                 self.assertTrue(q["source"] and q["name"] and q["condition"])
                 self.assertEqual(len(set(n["item"] for n in q["needs"])), len(q["needs"]))
                 for n in q["needs"]:
-                    self.assertIn(n["item"], self.items)
+                    self.assertRegex(n["item"], r"^[a-z0-9_]+$")
+                    if self.items is not None:
+                        self.assertIn(n["item"], self.items)
                     self.assertIsInstance(n["count"], int)
                     self.assertGreaterEqual(n["count"], 0)
                     self.assertTrue(n["note"])
@@ -58,7 +63,8 @@ class StoryTests(unittest.TestCase):
                              gps)
             self.assertEqual(len([q for q in ids if q["id"] == "zakov_outpost"]), 1)
 
-    @unittest.skipUnless(story.VM.exists(), "未安装本机 VM，仅检查已生成数据")
+    @unittest.skipUnless(story.VM.is_dir() and (story.PACK / "field-guide.json").is_file(),
+                         "重建对照需要本机 VM 和生成的物品索引")
     def test_reproducible(self):
         self.assertEqual(self.pack, story.compile_story(story.VM))
 
