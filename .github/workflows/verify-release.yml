@@ -1,0 +1,60 @@
+name: Check public Windows download
+on:
+  workflow_dispatch:
+    inputs:
+      version:
+        description: Published version without the leading v
+        required: true
+        type: string
+      sha256:
+        description: ZIP SHA-256 from the successful Windows build
+        required: true
+        type: string
+
+# Exercise the exact path used by a signed-out player. No checkout, secrets or GH_TOKEN.
+permissions: {}
+jobs:
+  verify:
+    if: github.ref == 'refs/heads/main'
+    runs-on: windows-2025
+    timeout-minutes: 8
+    steps:
+      - name: Download public assets, check both hashes, extract and run offline
+        shell: pwsh
+        env:
+          VERSION: ${{ inputs.version }}
+          EXPECTED: ${{ inputs.sha256 }}
+        run: |
+          $ErrorActionPreference = 'Stop'
+          if ($env:VERSION -cnotmatch '\A[0-9]+\.[0-9]+\.[0-9]+(-[A-Za-z0-9.-]+)?\z' -or
+              $env:EXPECTED -notmatch '\A[0-9a-f]{64}\z') { throw 'Invalid version or digest' }
+          $folder = "GameAgentNext-$env:VERSION-win-x64"
+          $zip = "$folder.zip"
+          $url = "https://github.com/$env:GITHUB_REPOSITORY/releases/download/v$env:VERSION/$zip"
+          foreach ($suffix in @('.sha256','')) {
+            curl.exe -q --fail --location --proto '=https' --proto-redir '=https' --silent --show-error --retry 2 --max-time 120 --output "$zip$suffix" "$url$suffix"
+            if ($LASTEXITCODE -ne 0) { throw 'Anonymous download failed' }
+          }
+          $hash = (Get-FileHash $zip -Algorithm SHA256).Hash.ToLowerInvariant()
+          if ($hash -ne $env:EXPECTED -or (Get-Content "$zip.sha256" -Raw).Trim() -ne "$hash  $zip") {
+            throw 'Archive does not match both the build and the public checksum'
+          }
+          Write-Output "Anonymous download OK. $((Get-Item $zip).Length) bytes. SHA-256 $hash"
+          Expand-Archive -LiteralPath $zip -DestinationPath 'unpacked'
+          $app = Join-Path (Resolve-Path 'unpacked').Path $folder
+          foreach ($file in @('GameAgent.Next.exe','coreclr.dll','使用说明.txt','docs/install.md','docs/接入新游戏.md',
+            'tools/StateDemo/server.py','tools/ZeroKnowledge/bootstrap.py','tools/LeagueSummary/bridge.cjs')) {
+            if (-not (Test-Path -LiteralPath (Join-Path $app $file) -PathType Leaf)) { throw "Missing $file" }
+          }
+          $private = Get-ChildItem -LiteralPath $app -File -Recurse -Force | Where-Object {
+            $_.Name -in @('items.json','field-guide.json','items.script','game-center.v1.json','mods_enabled.json','.env') -or
+            $_.Extension -in @('.sav','.db','.pem','.key','.log','.gguf')
+          }
+          if ($private) { throw 'Unexpected local data in ZIP' }
+          Write-Output 'Extracted app, runtime, documentation and optional tools OK'
+          $report = Join-Path $env:RUNNER_TEMP 'offline-center'
+          & "$app/GameAgent.Next.exe" --offline --self-test $report --center-test | Out-Host
+          if ($LASTEXITCODE -ne 0 -or (Get-Content "$report/checks.log" -Tail 1) -ne 'PASS') {
+            throw 'Extracted app did not pass its offline self-test'
+          }
+          Get-Content "$report/checks.log" | Select-String '^PASS'
