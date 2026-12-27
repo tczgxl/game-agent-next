@@ -2,6 +2,7 @@
 $releaseVersion = '0.8.3-center.1'
 $releaseDocuments = @(
     'LICENSE','NOTICE','THIRD-PARTY.md','README.md','CONTRIBUTING.md','CHANGELOG.md',
+    '使用说明.txt','docs/接入新游戏.md',
     'docs/architecture.md','docs/companion.md','docs/agent-research.md','docs/tasks.md','docs/community-test.md','docs/evaluation.md','docs/guides.md','docs/player-feedback.txt',
     'docs/install.md','docs/models.md','docs/presentation-bench.md','docs/replay.md','docs/tracking.md','docs/游戏管理中心.md',
     'docs/images/editor.png','docs/images/tracking.png','docs/measurements/desktop-check.txt',
@@ -28,7 +29,8 @@ $releaseLocalOnly = @(
     "$zeroPackRoot/items.json","$zeroPackRoot/field-guide.json",
     'tools/ZeroBridge/XunjiPickup/items.script'
 )
-$releaseSourceTools = @(
+$releasePortableTools = @(
+    'tools/StateDemo/server.py',
     'tools/ZeroBridge/README.md','tools/ZeroBridge/Inventory.md','tools/ZeroBridge/Pickup.md',
     'tools/ZeroBridge/XunjiState/icon.png','tools/ZeroBridge/XunjiState/init.script','tools/ZeroBridge/XunjiState/meta.ini',
     'tools/ZeroBridge/XunjiInventory/icon.png','tools/ZeroBridge/XunjiInventory/init.script','tools/ZeroBridge/XunjiInventory/meta.ini',
@@ -39,8 +41,10 @@ $releaseSourceTools = @(
     'tools/ZeroKnowledge/recipes.md','tools/ZeroKnowledge/recipes.py','tools/ZeroKnowledge/recipes.txt',
     'tools/ZeroKnowledge/recipes_tests.py','tools/ZeroKnowledge/report.py','tools/ZeroKnowledge/pickup_preview.py',
     'tools/ZeroKnowledge/story.md','tools/ZeroKnowledge/story.py','tools/ZeroKnowledge/story_tests.py',
-    'tools/ZeroReplay/Program.cs','tools/ZeroReplay/ZeroReplay.csproj',
     'tools/LeagueSummary/README.md','tools/LeagueSummary/bridge.cjs'
+)
+$releaseSourceTools = $releasePortableTools + @(
+    'tools/ZeroReplay/Program.cs','tools/ZeroReplay/ZeroReplay.csproj'
 )
 
 function Assert-GameAgentRegularFile {

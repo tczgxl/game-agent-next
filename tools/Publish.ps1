@@ -20,7 +20,8 @@ try {
     $archive = "$dest.zip"
     $check = Join-Path $out 'package-smoke'
     Assert-GameAgentNewOutput @($dest, $archive, "$archive.sha256", $check)
-    $documents = @(Get-GameAgentDocuments $root) + $releaseGuideLicense
+    foreach ($inputPath in $releasePortableTools) { Assert-GameAgentRegularFile $root $inputPath }
+    $documents = @(Get-GameAgentDocuments $root) + $releaseGuideLicense + $releasePortableTools
     foreach ($path in $releaseNotices + @($releaseGuideLicense,'tools/Collect-Notices.ps1')) {
         Assert-GameAgentRegularFile $root $path
     }
@@ -56,6 +57,11 @@ try {
     & "$dest/GameAgent.Next.exe" --self-test $check | Out-Host
     if ($LASTEXITCODE -ne 0 -or (Get-Content -LiteralPath "$check/checks.log" -Tail 1) -ne 'PASS') {
         throw "Self test failed. See $check."
+    }
+    $centerCheck = Join-Path $check 'game-center'
+    & "$dest/GameAgent.Next.exe" --self-test $centerCheck --center-test --offline | Out-Host
+    if ($LASTEXITCODE -ne 0 -or (Get-Content -LiteralPath "$centerCheck/checks.log" -Tail 1) -ne 'PASS') {
+        throw "Offline game center check failed. See $centerCheck."
     }
     $generated = foreach ($file in @('outer-wilds.zh-CN.gamepack','example.gamepack')) {
         Assert-GameAgentRegularFile $out "package-smoke/$file"

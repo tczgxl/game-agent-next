@@ -23,7 +23,8 @@ public partial class MainWindow
                 foreach(var item in Elements<T>(c))yield return item;
             }
         }
-        Check(testing && forceOffline && ZeroLibrary.Value is {CardCount:15,ItemCount:270},"pack not available");
+        Check(testing && forceOffline && ZeroLibrary.Value is {CardCount:15,ItemCount:0 or 270},"pack not available");
+        bool guidesOnly=ZeroLibrary.Value!.ItemCount==0;
         var id=GameCenterStore.Zero;
         gameCenter.Save(id,GamePolicy.Defaults(id));
         for(int n=0;n<4;n++)
@@ -49,7 +50,13 @@ public partial class MainWindow
                 Check(new GameCenterStore(dataRoot).For("ZERO Sievert") is {Feed:GameFeed.Loopback,Port:40201},"port not saved");
             }
         }
-        NewGameChat("ZERO Sievert");
+        OpenCenter(id,0);
+        await Dispatcher.Yield(DispatcherPriority.ApplicationIdle);
+        var trial=Elements<Button>(ExtraHost).Single(x=>x.Content as string=="新手怎么撤离？");
+        trial.RaiseEvent(new RoutedEventArgs(Button.ClickEvent));
+        await Dispatcher.Yield(DispatcherPriority.ApplicationIdle);
+        Check(Home.IsVisible && IsZero && ReplyText.Text.Contains("绿色圆圈") && Evidence.Text.StartsWith("游戏包"),"guide trial");
+        log("PASS • one-click offline extraction guide");
         Check(IsZero && CenterAnswer("绷带一格能放几个？")==null && CenterAnswer("绷带能卖吗？")!=null,"independent skill gate");
         Check(!Policy.External && !AllowRemoteImage && !MemoryAllowed && !CanReadFeed,"default privacy");
         SaveCenter(id,Policy with {Catalog=false, Guides=false});
@@ -61,11 +68,19 @@ public partial class MainWindow
         Check(!IsZero && CenterAnswer("绷带能卖吗？")==null,"demo isolation");
         log("PASS • tabs / persisted API port / separate skills / knowledge gates / privacy / hints / Demo isolation");
         NewGameChat(id);
-        Check(CenterAnswer("查攻略 实验室入口钥匙")?.Contains("bilibili.com")==true,"Bilibili source");
-        Check(CenterAnswer("利动人心技能有什么效果？")?.Contains("bilibili.com")==true,"Bilibili natural match");
-        Check(CenterAnswer("查攻略 智能手机")?.Contains("7000")==true,"table lookup");
-        Check(CenterAnswer("金手表价值多少")?.Contains("6800")==true,"extended catalog");
-        Check(CenterAnswer("仓库哪些能卖")?.Contains("只读跟随")==true,"no inventory grant");
+        if(guidesOnly)
+        {
+            Check(CenterAnswer("仓库哪些能卖")?.Contains("尚未生成物品索引")==true,"no local catalogue");
+            log("PASS • portable guide without item data");
+        }
+        else
+        {
+            Check(CenterAnswer("查攻略 实验室入口钥匙")?.Contains("bilibili.com")==true,"Bilibili source");
+            Check(CenterAnswer("利动人心技能有什么效果？")?.Contains("bilibili.com")==true,"Bilibili natural match");
+            Check(CenterAnswer("查攻略 智能手机")?.Contains("7000")==true,"table lookup");
+            Check(CenterAnswer("金手表价值多少")?.Contains("6800")==true,"extended catalog");
+            Check(CenterAnswer("仓库哪些能卖")?.Contains("只读跟随")==true,"no inventory grant");
+        }
         if(live)
         {
             using var process=Process.GetProcessesByName("ZERO Sievert").Single();
@@ -79,11 +94,13 @@ public partial class MainWindow
             tracking.Push(delivery.Image);UpdateView();
             log($"ZERO Sievert • {steamBuild ?? "unknown build"} • {delivery.Image.Width} × {delivery.Image.Height} • window connected");
         }
-        foreach(var (q,expected) in new (string,string)[]{
-            ("新手怎么撤离？","绿色"),("第一次玩，开局先做啥？","酒保"), ("绷带一格能放几个？","4 个"),
-            ("军用绷带最多能叠几个？","2 个"), ("EC 74 和 EC 74U 哪把好？","轻 0.2 kg"),
+        List<(string,string)> queries=[
+            ("新手怎么撤离？","绿色"),("第一次玩，开局先做啥？","酒保"),
             ("我附近最近的撤离点在哪边","不能确定"),("现在背包里还有多少绷带","没有读取本局"),
-            ("我现在血量多少？","没有可核对"), ("绷带能卖吗？","没有本局任务")})
+            ("我现在血量多少？","没有可核对"), ("绷带能卖吗？",guidesOnly?"尚未生成物品索引":"没有本局任务")];
+        if(!guidesOnly) queries.AddRange([("绷带一格能放几个？","4 个"),
+            ("军用绷带最多能叠几个？","2 个"), ("EC 74 和 EC 74U 哪把好？","轻 0.2 kg")]);
+        foreach(var (q,expected) in queries)
         {
             var elapsed=Stopwatch.StartNew();
             await Ask(q);

@@ -26,6 +26,8 @@ jobs:
           if ($LASTEXITCODE -ne 0) { exit 1 }
           python -B -X utf8 tools/ZeroKnowledge/recipes_tests.py
           if ($LASTEXITCODE -ne 0) { exit 1 }
+          python -B -X utf8 tools/StateDemo/server.py --self-test
+          if ($LASTEXITCODE -ne 0) { exit 1 }
           node tools/LeagueSummary/bridge.cjs --self-test
       - run: dotnet restore GameAgentNext.slnx -m:1
       - run: dotnet build GameAgentNext.slnx -c Release --no-restore -m:1

@@ -26,16 +26,16 @@ public sealed class ZeroPack
     private readonly Dictionary<string, string[]> names;
     private readonly Rule[] rules;
 
-    private ZeroPack(GuidePack guide, Catalog catalog, Routing routing, Dictionary<string, string> sources)
+    private ZeroPack(GuidePack guide, Catalog? catalog, Routing routing, Dictionary<string, string> sources)
     {
         cards = guide.Entries.ToDictionary(x => x.Id);
-        items = catalog.Items;
+        items = catalog is null ? [] : catalog.Items;
         evidence = sources;
         rules = routing.Guides;
         if (cards.Keys.Any(k => !sources.ContainsKey(k)) || rules.Length is 0 or > 128 ||
             rules.Any(r => r is null || !cards.ContainsKey(r.Id) || r.Match.Length == 0 ||
                 r.Match.Any(group => group.Length == 0 || group.Any(string.IsNullOrWhiteSpace))) ||
-            routing.Aliases.Keys.Any(k => !items.ContainsKey(k)) || items.Count is 0 or > 5000 ||
+            catalog != null && (routing.Aliases.Keys.Any(k => !items.ContainsKey(k)) || items.Count is 0 or > 5000) ||
             items.Values.Any(i => i is null || string.IsNullOrWhiteSpace(i.Name) || i.WeightKg < 0 ||
                 i.StackMax < 1 || i.BaseValue < 0 || i.Table == "weapon" && (i.BaseMagazine is null or <= 0 || i.CaliberId == null)))
             throw new InvalidDataException("物品、来源或问法不完整。");
@@ -88,11 +88,19 @@ public sealed class ZeroPack
             var guide = GuideFiles.Read(path);
             if (guide.Game != "ZERO Sievert" || guide.Id != k.GetProperty("id").GetString() ||
                 guide.Version != k.GetProperty("version").GetString()) return null;
-            var catalog = JsonSerializer.Deserialize<Catalog>(Sidecar("items.json"), Json);
+            // The portable distribution omits the local catalogue. An unreadable, broken
+            // or invalid entry is an error, never an invitation to bypass validation.
+            Catalog? catalog = null;
+            if (m.GetProperty("hashesLF").GetProperty("items.json").GetString() is not { Length: 64 } digest ||
+                !digest.All(char.IsAsciiHexDigit)) return null;
+            if (Directory.EnumerateFileSystemEntries(directory, "items.json").Any())
+            {
+                catalog = JsonSerializer.Deserialize<Catalog>(Sidecar("items.json"), Json);
+                if (catalog is not { GameId: Game, Build: Build, Profile: "vanilla" }) return null;
+            }
             var routing = JsonSerializer.Deserialize<Routing>(Sidecar("intents.json"), Json);
             var index = JsonSerializer.Deserialize<JsonElement>(Sidecar("sources.json"), Json);
-            if (catalog is not { GameId: Game, Build: Build, Profile: "vanilla" } || routing == null ||
-                index.GetProperty("gameId").GetString() != Game) return null;
+            if (routing == null || index.GetProperty("gameId").GetString() != Game) return null;
             Dictionary<string, string> sources = [];
             bool dataset = false;
             foreach (var s in index.GetProperty("sources").EnumerateArray())
@@ -175,6 +183,7 @@ public sealed class ZeroPack
 
     public string? Answer(string question, bool guides, bool catalog, bool keep, bool hints)
     {
+        if (items.Count == 0) catalog = keep = false;
         if (string.IsNullOrWhiteSpace(question) || question.Length > 256 || (!guides && !catalog && !keep)) return null;
         string q = Clean(question);
         int pos = q.IndexOf("vs", StringComparison.Ordinal);

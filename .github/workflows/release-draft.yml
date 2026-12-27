@@ -1,0 +1,46 @@
+name: Prepare Windows release draft
+on:
+  workflow_dispatch:
+    inputs:
+      build_run:
+        description: Successful Windows desktop run ID for the current main commit
+        type: string
+        required: true
+permissions:
+  actions: read
+  contents: write
+concurrency: windows-release-draft
+jobs:
+  prepare:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+      BUILD_RUN: ${{ inputs.build_run }}
+    steps:
+      - name: Check the build identity and download the verified artifact
+        shell: bash
+        run: |
+          set -euo pipefail
+          [[ "$BUILD_RUN" =~ ^[0-9]+$ ]]
+          gh api "repos/$GH_REPO/actions/runs/$BUILD_RUN" | jq -e --arg sha "$GITHUB_SHA" --arg repo "$GH_REPO" '
+            .head_sha == $sha and .head_repository.full_name == $repo and .head_branch == "main" and
+            .event == "push" and .path == ".github/workflows/windows.yml" and .conclusion == "success"'
+          gh run download "$BUILD_RUN" --name windows-x64-preview --dir assets
+      - name: Verify the ZIP and attach it to a new unpublished draft
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd assets
+          files=(GameAgentNext-*-win-x64.zip)
+          [[ ${#files[@]} -eq 1 ]]
+          zip="${files[0]}"
+          [[ "$zip" =~ ^GameAgentNext-([0-9]+\.[0-9]+\.[0-9]+(-[a-zA-Z0-9.-]+)?)-win-x64\.zip$ ]]
+          version="${BASH_REMATCH[1]}"
+          actual="$(sha256sum "$zip")"
+          [[ "$actual" == "$(tr -d '\r' < "$zip.sha256")" ]]
+          gh release create "v$version" "$zip" "$zip.sha256" --draft --prerelease \
+            --target "$GITHUB_SHA" --title "寻迹 $version · Windows x64 免安装预览版" \
+            --notes "Windows x64 · GameAgent.Next.exe · SHA-256 ${actual%% *}"

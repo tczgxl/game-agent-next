@@ -132,7 +132,7 @@ public partial class MainWindow
             return recentPickup is {} item && (DateTimeOffset.Now-item.When).TotalSeconds<30?
                 "获得时 "+item.When.ToString("HH:mm:ss")+" · +"+item.Added+"\n"+item.Row.Text:"暂未收到近期物品事件。";
         if (onScreen) return null;
-        if(zero && p.Vanilla && !wrongBuild && FieldBook.Value is { } db)
+        if(zero && p.Vanilla && !wrongBuild && ZeroLibrary.Value is {ItemCount:>0} && FieldBook.Value is { } db)
         {
             if(p.Guides && p.GuideSkill && Research(db).SearchAnswer(query) is string research) return research;
             if(p.Catalog && p.KeepSkill)
@@ -154,10 +154,14 @@ public partial class MainWindow
             var text=pack.Answer(query,p.Guides && p.GuideSkill && p.GuideId.Length==0,
                 p.Catalog && p.CatalogSkill,p.Catalog && p.KeepSkill,hint);
             if (!string.IsNullOrWhiteSpace(text)) return text;
-            if(p.Catalog && FieldBook.Value?.ItemAnswer(query,p.CatalogSkill,p.KeepSkill) is string indexed) return indexed;
-            if(p.KeepSkill && Regex.IsMatch(query,"哪些.*卖|清仓|卖什么|去留清单") && lastStock==null)
+            if(pack.ItemCount==0 && p.GuideId.Length==0 && p.Catalog &&
+                (p.KeepSkill && Regex.IsMatch(query,"能卖|要留|哪些.*卖|清仓|卖什么|去留清单") ||
+                 p.CatalogSkill && Regex.IsMatch(query,"堆叠|一格|基础价值|后坐力|哪把好|有哪些枪")))
+                return "本机尚未生成物品索引，无法判断物品属性或去留。请查看「游戏管理中心 → 零希沃特 → 库存与任务」中的生成步骤。";
+            if(pack.ItemCount>0 && p.Catalog && FieldBook.Value?.ItemAnswer(query,p.CatalogSkill,p.KeepSkill) is string indexed) return indexed;
+            if(pack.ItemCount>0 && p.Catalog && p.KeepSkill && Regex.IsMatch(query,"哪些.*卖|清仓|卖什么|去留清单") && lastStock==null)
                 return "请先到「游戏管理中心 → 零希沃特 → 库存与任务」选择只读跟随存档，再问哪些能卖。";
-            if (p.Guides && p.GuideSkill && p.GuideId.Length==0 && FieldBook.Value is { } currentBook &&
+            if (pack.ItemCount>0 && p.Guides && p.GuideSkill && p.GuideId.Length==0 && FieldBook.Value is { } currentBook &&
                 Research(currentBook).MatchCard(query,hint) is string guideText) return guideText;
         }
         if (zero && (!p.Vanilla || wrongBuild) && p.GuideId.Length==0 &&

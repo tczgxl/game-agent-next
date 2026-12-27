@@ -24,7 +24,9 @@ foreach ($pack in $framework.Value.downloadDependencies) {
 }
 
 $out = [System.IO.Directory]::CreateDirectory($ExecutionContext.SessionState.Path.GetUnresolvedProviderPathFromPSPath($Destination)).FullName
-Copy-Item -LiteralPath (Join-Path $repo 'THIRD-PARTY.md') -Destination $out -Force
+# The second copy lives one level deeper than the root notice.
+$notice = Get-Content -LiteralPath (Join-Path $repo 'THIRD-PARTY.md') -Encoding UTF8 -Raw
+$notice.Replace('](packs/', '](../packs/') | Set-Content -LiteralPath (Join-Path $out 'THIRD-PARTY.md') -Encoding utf8 -NoNewline
 Copy-Item -LiteralPath (Join-Path $repo 'LICENSE') -Destination (Join-Path $out 'Apache-2.0.txt') -Force
 foreach ($file in @('Intel-IPP-EULA.rtf', 'Third-party-licenses.txt')) {
     Copy-Item -LiteralPath (Join-Path $PSScriptRoot "notices/$file") -Destination $out -Force

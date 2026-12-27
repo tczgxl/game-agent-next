@@ -4,7 +4,7 @@
 
 ## 安装与停用
 
-从公开仓库开始时，请先[生成本机索引](../ZeroKnowledge/本机生成.md)并重新构建桌面端，再使用详细物品、库存和拾取功能。拾取插件所需的 `items.script` 也由这一步生成。
+新手卡可直接使用。要启用详细物品、库存和拾取功能，请[生成本机索引](../ZeroKnowledge/本机生成.md)。免安装版重启寻迹即可，源码版需要重新构建。拾取插件所需的 `items.script` 也由这一步生成。
 
 1. 退出游戏。参照本机安装目录的 `Modding Documentation/Overview/Getting Started.html`，确认正在使用支持 Mod 的游戏版本和对应的 `Mods` 目录。复制整个 `XunjiPickup` 文件夹。如果已有同名目录，先核实版本，不覆盖个人改动。
 2. 确认 `Mods/XunjiPickup/` 下面直接包含 `meta.ini`、`init.script`、`items.script` 和 `icon.png`。在游戏的模组管理菜单启用 **Xunji Pickup** 并按游戏提示重新加载。这个组件不依赖另外两个寻迹 Mod。

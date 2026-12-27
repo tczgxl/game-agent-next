@@ -134,8 +134,14 @@ public partial class MainWindow
         QuestionTile.Visibility = Visibility.Collapsed; QuestionDisplay.Text = "";
         Evidence.Text = "可以这样问";
         ReplyText.Text = FullDisplayActive ? "当前预览包含整个屏幕，画面和提问仅在本机处理。停止后可以重新绑定游戏窗口。" :
-            IsZero && Policy.Vanilla && !wrongBuild && ZeroLibrary.Value != null && (Policy.Guides || Policy.Catalog) ?
-            "零希沃特  ·  原版 1.5.2\n可以问「新手怎么撤离」「绷带能卖吗」或「绷带一格能放几个」。本机命中后直接回答。可通过「库存与任务」只读跟随游戏保存。" +
+            IsZero && Policy.Vanilla && !wrongBuild && ZeroLibrary.Value is { } zeroPack &&
+            ((Policy.GuideSkill && Policy.Guides && Policy.GuideId.Length==0) ||
+                (zeroPack.ItemCount>0 && Policy.Catalog && (Policy.CatalogSkill || Policy.KeepSkill))) ?
+            "零希沃特  ·  原版 1.5.2\n" +
+            (Policy.GuideSkill && Policy.Guides && Policy.GuideId.Length==0 ? "试问「新手怎么撤离？」。新手攻略可直接在本机使用。" : "") +
+            (zeroPack.ItemCount==0 ? "\n详细物品与库存需要本机索引。见解压目录下的「使用说明.txt」。" :
+                (Policy.Catalog && Policy.CatalogSkill ? "\n物品查询示例「绷带一格能放几个？」" : "") +
+                (Policy.Catalog && Policy.KeepSkill ? "\n去留建议示例「绷带能卖吗？」" : "")) +
             (Policy.External && remote!=null ? "\n其他问题按当前模型配置处理。" : "") :
             remote != null && Policy.External ?
             (game != null ? KeySummary + "\n\n" : "") +

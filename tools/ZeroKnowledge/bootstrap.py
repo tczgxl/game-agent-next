@@ -90,7 +90,8 @@ def main() -> int:
             print(label, path.relative_to(ROOT).as_posix(), hashlib.sha256(data).hexdigest())
         if args.publish:
             publish(changes)
-            print(f"核验通过，更新 {len(changes)} 个项目文件。请重新构建桌面程序。")
+            next_step = "请重启寻迹。" if (ROOT / "GameAgent.Next.exe").is_file() else "请重新构建桌面程序。"
+            print(f"核验通过，更新 {len(changes)} 个文件。{next_step}")
         else:
             print("预检通过，未写入。需要生成时在同一命令后添加 --publish。")
         return 0

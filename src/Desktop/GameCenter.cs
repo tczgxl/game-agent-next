@@ -105,9 +105,11 @@ public partial class MainWindow
         banner.Children.Add(main);
         var label=HeroText(zero?"零希沃特   /   ZERO Sievert":title,21,true,Colors.White);
         main.Children.Add(label);
-        string stats=zero ? pack==null ? "请从源码目录运行 python tools/ZeroKnowledge/bootstrap.py --publish 生成本机物品索引后重新构建，已有索引请核对版本。" :
-            $"原版 1.5.2     ·     {pack.CardCount} 张新手卡     ·     {FieldBook.Value?.Items.Count??pack.ItemCount} 种物品     ·     " +
-            (!policy.Vanilla || current && wrongBuild ? "原版资料暂停" : "本机知识包") :
+        bool guidesOnly=pack is {ItemCount:0};
+        string stats=zero ? pack==null ? "内置游戏包未通过校验，请检查版本或重新解压到新目录。" :
+            $"原版 1.5.2     ·     {pack.CardCount} 张新手卡     ·     " +
+            (!policy.Vanilla || current && wrongBuild ? "原版资料暂停" : guidesOnly ? "未生成本机物品索引" :
+                $"{FieldBook.Value?.Items.Count??pack.ItemCount} 种物品") :
             $"{CompatibleGuides(title).Count()} 个匹配攻略包     ·     本游戏配置独立保存";
         var detail=HeroText(stats,13,false,pale);
         detail.Margin=new(0,6,0,0);main.Children.Add(detail);
@@ -122,6 +124,14 @@ public partial class MainWindow
             nav.Children.Add(button);
         }
         var content=new StackPanel();pane.Children.Add(content);
+        if(guidesOnly && tab is 0 or 2 or 4 or 5)
+        {
+            var help=HubCard(content,"新手攻略可直接试问",
+                "查询详细物品、分析库存与使用拾取提示需原版 1.5.2 和 Python 3.11 或更高版本。关闭寻迹，在免安装版程序目录或源码根目录打开 PowerShell。");
+            help.Children.Add(new TextBox { IsReadOnly=true, TextWrapping=TextWrapping.Wrap, Margin=new(0,8,0,0),
+                Text="python -B -X utf8 tools/ZeroKnowledge/bootstrap.py --publish" });
+            help.Children.Add(HubHint("核验成功后，免安装版直接重启寻迹。源码版请重新构建。其他 Steam 库路径见 tools/ZeroKnowledge/本机生成.md。"));
+        }
         var status=HubHint("开关自动保存，只影响这款游戏。切换配置不会中断其他游戏。");
         pane.Children.Add(status);
         if (!gameCenter.Readable)
@@ -164,11 +174,13 @@ public partial class MainWindow
                 Toggle(skills,"物品去留建议","说明能否出售。任务和库存未接入时会明确提示。",policy.KeepSkill,b=>policy with{KeepSkill=b});
             }
             Toggle(skills,"优先提示，减少剧透","先给线索。想看解法时可以说“直接给我完整答案”。",policy.Hints,b=>policy with{Hints=b});
-            if(zero)
+            if(zero && pack!=null)
             {
                 var demoArea=HubCard(content,"用游戏包试问","点击问题进入此游戏的聊天。若切换正在连接的游戏，会先询问。");
                 var row=HubActions(demoArea);
-                foreach(string q in new[]{"新手怎么撤离？","绷带能卖吗？","EC 74 和 EC 74U 哪把好？"})
+                string[] trials=guidesOnly ? ["新手怎么撤离？","第一次玩，开局先做啥？"] :
+                    ["新手怎么撤离？","绷带能卖吗？","EC 74 和 EC 74U 哪把好？"];
+                foreach(string q in trials)
                 {
                     var b=new Button{Content=q,Margin=new(0,0,8,4),Padding=new(13,7,13,7)};
                     b.Click+=async(_,_)=>{
@@ -178,8 +190,8 @@ public partial class MainWindow
                     };
                     row.Children.Add(b);
                 }
-                bool CenterTrialBlocked(string q) => pack==null || !policy.Vanilla ||
-                    (q.Contains("撤离") ? !policy.GuideSkill || !policy.Guides || policy.GuideId.Length>0 :
+                bool CenterTrialBlocked(string q) => !policy.Vanilla ||
+                    (guidesOnly || q.Contains("撤离") ? !policy.GuideSkill || !policy.Guides || policy.GuideId.Length>0 :
                         !policy.Catalog || (q.Contains("卖")?!policy.KeepSkill:!policy.CatalogSkill));
             }
             var shared=HubCard(content,"通用 Skill","用于模型问答。开关只更新当前游戏，启用时会加入你的技能库。");
@@ -237,7 +249,7 @@ public partial class MainWindow
             if(pack!=null)
             {
                 var search=HubCard(content,"浏览内置资料","可预览全部原版资料。检索结果只在本页面显示，不改变问答权限。");
-                var input=HubInput(search,"输入关键词，如“绷带”“撤离”“护甲”","",64);
+                var input=HubInput(search,guidesOnly?"输入关键词，如“撤离”“地堡”":"输入关键词，如“绷带”“撤离”“护甲”","",64);
                 var output=HubHint("");search.Children.Add(output);
                 void Refresh()
                 {
@@ -257,11 +269,14 @@ public partial class MainWindow
                 sources.Children.Add(HubHint("Steam 1782120   ·   构建 "+ZeroPack.Build+"   ·   来源清单保存在游戏包的 sources.json"));
             }
         }
-        else if(zero && tab==4) DrawStockPage(content);
+        else if(zero && tab==4)
+        {
+            if(!guidesOnly) DrawStockPage(content);
+        }
         else if(zero && tab==5)
         {
             if(FieldBook.Value is { } guide) ShowResearch(content,guide);
-            else HubCard(content,"没有读到已编译资料","请核对游戏包中的 field-guide.json。");
+            else if(!guidesOnly) HubCard(content,"没有读到已编译资料","请核对游戏包中的 field-guide.json。");
         }
         else
         {

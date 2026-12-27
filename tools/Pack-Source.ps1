@@ -18,7 +18,7 @@ try {
     $allowed = @(Get-GameAgentDocuments $root) + $releaseNotices + $releasePackFiles + $releaseSourceTools + @(
         $releaseGuideLicense,'.gitignore','.gitattributes','GameAgentNext.slnx','src/Desktop/Compass.ico','src/Inference/WhaleWorker.py','src/OuterWildsBridge/manifest.json',
         '.github/FUNDING.yml','.github/ISSUE_TEMPLATE/guide.md','.github/ISSUE_TEMPLATE/problem.md',
-        '.github/workflows/windows.yml','tests/Soak/README.md',
+        '.github/workflows/windows.yml','.github/workflows/release-draft.yml','tests/Soak/README.md',
         'tools/Collect-Notices.ps1','tools/Make-Icon.ps1','tools/Measure-Stability.ps1',
         'tools/Pack-Source.ps1','tools/Publish.ps1','tools/Release-Inputs.ps1','tools/Watch-Stability.ps1'
     )

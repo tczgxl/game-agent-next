@@ -4,22 +4,25 @@
 
 寻迹把游戏窗口、攻略问答和只读游戏状态接到同一个桌面助手。每款游戏可分别配置 Skill、权限、知识库和 API。**无需注册寻迹账号**。离线攻略可以直接试用，外部模型和服务按需连接。
 
-## 从这里开始
+## [下载 Windows x64 免安装版 ↓](https://github.com/tczgxl/game-agent-next/releases/download/v0.8.3-center.1/GameAgentNext-0.8.3-center.1-win-x64.zip)
 
-在 Windows x64 上安装 Git 和 .NET 10 SDK，打开 PowerShell 执行以下命令。首次构建需要联网还原 NuGet 依赖。
+[发行说明](https://github.com/tczgxl/game-agent-next/releases/tag/v0.8.3-center.1)　·　[校验文件](https://github.com/tczgxl/game-agent-next/releases/download/v0.8.3-center.1/GameAgentNext-0.8.3-center.1-win-x64.zip.sha256)　·　[安装、配置和排障](docs/install.md)　·　[接入新游戏](docs/接入新游戏.md)
 
-```powershell
-git clone https://github.com/tczgxl/game-agent-next.git
-Set-Location game-agent-next
-dotnet run --project src/Desktop -c Release -- --game-center
-```
+1. **下载并解压**　无需 GitHub 账号。选 `-win-x64.zip`，右键「全部提取」，双击解压目录中的 **`GameAgent.Next.exe`**。保留同目录的 DLL、`packs` 和其他文件。预览版未签名，建议先[核对下载](docs/install.md#核对下载)。
+2. **试问一个问题**　打开「游戏管理中心 → 零希沃特 → Skill 技能」，在「用游戏包试问」里点「新手怎么撤离？」。内置新手攻略不需要游戏、模型或 API 密钥。
+3. **换成自己的游戏**　在「游戏管理中心」输入游戏名称，点「添加并配置」。先保留本地模式，再按需要添加攻略、设置模型或接入只读状态。第一次绑定游戏窗口前，请留意全屏预览设置。
+
+压缩包内有纯文本的「使用说明.txt」和完整文档。基础功能无需自行安装 .NET、Python 或 Node.js。可选的看图、语音和游戏数据适配器各有单独的安装步骤。
+
+## 选择要用的功能
 
 | 想试什么 | 怎么开始 |
 | --- | --- |
 | 管理多款游戏 | 在[游戏管理中心](docs/游戏管理中心.md)添加游戏、填入自然语言偏好，切换游戏检查各自的技能与权限。无需安装游戏即可配置。 |
-| 零希沃特物品去留 | 先用自己安装的原版 1.5.2 [生成本机索引](tools/ZeroKnowledge/本机生成.md)，重新构建，再按[库存与任务说明](tools/ZeroKnowledge/README.md)授权读取。试问「智能手机能卖吗？」 |
+| 零希沃特物品去留 | 用自己安装的原版 1.5.2 [生成本机索引](tools/ZeroKnowledge/本机生成.md)，重启免安装版，再按[库存与任务说明](tools/ZeroKnowledge/README.md)授权读取。试问「智能手机能卖吗？」 |
 | 零希沃特局内事件 | [拾取插件](tools/ZeroBridge/Pickup.md)需单独安装和启用。存档刷新和局内拾取是两种数据来源。 |
 | 英雄联盟对局摘要 | 按[示例](tools/LeagueSummary/README.md)先用模拟数据自测，再按需连接本机对局。只提供地图、模式和对局时长。 |
+| 为新游戏提供状态 | 按[接入教程](docs/接入新游戏.md)运行「星港演练」，观察切换模拟氧气前后的回答，再替换成游戏自己的数据来源。 |
 
 公开仓库不含玩家存档、对局记录、模型权重或从游戏安装目录生成的物品索引。缺少索引时，零希沃特的详细物品、库存与拾取功能受限。寻迹只给出去留建议，出售由玩家决定。
 
@@ -45,7 +48,7 @@ dotnet run --project src/Desktop -c Release -- --game-center
 
 新版可在 **陪玩与标注** 调整主动聊天、标注和状态接口，在 **分层记忆** 设定玩家偏好、各游戏的笔记及对话轮数。默认保留最近 6 轮符合条件的文字问答，设为 0 停止记录。查看[鲸鲸陪玩、状态和记忆说明](docs/companion.md)。
 
-1. 可以直接从源码启动。如果使用打包脚本生成的 Windows x64 ZIP，请完整解压到可写的本机目录，双击 `GameAgent.Next.exe`。预览包内含 .NET 桌面运行时，未签名。
+1. 打开「新聊天 → 委托与复盘 → 体验 15 秒演示」，观察模拟低氧、按钮提示和倒计时。
 2. 想先看动态跟踪，点 **练习标注**。按 Esc 再拖框框住橙色信标，观察标记能否跟住它。
 3. 如需离线攻略，打开 **攻略 → 攻略工坊**，手动选择或导入对应的攻略包，返回 **聊天** 提问。此功能不需要视觉模型。
 4. 想在本机看图问答，打开 **模型与语音**，安装或选取现成的视觉组件，再点 **预热模型**。语音输入需另装中文语音组件。也可以先点 **分析截图** 再输入问题。
@@ -74,9 +77,11 @@ dotnet run --project src/Desktop -c Release -- --game-center
 
 ## 从源码构建
 
-需要 Windows x64 和 .NET 10 SDK。使用 PowerShell，在仓库根目录执行。
+开发者需要 Windows x64、Git 和 .NET 10 SDK。使用 PowerShell，首次构建需联网还原 NuGet 依赖。如果已有源码，直接从 `dotnet restore` 开始。
 
 ```powershell
+git clone https://github.com/tczgxl/game-agent-next.git
+Set-Location game-agent-next
 dotnet restore GameAgentNext.slnx -m:1
 dotnet build GameAgentNext.slnx -c Release -m:1 --no-restore
 dotnet test GameAgentNext.slnx -c Release -m:1 --no-build
