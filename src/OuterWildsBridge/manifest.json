@@ -1,0 +1,9 @@
+{
+  "filename": "Xunji.OuterWildsBridge.dll",
+  "author": "Xunji",
+  "name": "寻迹 · 星际拓荒只读状态",
+  "uniqueName": "Xunji.OuterWildsBridge",
+  "version": "0.1.0",
+  "owmlVersion": "2.16.2",
+  "warning": "启用后，本机应用可通过 127.0.0.1:38745 读取当前场景、区域、驾驶状态、资源和循环时间。禁用此插件并重启游戏可关闭接口。"
+}

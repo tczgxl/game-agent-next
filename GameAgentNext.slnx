@@ -1,0 +1,19 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Desktop/Desktop.csproj" />
+    <Project Path="src/Session/Session.csproj" />
+    <Project Path="src/Vision/Vision.csproj" />
+    <Project Path="src/Guides/Guides.csproj" />
+    <Project Path="src/Inference/Inference.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/Inference.Tests/Inference.Tests.csproj" />
+    <Project Path="tests/Soak/Soak.csproj" />
+    <Project Path="tests/PresentationBench/PresentationBench.csproj" />
+    <Project Path="tests/RenderBench/RenderBench.csproj" />
+    <Project Path="tests/ReplayBench/ReplayBench.csproj" />
+    <Project Path="tests/Session.Tests/Session.Tests.csproj" />
+    <Project Path="tests/Guides.Tests/Guides.Tests.csproj" />
+    <Project Path="tests/Vision.Tests/Vision.Tests.csproj" />
+  </Folder>
+</Solution>

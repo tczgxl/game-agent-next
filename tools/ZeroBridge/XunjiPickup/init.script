@@ -1,0 +1,235 @@
+-- Xunji Pickup for single-player ZERO Sievert, Mod API 5.
+-- Local messages only. No inventory/save, network or input mutation.
+XjpSession = 0
+XjpSeq = 0
+XjpMode = ""
+XjpIds = []
+XjpNext = 0
+XjpHud = false
+XjpTtl = 0
+XjpTitle = ""
+XjpDetails = ""
+
+XjpSolo = func() {
+    return (CoopIsActive() == false and PlayerExists())
+}
+XjpToast = func(_title,_details) {
+    XjpTitle = _title
+    XjpDetails = _details
+    XjpTtl = 240
+}
+XjpValidInt = func(_x,_minimum) {
+    if ( IsNumber(_x) == false ) { return false }
+    return (_x >= _minimum and _x <= 1000000 and _x == Floor(_x))
+}
+XjpValidId = func(_id) {
+    if ( IsString(_id) == false ) { return false }
+    return (StringLength(_id) > 0 and StringLength(_id) <= 128)
+}
+XjpLine = func(_kind,_id,_delta,_bag,_stash,_needs,_marked,_sell) {
+    let _next = XjpSeq + 1
+    let _s = JsonStringify([XjpSession,_next,_kind,_id,_delta,_bag,_stash,_needs,_marked,_sell],false)
+    if ( StringLength(_s) < 2 or StringLength(_s) > 1800 ) { return false }
+    if ( ModLog("XJPICK/1|" + _s) == false ) { return false }
+    XjpSeq = _next
+    return true
+}
+XjpSignal = func(_kind) {
+    return XjpLine(_kind,"",0,0,0,[],0,0)
+}
+XjpStop = func() {
+    if ( XjpMode != "" ) {
+        XjpSignal("stop")
+        XjpMode = ""
+    }
+    XjpTtl = 0
+}
+XjpStart = func(_kind) {
+    XjpStop()
+    XjpSession += 1
+    XjpSeq = 0
+    XjpNext = 0
+    if ( XjpSignal(_kind) ) { XjpMode = _kind }
+}
+-- A quest amount is the full objective. A craft amount is for one operation.
+-- Keep every association. An incomplete array must never look like zero demand.
+XjpNeeds = func(_id) {
+    let _tracked = ItemGetTracked(_id)
+    if ( IsArray(_tracked) == false ) { return undefined }
+    let _result = []
+    let _i = 0
+    while ( _i < ArrayLength(_tracked) ) {
+        let _t = _tracked[_i]
+        if ( IsStruct(_t) == false ) { return undefined }
+        if ( XjpValidInt(_t.need,1) == false ) { return undefined }
+        let _key = ""
+        if ( _t.kind == "craft" ) {
+            _key = _t.makes
+        } else if ( _t.kind == "quest" ) {
+            _key = _t.quest
+        } else {
+            return undefined
+        }
+        if ( XjpValidId(_key) == false ) { return undefined }
+        ArrayPush(_result,[_t.kind,_key,_t.need])
+        _i += 1
+    }
+    return _result
+}
+XjpTake = func(_id,_delta) {
+    if ( XjpValidId(_id) == false or XjpValidInt(_delta,1) == false ) { return false }
+    if ( ItemExists(_id) == false ) { return false }
+    let _bag = InventoryItemCount(_id)
+    let _stash = StashItemCount(_id)
+    if ( XjpValidInt(_bag,0) == false or XjpValidInt(_stash,0) == false ) { return false }
+    let _needs = XjpNeeds(_id)
+    if ( IsArray(_needs) == false ) { return false }
+    let _marked = 0
+    let _sell = 0
+    if ( ItemIsQuestItem(_id) ) { _marked = 1 }
+    if ( ItemCanBeSold(_id) ) { _sell = 1 }
+    if ( XjpLine("take",_id,_delta,_bag,_stash,_needs,_marked,_sell) == false ) { return false }
+    if ( XjpHud ) {
+        let _quest = 0
+        let _craft = 0
+        let _i = 0
+        while ( _i < ArrayLength(_needs) ) {
+            let _row = _needs[_i]
+            if ( _row[0] == "quest" ) {
+                _quest += _row[2]
+            } else {
+                _craft += _row[2]
+            }
+            _i += 1
+        }
+        let _line = "任务总量 " + String(_quest) + "   追踪制作各一次需 " + String(_craft)
+        if ( _marked == 1 ) {
+            _line += "   任务物品"
+        } else if ( _sell == 0 ) {
+            _line += "   不可卖"
+        }
+        XjpToast(ItemGetName(_id) + "  +" + String(_delta) + "    随身 " + String(_bag) + "    仓库 " + String(_stash),_line)
+    }
+    return true
+}
+
+-- Hub scan is user-initiated. Six IDs per player step, no bag or stash fields.
+XjpBatch = func() {
+    let _end = Min(XjpNext + 6,ArrayLength(XjpIds))
+    while ( XjpNext < _end ) {
+        let _id = XjpIds[XjpNext]
+        if ( ItemExists(_id) ) {
+            let _needs = XjpNeeds(_id)
+            if ( IsArray(_needs) == false ) { return false }
+            if ( ArrayLength(_needs) > 0 ) {
+                if ( XjpLine("need",_id,0,0,0,_needs,0,0) == false ) { return false }
+            }
+        }
+        XjpNext += 1
+    }
+    if ( XjpNext == ArrayLength(XjpIds) ) {
+        if ( XjpSignal("done") == false ) { return false }
+        XjpMode = ""
+        XjpToast("寻迹   已发送跟踪需求","如有变更，请按 Ctrl + Shift + F9 重新扫描")
+    }
+    return true
+}
+
+XjpInvalidateScan = func() {
+    if ( XjpMode == "scan" ) {
+        XjpStop()
+        XjpToast("寻迹   任务或制作已变化","请按 Ctrl + Shift + F9 重新扫描")
+    }
+}
+if ( ModApiGetVersion() == 5 ) {
+    EventAssignFunction("enter_raid",func() {
+        XjpStop()
+        if ( CoopIsActive() == false and GameIsInRaid() ) { XjpStart("hello") }
+    })
+    EventAssignFunction("enter_hub",func() { XjpStop() })
+    EventAssignFunction("mod_unload",func() { XjpStop() })
+    EventAssignFunction("quest_accepted",func(_quest,_giver) { XjpInvalidateScan() })
+    EventAssignFunction("quest_completed",func(_quest) { XjpInvalidateScan() })
+    EventAssignFunction("quest_abandoned",func(_quest) { XjpInvalidateScan() })
+    EventAssignFunction("craft_completed",func(_item,_quantity) { XjpInvalidateScan() })
+    EventAssignFunction("player_death",func() { XjpStop() })
+    EventAssignFunction("raid_extracted",func(_player,_area) { XjpStop() })
+    EventAssignFunction("item_acquired",func(_id,_qty) {
+        if ( XjpMode != "hello" ) { return undefined }
+        if ( XjpSolo() == false or GameIsInRaid() == false ) {
+            XjpStop()
+            return undefined
+        }
+        if ( XjpTake(_id,_qty) == false ) {
+            XjpToast("寻迹   本次物品信息不完整","请按游戏里的任务与追踪标记判断")
+        }
+    })
+    TimerCreate(1,func(_timer) {
+        if ( XjpMode != "" ) {
+            if ( XjpSolo() == false or (XjpMode == "hello" and GameIsInRaid() == false) or (XjpMode == "scan" and GameIsInHub() == false) ) {
+                XjpStop()
+            } else if ( XjpSignal("beat") == false ) {
+                XjpStop()
+            }
+        }
+    },true)
+    ObjectAddScript("obj_player","step_normal_event",func(_player) {
+        if ( XjpTtl > 0 ) { XjpTtl -= 1 }
+        if ( XjpSolo() == false ) {
+            XjpStop()
+            return undefined
+        }
+        if ( KeyboardCheck(vk_control) and KeyboardCheck(vk_shift) ) {
+            if ( KeyboardCheckPressed(vk_f9) ) {
+                if ( XjpMode != "" ) {
+                    XjpStop()
+                    XjpToast("寻迹   已停止","Ctrl + Shift + F9   重新开始")
+                } else if ( GameIsInRaid() ) {
+                    XjpStart("hello")
+                    if ( XjpMode == "hello" ) {
+                        XjpToast("寻迹   已开启本局物品事件","Ctrl + Shift + F9   停止")
+                    }
+                } else if ( GameIsInHub() ) {
+                    if ( ArrayLength(XjpIds) == 0 ) {
+                        let _items = ScriptGet("items.script")
+                        let _ids = _items()
+                        if ( IsArray(_ids) ) { XjpIds = _ids }
+                    }
+                    if ( ArrayLength(XjpIds) > 0 ) {
+                        XjpStart("scan")
+                        if ( XjpMode == "scan" ) {
+                            XjpToast("寻迹   正在读取跟踪需求","请稍候，期间不要更改任务或制作追踪")
+                        }
+                    } else {
+                        XjpToast("寻迹   索引加载失败","请检查 items.script")
+                    }
+                }
+            }
+            if ( KeyboardCheckPressed(vk_f10) and GameIsInRaid() ) {
+                if ( XjpHud ) {
+                    XjpHud = false
+                    XjpToast("寻迹   游戏内提示已关闭","不影响桌面接收")
+                } else {
+                    XjpHud = true
+                    XjpToast("寻迹   游戏内提示已开启","只统计当前任务与追踪制作")
+                }
+            }
+        }
+        if ( XjpMode == "scan" ) {
+            if ( GameIsInHub() == false ) {
+                XjpStop()
+            } else if ( XjpBatch() == false ) {
+                XjpStop()
+                XjpToast("寻迹   跟踪需求不完整","请重新扫描")
+            }
+        }
+    })
+    EventAssignFunction("draw_gui",func() {
+        if ( XjpTtl > 0 and XjpSolo() ) {
+            DrawRectangle(1286,56,1888,138,"#10242B",0.88)
+            DrawRectangle(1286,56,1290,138,"#6DE4BF",1)
+            DrawText(1304,68,XjpTitle,"#F0F8F7",1,0.86)
+            DrawText(1304,100,XjpDetails,"#8EE6C7",1,0.78)
+        }
+    })
+}

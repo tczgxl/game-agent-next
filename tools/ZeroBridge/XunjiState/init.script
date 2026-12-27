@@ -1,0 +1,20 @@
+-- Local, single-player only. Use the documented Mod API 5 timer and ModLog.
+-- No network, inventory, save functions, debug mode or gameplay changes.
+if ( ModApiGetVersion() == 5 ) {
+    TimerCreate(0.25,func(_timer) {
+        if ( CoopIsActive() == false and PlayerExists() ) {
+            let _cap = PlayerGetMaxHP()
+            let _hp = PlayerGetHP()
+            if ( _cap > 0 and _hp >= 0 and _hp <= _cap ) {
+                let _scene = "other"
+                if ( GameIsInRaid() ) {
+                    _scene = "raid"
+                } else if ( GameIsInHub() ) {
+                    _scene = "hub"
+                }
+                let _pct = Round(100 * _hp / _cap)
+                ModLog("XUNJI/1|" + _scene + "|" + String(_pct))
+            }
+        }
+    },true)
+}

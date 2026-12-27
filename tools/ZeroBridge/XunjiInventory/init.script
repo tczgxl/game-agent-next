@@ -1,0 +1,112 @@
+-- Xunji Inventory. Optional, local, read-only. Deliberately independent of the HP mod.
+-- Values captured from the same update, never object references or player identifiers.
+XjLeft = 0
+XjSeq = 0
+XjAllowed = func() {
+    return (CoopIsActive() == false and PlayerExists() and GameIsInHub() and StashIsOpen())
+}
+
+-- Repeated stacks are summed. InventoryGetItems already includes all six quick slots.
+XjAdd = func(_counts, _items, _inBag) {
+    if ( IsArray(_items) == false ) { return false }
+    let _ix = 0
+    while ( _ix < ArrayLength(_items) ) {
+        let _loot = _items[_ix]
+        if ( IsStruct(_loot) == false ) { return false }
+        let _id = _loot.item
+        let _qty = _loot.quantity
+        if ( IsString(_id) == false or IsNumber(_qty) == false ) { return false }
+        if ( _qty < 1 or _qty != Floor(_qty) ) { return false }
+        if ( StructExists(_counts,_id) == false ) {
+            StructSet(_counts,_id,{ bag: 0, box: 0 })
+        }
+        let _pair = StructGet(_counts,_id)
+        if ( _inBag ) {
+            _pair.bag += _qty
+        } else {
+            _pair.box += _qty
+        }
+        _ix += 1
+    }
+    return true
+}
+
+XjCapture = func() {
+    if ( ItemDragGet() != undefined ) { return false }
+    let _pages = StashPageCount()
+    if ( _pages < 1 or _pages > 64 ) { return false }
+    let _counts = {}
+    if ( XjAdd(_counts,InventoryGetItems(),true) == false ) { return false }
+    let _p = 0
+    while ( _p < _pages ) {
+        if ( XjAdd(_counts,StashGetPage(_p),false) == false ) { return false }
+        _p += 1
+    }
+    let _keys = StructGetNames(_counts)
+    let _n = ArrayLength(_keys)
+    if ( _n > 1024 ) { return false }
+    let _rows = []
+    let _k = 0
+    while ( _k < _n ) {
+        let _id = _keys[_k]
+        let _pair = StructGet(_counts,_id)
+        if ( ItemExists(_id) == false ) { return false }
+        let _links = ItemGetTracked(_id)
+        if ( IsArray(_links) == false ) { return false }
+        let _needs = []
+        let _i = 0
+        while ( _i < ArrayLength(_links) ) {
+            let _t = _links[_i]
+            if ( _t.kind == "quest" ) {
+                ArrayPush(_needs,["quest",_t.quest,_t.need])
+            } else if ( _t.kind == "craft" ) {
+                ArrayPush(_needs,["craft",_t.makes,_t.need])
+            } else {
+                return false
+            }
+            _i += 1
+        }
+        let _marked = if ItemIsQuestItem(_id) { 1 } else { 0 }
+        let _sell = if ItemCanBeSold(_id) { 1 } else { 0 }
+        ArrayPush(_rows,[_id,_pair.bag,_pair.box,_needs,_marked,_sell])
+        _k += 1
+    }
+    if ( StashPageCount() != _pages or ItemDragGet() != undefined or XjAllowed() == false ) { return false }
+    -- Chunks are at most 1500 chars plus a numeric header. The reader rejects missing parts.
+    let _text = JsonStringify(_rows,false)
+    let _len = StringLength(_text)
+    if ( _len < 2 or _len > 48000 ) { return false }
+    let _total = Floor((_len + 1499) / 1500)
+    XjSeq += 1
+    let _part = 0
+    while ( _part < _total ) {
+        let _head = "XJINV/1|" + String(XjSeq) + "|" + String(_part) + "|" + String(_total) + "|" + String(_pages) + "|" + String(_n) + "|"
+        if ( ModLog(_head + StringCopy(_text,1 + _part * 1500,1500)) == false ) { return false }
+        _part += 1
+    }
+    return true
+}
+
+if ( ModApiGetVersion() == 5 ) {
+    -- Like the official Hotkey Mod example, read the key in the player's step.
+    ObjectAddScript("obj_player","step_normal_event",func(_player) {
+        if ( XjLeft > 0 and XjAllowed() == false ) { XjLeft = 0 }
+        if ( KeyboardCheckPressed(vk_f8) and KeyboardCheck(vk_control) and KeyboardCheck(vk_shift) ) {
+            if ( XjLeft > 0 ) {
+                XjLeft = 0
+            } else if ( XjAllowed() ) {
+                XjLeft = 20
+            }
+        }
+    })
+    TimerCreate(1,func(_timer) {
+        if ( XjLeft > 0 ) {
+            if ( XjAllowed() ) {
+                XjLeft -= 1
+                XjCapture()
+            } else {
+                XjLeft = 0
+            }
+        }
+    },true)
+}

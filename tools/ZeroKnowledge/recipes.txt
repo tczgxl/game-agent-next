@@ -1,0 +1,107 @@
+# 产物 ID 后列出每种原料的单次用量。0 是用量待查。
+# 单独记录出处，不把旧版数值视作 1.5.2 现行要求。
+[base]
+base_ammo_1 carbone=10 dutch_tape=1 hammer=1 metal_pipe=2 nail=20 scrap_ammo=120 scrap_material=30 screw_nut=20 screwdriver=1
+base_ammo_2 bolt_cutter=1 carbone=20 drill=1 metal_pipe=6 nail=40 scrap_ammo=250 scrap_material=60 screw_nut=40
+base_ammo_3 bolt_cutter=2 carbone=40 drill=4 electric_motor=1 metal_pipe=6 nail=40 scrap_ammo=400 scrap_material=100 screw_nut=40
+base_ammo_4 bolt_cutter=2 drill=4 electric_motor=2 metal_pipe=10 military_circuit=6 nail=100 scrap_ammo=1000 scrap_material=300 screw_nut=100
+base_bed_1 bulb=2 dutch_tape=1 hammer=1 metal_pipe=2 nail=30 pillow=1 scrap_material=30 screw_nut=30 screwdriver=1
+base_bed_2 bulb=6 drill=1 dutch_tape=3 hammer=2 metal_pipe=4 nail=80 pillow=4 scrap_material=100 screw_nut=80 screwdriver=2 wires=10
+base_forge_1 carbone=30 drill=1 hammer=2 nail=30 gas_tank=2 scrap_material=120 screw_nut=30
+base_forge_2 bolt_cutter=2 carbone=50 drill=3 nail=50 gas_tank=4 scrap_material=120 screw_nut=50
+base_forge_3 carbone=100 nail=200 gas_tank=8 scrap_material=400 screw_nut=200
+base_garden_1 dutch_tape=2 hammer=1 hose=2 metal_pipe=4 nail=20 scrap_food=25 scrap_material=70 screw_nut=20 screwdriver=1
+base_garden_2 bulb=5 drill=3 hose=4 metal_pipe=4 nail=40 scrap_food=50 scrap_material=120 screw_nut=40
+base_gym_1 bulb=6 dumbell=3 fan=3 metal_pipe=4 scrap_material=80 metro=2
+base_gym_2 bulb=8 dumbell=8 fan=5 metal_pipe=6 scrap_material=130 metro=3
+base_infirmary_1 bulb=4 acqua_ossigenata=1 metal_pipe=4 pillow=1 scrap_material=30 scrap_med=30 screwdriver=1 soap=2
+base_infirmary_2 bulb=6 drill=1 acqua_ossigenata=2 medikit_long=10 metal_pipe=4 pillow=2 scrap_material=50 scrap_med=50 soap=4
+base_infirmary_3 bulb=6 car_battery=2 drill=2 acqua_ossigenata=2 medikit_long=25 metal_pipe=6 medikit_3=4 pillow=2 scrap_material=100 scrap_med=80 soap=4
+base_kitchen_1 bulb=2 pot_cooking=1 fork=6 hammer=1 knife=6 metal_pipe=2 nail=15 scrap_food=20 scrap_material=30 screw_nut=15 screwdriver=1 spoon=6
+base_kitchen_2 bulb=5 pot_cooking=4 dutch_tape=2 fork=10 hammer=2 knife=10 metal_pipe=4 nail=30 scrap_food=50 scrap_material=50 screw_nut=30 screwdriver=2 spoon=10
+base_recycling_1 scrap_ammo=200 scrap_armor=50 scrap_food=30 scrap_material=120 scrap_med=30 scrap_weapon=75
+base_recycling_2 scrap_ammo=750 scrap_armor=150 scrap_food=80 scrap_material=400 scrap_med=100 scrap_weapon=250
+base_scavenger_1 water_bottle=8 bread=10 coffee=2 coke=2 pasta=3 gameboy=1 tea_bag=2 tushonka_meat=5 vodka=5
+base_scavenger_2 water_bottle=8 coffee=2 gamestation=2 coke=2 medikit_long=10 pasta=3 gameboy=2 russian_chocolate=5 tea_bag=2 vodka=5
+base_shooting_range_1 dutch_tape=1 hammer=1 metal_pipe=6 nail=30 scrap_ammo=150 scrap_material=60 screw_nut=30 screwdriver=1
+base_shooting_range_2 bulb=6 hammer=2 metal_pipe=6 nail=60 scrap_ammo=300 scrap_material=100 screw_nut=60 wires=10
+base_storage_1 dutch_tape=1 hammer=1 metal_pipe=2 nail=10 scrap_material=35 screw_nut=10 screwdriver=1 wrench=1
+base_storage_2 drill=1 dutch_tape=2 hammer=2 metal_pipe=4 nail=40 scrap_material=80 screw_nut=40 screwdriver=1 wrench=1
+base_storage_3 bolt_cutter=2 bulb=10 drill=4 hammer=2 metal_pipe=10 nail=70 scrap_material=250 screw_nut=70 metro=2
+base_storage_4 bolt_cutter=4 bulb=10 drill=6 metal_pipe=15 nail=100 scrap_material=600 screw_nut=100 metro=3
+base_workshop_1 bulb=2 drill=2 hammer=2 nail=20 scrap_armor=80 scrap_material=120 scrap_weapon=80 screw_nut=20 screwdriver=2 wires=5 wrench=2
+base_workshop_2 bulb=5 drill=3 hammer=3 nail=50 scrap_armor=150 scrap_material=200 scrap_weapon=150 screw_nut=50 screwdriver=3 wires=10 wrench=3
+natale_luci_kit bulb=24 car_battery=1 multi_plug=2 power_outlet=5 relay=5 wires=10
+weather_kit car_battery=1 metal_pipe=4 multi_plug=1 power_outlet=4 relay=3 scrap_material=100 wires=12
+
+[craft]
+medikit_2 medikit_1=1 scissors_surgery=1 injector_vuoto=1 scrap_med=0
+medikit_3 medikit_2=1 scissors_surgery=1 injector_vuoto=1 scrap_med=0
+anti_bleed_gel bandage=2 injector_vuoto=1 scrap_med=0
+grenade_chemical cristallo_verde=2 grenade_rgd5=1
+ammo_762x25_chemical cristallo_verde=2
+water_bottle water_bottle_rotten=0 carbone=0
+bread bread_rotten=2
+egg_cooked egg=3 pepper=1 salt=2 carbone=0
+
+[medical]
+bandage scrap_med=3
+pills_anti_rad scrap_med=5
+medikit_long bandage=1 bandage_sterilizzata=1 scissors_surgery=1 scrap_med=5
+medikit_1 bandage=2 scissors_surgery=1 injector_vuoto=1 scrap_med=6
+med_wound_1 bandage=2 medikit_long=2 scrap_med=4
+bandage_sterilizzata bandage=3 water_bottle=1
+injector1 cristallo_red=3 injector_vuoto=1 scrap_med=10
+injector2 cristallo_verde=2 injector_vuoto=1 scrap_med=10
+injector3 cristallo_red=2 cristallo_verde=2 injector_vuoto=1 scrap_med=14
+injector4 cristallo_blu=1 cristallo_verde=2 injector_vuoto=1 scrap_med=18
+injector5 cristallo_red=3 injector_vuoto=1 scrap_med=8 scrap_food=20
+injector6 cristallo_red=3 injector_vuoto=1 pills_anti_rad=1 scrap_med=8
+
+[food]
+egg_boiled egg=1 carbone=1 water_bottle=1
+pasta scrap_food=7 water_bottle=1 carbone=4
+pasta_cooked pasta=1 carbone=1 water_bottle=1
+meat_cooked raw_meat=1 carbone=1
+meatballs raw_meat=2 salt=3 pepper=1 carbone=1
+stew_meat_beans raw_meat=2 canned_beans=1 water_bottle=1 carbone=1
+sandwich_butter bread=2 butter=1
+sandwich_meat bread=2 meat_cooked=1
+sandwich_salame bread=1 salame=1
+sandwich_wurstel bread=1 wurstel=1
+cup_tea tea_bag=1 carbone=1 water_bottle=1
+cup_coffee coffee=1 carbone=1 water_bottle=1
+
+[ammo]
+ammo_45 scrap_ammo=30 scrap_material=10
+ammo_45_ap scrap_ammo=45 scrap_material=15
+ammo_12x70_slug_ap scrap_ammo=38 scrap_material=17
+ammo_12x70 scrap_ammo=20 scrap_material=10
+ammo_12x70_slug scrap_ammo=28 scrap_material=13
+ammo_545x39_bt scrap_ammo=38 scrap_material=15
+ammo_545x39_hp scrap_ammo=15 scrap_material=4
+ammo_545x39_sub scrap_ammo=15 scrap_material=4
+ammo_556x45_hp scrap_ammo=18 scrap_material=6
+ammo_556x45 scrap_ammo=24 scrap_material=8
+ammo_556x45_m995 scrap_ammo=40 scrap_material=12
+ammo_556x45_sub scrap_ammo=18 scrap_material=6
+ammo_57x28 scrap_ammo=45 scrap_material=16
+ammo_57x28_ss190 scrap_ammo=52 scrap_material=16
+ammo_57x28_sub scrap_ammo=30 scrap_material=10
+ammo_762x25 scrap_ammo=30 scrap_material=10
+ammo_762x39_bp scrap_ammo=37 scrap_material=10
+ammo_762x39_hp scrap_ammo=18 scrap_material=6
+ammo_762x39 scrap_ammo=25 scrap_material=8
+ammo_762x39_sub scrap_ammo=18 scrap_material=6
+ammo_762x51_hp scrap_ammo=30 scrap_material=10
+ammo_762x51_m61 scrap_ammo=60 scrap_material=20
+ammo_762x51 scrap_ammo=38 scrap_material=13
+ammo_762x54R scrap_ammo=35 scrap_material=10
+ammo_762x54R_snb scrap_ammo=60 scrap_material=15
+ammo_9x18_pbm scrap_ammo=45 scrap_material=16
+ammo_9x18 scrap_ammo=30 scrap_material=10
+ammo_9x19_ap scrap_ammo=50 scrap_material=16
+ammo_9x19 scrap_ammo=35 scrap_material=10
+ammo_9x19_sub scrap_ammo=35 scrap_material=10
+ammo_9x39_bp scrap_ammo=42 scrap_material=14
+ammo_9x39 scrap_ammo=22 scrap_material=9

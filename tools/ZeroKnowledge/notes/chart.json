@@ -1,0 +1,756 @@
+[
+  {
+    "id": "loot-wristwatch",
+    "kind": "table",
+    "title": "腕表的原版交易属性",
+    "keywords": [
+      "腕表",
+      "普通手表"
+    ],
+    "answer": "腕表每格上限 1，重 0.2 kg，基础价值 3500，商人报价另算。表中允许出售，未标为任务专用品。核对当前任务、每日委托和跟踪材料后，可先变卖多余件。",
+    "url": "https://steamdb.info/patchnotes/27653889/",
+    "author": "CABO Studio",
+    "version": "1.5.2",
+    "locator": "VM/ZS_vanilla/gamedata/barter.json#/data/wristwatch/basic · 构建页仅核对版本",
+    "status": "reviewed",
+    "items": [
+      "wristwatch"
+    ],
+    "advice": "sell"
+  },
+  {
+    "id": "loot-wristwatch-gold",
+    "kind": "table",
+    "title": "金手表的原版交易属性",
+    "keywords": [
+      "金手表",
+      "金表"
+    ],
+    "answer": "金手表每格上限 1，重 0.3 kg，基础价值 6800，商人报价另算。表中允许出售，未标为任务专用品。核对当前任务、每日委托和跟踪材料后，可先变卖多余件。",
+    "url": "https://steamdb.info/patchnotes/27653889/",
+    "author": "CABO Studio",
+    "version": "1.5.2",
+    "locator": "VM/ZS_vanilla/gamedata/barter.json#/data/wristwatch_gold/basic · 构建页仅核对版本",
+    "status": "reviewed",
+    "items": [
+      "wristwatch_gold"
+    ],
+    "advice": "sell"
+  },
+  {
+    "id": "loot-zippo-gold",
+    "kind": "table",
+    "title": "金打火机的原版交易属性",
+    "keywords": [
+      "金打火机",
+      "金色打火机"
+    ],
+    "answer": "金打火机每格上限 1，重 0.3 kg，基础价值 4200，商人报价另算。表中允许出售，未标为任务专用品。核对当前任务、每日委托和跟踪材料后，可先变卖多余件。",
+    "url": "https://steamdb.info/patchnotes/27653889/",
+    "author": "CABO Studio",
+    "version": "1.5.2",
+    "locator": "VM/ZS_vanilla/gamedata/barter.json#/data/zippo_gold/basic · 构建页仅核对版本",
+    "status": "reviewed",
+    "items": [
+      "zippo_gold"
+    ],
+    "advice": "sell"
+  },
+  {
+    "id": "loot-bracelet-silver",
+    "kind": "table",
+    "title": "银手链的原版交易属性",
+    "keywords": [
+      "银手链",
+      "银色手链"
+    ],
+    "answer": "银手链每格上限 1，重 0.1 kg，基础价值 3200，商人报价另算。表中允许出售，未标为任务专用品。核对当前任务、每日委托和跟踪材料后，可先变卖多余件。",
+    "url": "https://steamdb.info/patchnotes/27653889/",
+    "author": "CABO Studio",
+    "version": "1.5.2",
+    "locator": "VM/ZS_vanilla/gamedata/barter.json#/data/bracelet_silver/basic · 构建页仅核对版本",
+    "status": "reviewed",
+    "items": [
+      "bracelet_silver"
+    ],
+    "advice": "sell"
+  },
+  {
+    "id": "loot-smartphone",
+    "kind": "table",
+    "title": "智能手机的原版交易属性",
+    "keywords": [
+      "智能手机",
+      "手机"
+    ],
+    "answer": "智能手机每格上限 1，重 0.15 kg，基础价值 7000，商人报价另算。表中允许出售，未标为任务专用品。核对当前任务、每日委托和跟踪材料后，可先变卖多余件。",
+    "url": "https://steamdb.info/patchnotes/27653889/",
+    "author": "CABO Studio",
+    "version": "1.5.2",
+    "locator": "VM/ZS_vanilla/gamedata/barter.json#/data/smartphone/basic · 构建页仅核对版本",
+    "status": "reviewed",
+    "items": [
+      "smartphone"
+    ],
+    "advice": "sell"
+  },
+  {
+    "id": "loot-paint-white",
+    "kind": "table",
+    "title": "白色油漆的原版交易属性",
+    "keywords": [
+      "白色油漆",
+      "白漆"
+    ],
+    "answer": "白色油漆每格上限 1，重 0.5 kg，基础价值 400，商人报价另算。表中允许出售，未标为任务专用品。单件较重且价值不高。若缺普通废料，先看拆解预览，再决定是否变卖多余件。",
+    "url": "https://steamdb.info/patchnotes/27653889/",
+    "author": "CABO Studio",
+    "version": "1.5.2",
+    "locator": "VM/ZS_vanilla/gamedata/barter.json#/data/paint_white/basic · 构建页仅核对版本",
+    "status": "reviewed",
+    "items": [
+      "paint_white"
+    ],
+    "advice": "uncertain"
+  },
+  {
+    "id": "loot-lite",
+    "kind": "table",
+    "title": "轻便贵重物品换钱顺序",
+    "keywords": [
+      "智能手机",
+      "手机",
+      "固态硬盘",
+      "SSD",
+      "变现"
+    ],
+    "answer": "缺钱时优先看智能手机和固态硬盘的富余件。当前任务、每日委托或跟踪项目要用时，先扣除所需数量。",
+    "url": "https://www.zero-sievert.wiki/items/zero-sievert-items",
+    "author": "ZERO Sievert Wiki team",
+    "version": "1.5.2",
+    "locator": "Which Items Should You Loot First? 表中 Lightweight valuables 行及 What to Sell, Scrap, and Store，2026-12-20。来源适用 1.5 系列，物品 ID 已对照本机 27653889 版。",
+    "status": "reviewed",
+    "items": [
+      "smartphone",
+      "ssd"
+    ],
+    "advice": "sell"
+  },
+  {
+    "id": "loot-smoke",
+    "kind": "table",
+    "title": "香烟可作为换钱候选",
+    "keywords": [
+      "香烟",
+      "红烟",
+      "蓝烟",
+      "莫宝路",
+      "威尔丰"
+    ],
+    "answer": "社区把香烟列作便携的变现物资。先查任务和个人使用计划，剩余部分再卖。红、蓝香烟不能合并计算。",
+    "url": "https://www.zero-sievert.wiki/items/zero-sievert-items",
+    "author": "ZERO Sievert Wiki team",
+    "version": "1.5.2",
+    "locator": "What to Sell, Scrap, and Store，2026-12-20。来源适用 1.5 系列，物品 ID 已对照本机 27653889 版。",
+    "status": "reviewed",
+    "items": [
+      "red_cigarettes",
+      "blue_cigarettes"
+    ],
+    "advice": "uncertain"
+  },
+  {
+    "id": "loot-red-cig",
+    "kind": "table",
+    "title": "红烟和蓝烟如何分开预留",
+    "keywords": [
+      "莫宝路香烟",
+      "威尔丰香烟",
+      "红烟",
+      "蓝烟",
+      "吸烟要人命"
+    ],
+    "answer": "语言表能查到红烟 10、蓝烟 5 两条旧目标，不能证明任务仍存在或已接取。核对当前任务后，可把它们当作保守备用线。与扎科夫的任务条装香烟分开。",
+    "url": "https://steamdb.info/patchnotes/27653889/",
+    "author": "CABO Studio",
+    "version": "1.5.2",
+    "locator": "VM/ZS_vanilla/languages/chinese_simplified/chinese_simplified.csv 条目 quest.objective.find_10_red_cigarette 与 find_5_blue_cigarette，gamedata/consumable.json",
+    "status": "reviewed",
+    "items": [
+      "red_cigarettes",
+      "blue_cigarettes"
+    ],
+    "advice": "uncertain"
+  },
+  {
+    "id": "loot-tabs",
+    "kind": "table",
+    "title": "扎科夫的任务香烟",
+    "keywords": [
+      "条装香烟",
+      "扎科夫",
+      "香烟"
+    ],
+    "answer": "扎科夫的条装香烟有独立任务标记。普通红烟、蓝烟无法按这件专用品计数，应保留至确认交付。",
+    "url": "https://steamdb.info/patchnotes/27653889/",
+    "author": "CABO Studio",
+    "version": "1.5.2",
+    "locator": "VM/ZS_vanilla/gamedata/barter.json#/data/quest_dcm_zakov_13/basic，中文表 quest.desc.carton_of_cigarettes_located_in_zakov",
+    "status": "reviewed",
+    "items": [
+      "quest_dcm_zakov_13"
+    ],
+    "advice": "keep"
+  },
+  {
+    "id": "loot-fire",
+    "kind": "table",
+    "title": "火焰水晶和化学水晶",
+    "keywords": [
+      "火焰水晶",
+      "火水晶",
+      "化学水晶",
+      "奇特水晶"
+    ],
+    "answer": "中文表分别保留了 3 块火水晶、3 块化学水晶的目标文本。仅供核对，不能推定本局缺口。对照任务及制作追踪后再处理多余部分。",
+    "url": "https://steamdb.info/patchnotes/27653889/",
+    "author": "CABO Studio",
+    "version": "1.5.2",
+    "locator": "VM/ZS_vanilla/languages/chinese_simplified/chinese_simplified.csv 条目 quest.objective.find_3_fire_crystal、find_3_chemical_crystal，gamedata/barter.json",
+    "status": "reviewed",
+    "items": [
+      "cristallo_red",
+      "cristallo_verde"
+    ],
+    "advice": "keep"
+  },
+  {
+    "id": "loot-analysis",
+    "kind": "table",
+    "title": "科学分析仪与取回任务的区别",
+    "keywords": [
+      "科学分析仪",
+      "分析仪",
+      "放置",
+      "取回"
+    ],
+    "answer": "普通科学分析仪可以交易，医疗商人的物品表也有记录。若准备做放置分析仪的委托，先留普通版备用。取回类任务另有专用物品，不能混算。",
+    "url": "https://steamdb.info/patchnotes/27653889/",
+    "author": "CABO Studio",
+    "version": "1.5.2",
+    "locator": "VM/ZS_vanilla/gamedata/barter.json#/data/scientific_analyzer 与 trader.json#/data/medic/items，中文表 quest.objective.type.quest_objective_type_place_analyzer_a–d",
+    "status": "reviewed",
+    "items": [
+      "scientific_analyzer"
+    ],
+    "advice": "keep"
+  },
+  {
+    "id": "loot-retrieve",
+    "kind": "table",
+    "title": "科学家的分析仪是任务品",
+    "keywords": [
+      "科学家的分析仪",
+      "科学分析仪",
+      "取回任务"
+    ],
+    "answer": "带任务标记的取回型分析仪须按具体地图和任务分别核对。不要按普通科学分析仪的标价处理。",
+    "url": "https://steamdb.info/patchnotes/27653889/",
+    "author": "CABO Studio",
+    "version": "1.5.2",
+    "locator": "VM/ZS_vanilla/gamedata/barter.json#/data/quest_retrive_analyzer_*",
+    "status": "reviewed",
+    "items": [
+      "quest_retrive_analyzer_anomaly_fire_big",
+      "quest_retrive_analyzer_anomaly_fire_medium",
+      "quest_retrive_analyzer_anomaly_gas_big",
+      "quest_retrive_analyzer_anomaly_gas_medium",
+      "quest_retrive_analyzer_forest",
+      "quest_retrive_analyzer_industrial_area",
+      "quest_retrive_analyzer_makeshift_camp",
+      "quest_retrive_analyzer_mall",
+      "quest_retrive_analyzer_swamp"
+    ],
+    "advice": "keep"
+  },
+  {
+    "id": "loot-drives",
+    "kind": "table",
+    "title": "普通 U 盘和锯木厂 U 盘",
+    "keywords": [
+      "U盘",
+      "普通U盘",
+      "锯木厂",
+      "任务U盘"
+    ],
+    "answer": "普通 U 盘有寻找两件的任务文案，适合作为预留参考。锯木厂、商场、工业区和扎科夫的任务 U 盘各有独立 ID，优先保留，不能相互抵扣。",
+    "url": "https://steamdb.info/patchnotes/27653889/",
+    "author": "CABO Studio",
+    "version": "1.5.2",
+    "locator": "VM/ZS_vanilla/languages/chinese_simplified/chinese_simplified.csv 条目 quest.desc.hunter_last_night_i_had_the_strangest、quest.objective.find_the_usb_drive_in_the_sawmill，另查 barter.json",
+    "status": "reviewed",
+    "items": [
+      "usb",
+      "quest_find_usb_sawmill",
+      "quest_dcm_mall_1",
+      "quest_dcm_mall_13",
+      "quest_dcm_ind_4",
+      "quest_dcm_zakov_5",
+      "quest_dcm_zakov_21"
+    ],
+    "advice": "keep"
+  },
+  {
+    "id": "loot-batteries",
+    "kind": "table",
+    "title": "汽车电池存在任务变体",
+    "keywords": [
+      "汽车电池",
+      "车电池",
+      "旅馆",
+      "扎科夫"
+    ],
+    "answer": "汽车旅馆的状况良好汽车电池、扎科夫的汽车电池都是专用品，不能按普通电池替代或变卖。",
+    "url": "https://steamdb.info/patchnotes/27653889/",
+    "author": "CABO Studio",
+    "version": "1.5.2",
+    "locator": "VM/ZS_vanilla/gamedata/barter.json#/data/quest_dcm_motel_1 和 quest_dcm_zakov_1",
+    "status": "reviewed",
+    "items": [
+      "quest_dcm_motel_1",
+      "quest_dcm_zakov_1"
+    ],
+    "advice": "keep"
+  },
+  {
+    "id": "loot-nosale",
+    "kind": "table",
+    "title": "三个不可交易的钥匙",
+    "keywords": [
+      "下水道门钥匙",
+      "实验室电梯钥匙",
+      "垃圾佬的钥匙"
+    ],
+    "answer": "这三把钥匙在原版物品表均被标为不可出售，留在钥匙区，按当前任务所需取用。",
+    "url": "https://steamdb.info/patchnotes/27653889/",
+    "author": "CABO Studio",
+    "version": "1.5.2",
+    "locator": "VM/ZS_vanilla/gamedata/key.json#/data/{key_sewer,key_laboratory_elevator,key_gears}/basic/can_be_sold",
+    "status": "reviewed",
+    "items": [
+      "key_sewer",
+      "key_laboratory_elevator",
+      "key_gears"
+    ],
+    "advice": "keep"
+  },
+  {
+    "id": "loot-igor",
+    "kind": "table",
+    "title": "生肉与绷带的需求线索",
+    "keywords": [
+      "生肉",
+      "绷带",
+      "伊戈尔",
+      "辐射肉"
+    ],
+    "answer": "本地任务文本存在生肉和绷带的交付线索。先查任务页，再决定是否烹饪生肉或清理绷带。不同任务的总需求不能直接当成本局缺口。",
+    "url": "https://steamdb.info/patchnotes/27653889/",
+    "author": "CABO Studio",
+    "version": "1.5.2",
+    "locator": "VM/ZS_vanilla/languages/chinese_simplified/chinese_simplified.csv 条目 quest.objective.find_10_raw_meat、collect_10_raw_meat、quest.desc.my_leg_is_still_not_fully_healed",
+    "status": "reviewed",
+    "items": [
+      "raw_meat",
+      "bandage"
+    ],
+    "advice": "keep"
+  },
+  {
+    "id": "loot-build",
+    "kind": "table",
+    "title": "先留完整组件，再拆多余件",
+    "keywords": [
+      "钻机",
+      "钻头",
+      "电线",
+      "灯泡",
+      "肥皂",
+      "螺母",
+      "基地升级"
+    ],
+    "answer": "先查正在跟踪的基地升级。钻机、电线、灯泡、肥皂和螺母可能要求原件，拆成废料不能交原件。未确认所需数量前先留。",
+    "url": "https://www.zero-sievert.wiki/items/zero-sievert-junk-items",
+    "author": "ZERO Sievert Wiki team",
+    "version": "1.5.2",
+    "locator": "What you’re holding 分类表、Tools and household objects 及 Scrap 段。来源适用 1.5 系列，物品 ID 已对照本机 27653889 版。",
+    "status": "reviewed",
+    "items": [
+      "drill",
+      "wires",
+      "bulb",
+      "soap",
+      "screw_nut"
+    ],
+    "advice": "keep"
+  },
+  {
+    "id": "loot-containers",
+    "kind": "table",
+    "title": "废料容器与库存统计",
+    "keywords": [
+      "弹药废料",
+      "废弃护甲",
+      "食物废料",
+      "废料",
+      "医疗用品废料",
+      "枪械废料"
+    ],
+    "answer": "按废料种类装入专用容器能节约仓位。核数时区分容器物品和内部储量，别把一个容器当作一份废料，也别与总量重复相加。",
+    "url": "https://www.zero-sievert.wiki/items/zero-sievert-junk-items",
+    "author": "ZERO Sievert Wiki team",
+    "version": "1.5.2",
+    "locator": "How to Store Scrap Without Filling Your Stash，六类容器。来源适用 1.5 系列，物品 ID 已对照本机 27653889 版。",
+    "status": "reviewed",
+    "items": [
+      "scrap_ammo",
+      "scrap_armor",
+      "scrap_food",
+      "scrap_material",
+      "scrap_med",
+      "scrap_weapon"
+    ],
+    "advice": "keep"
+  },
+  {
+    "id": "loot-keys",
+    "kind": "table",
+    "title": "商场门卡的用途",
+    "keywords": [
+      "商场枪店钥匙卡",
+      "商场地下秘密撤离点钥匙",
+      "商场数码产品店钥匙"
+    ],
+    "answer": "商场枪店、数码产品店和地下撤离门使用不同钥匙。准备继续跑商场时先留下对应的钥匙，别按普通贵重物品集中变卖。",
+    "url": "https://www.zero-sievert.wiki/items/zero-sievert-items",
+    "author": "ZERO Sievert Wiki team",
+    "version": "1.5.2",
+    "locator": "How to Run the Mall for High-Value Loot，第 6、7、10 步。来源适用 1.5 系列，物品 ID 已对照本机 27653889 版。 gamedata/key.json",
+    "status": "reviewed",
+    "items": [
+      "key_mall_guns_store",
+      "key_mall_tech_store",
+      "key_mall_extract"
+    ],
+    "advice": "keep"
+  },
+  {
+    "id": "loot-luxury",
+    "kind": "table",
+    "title": "稀有物品按独立 ID 处理",
+    "keywords": [
+      "苏联香槟",
+      "黑鱼子酱",
+      "哈瓦那雪茄盒",
+      "奢侈品"
+    ],
+    "answer": "1.5 加入奢侈变体。苏联香槟、黑鱼子酱、哈瓦那雪茄盒独立计数，不要并入普通消耗品仓位。",
+    "url": "https://www.zero-sievert.wiki/items/zero-sievert-junk-items",
+    "author": "ZERO Sievert Wiki team",
+    "version": "1.5.2",
+    "locator": "What Version 1.5 Changes About Sorting Loot，Luxury loot 行。本机 premium.json。来源适用 1.5 系列，物品 ID 已对照本机 27653889 版。",
+    "status": "reviewed",
+    "items": [
+      "champagne_soviet",
+      "caviar_black",
+      "cigar_havana"
+    ],
+    "advice": "uncertain"
+  },
+  {
+    "id": "loot-venom-safe",
+    "kind": "table",
+    "title": "旧版可卖表中的每日任务例外",
+    "keywords": [
+      "智能手机",
+      "腕表",
+      "金手表",
+      "银手链",
+      "金打火机",
+      "白色油漆",
+      "每日任务"
+    ],
+    "answer": "这组物品在旧表被列作变现候选，但均有每日任务的例外标识。不能依据旧表断言现版可全部卖掉。",
+    "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3835821003",
+    "author": "Venom",
+    "version": "1.4.13",
+    "locator": "Safe: Loot，Smartphone、Wristwatch、Gold Wristwatch、Golden zippo、Silver Bracelet、White paint 行及 Overview ¹ 脚注",
+    "status": "historical",
+    "items": [
+      "wristwatch",
+      "wristwatch_gold",
+      "zippo_gold",
+      "bracelet_silver",
+      "smartphone",
+      "paint_white"
+    ],
+    "advice": "uncertain"
+  },
+  {
+    "id": "loot-venom-smoke",
+    "kind": "table",
+    "title": "旧版补给品表中的红烟和蓝烟",
+    "keywords": [
+      "香烟",
+      "红烟",
+      "蓝烟"
+    ],
+    "answer": "旧表把两类香烟列在补给品变现栏，都带每日任务脚注。不能把它当成你本局的任务记录。",
+    "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3835821003",
+    "author": "Venom",
+    "version": "1.4.13",
+    "locator": "Safe: Supplies / Food & Drink 的两种 Cigarette 行及 ¹ 脚注",
+    "status": "historical",
+    "items": [
+      "red_cigarettes",
+      "blue_cigarettes"
+    ],
+    "advice": "uncertain"
+  },
+  {
+    "id": "loot-venom-ammo",
+    "kind": "table",
+    "title": "旧版制弹机四级材料线索",
+    "keywords": [
+      "制弹机4",
+      "弹药制造机4",
+      "制弹机",
+      "弹药废料",
+      "螺母"
+    ],
+    "answer": "旧表第四级涉及弹药废料、普通废料、螺母和钉子等。1.5 改过基地建造流程，只能据此找对应材料核对，不能套用旧数量。",
+    "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3835821003",
+    "author": "Venom",
+    "version": "1.4.13",
+    "locator": "Keep: Hideout，Scrap ammo、Scrap material、Screw nut、Nail 行中的 Ammo L4",
+    "status": "historical",
+    "items": [
+      "scrap_ammo",
+      "scrap_material",
+      "screw_nut",
+      "nail"
+    ],
+    "advice": "uncertain"
+  },
+  {
+    "id": "loot-venom-kitchen",
+    "kind": "table",
+    "title": "旧版厨房二级材料线索",
+    "keywords": [
+      "厨房2",
+      "厨房",
+      "勺子",
+      "食物废料",
+      "钉子"
+    ],
+    "answer": "二级厨房旧表涉及勺子、食物废料、普通废料和钉子等。优先核对当前升级页。",
+    "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3835821003",
+    "author": "Venom",
+    "version": "1.4.13",
+    "locator": "Keep: Hideout，Spoon、Scrap food、Scrap material、Nail 行中的 Kitchen L2",
+    "status": "historical",
+    "items": [
+      "spoon",
+      "scrap_food",
+      "scrap_material",
+      "nail"
+    ],
+    "advice": "uncertain"
+  },
+  {
+    "id": "loot-venom-med",
+    "kind": "table",
+    "title": "旧版医务室三级材料线索",
+    "keywords": [
+      "医务室3",
+      "医务室",
+      "肥皂",
+      "枕头",
+      "医疗用品废料"
+    ],
+    "answer": "旧表三级医务室涉及肥皂、枕头、医疗用品废料和普通废料等。这是历史线索，按游戏当前升级页核数。",
+    "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3835821003",
+    "author": "Venom",
+    "version": "1.4.13",
+    "locator": "Keep: Hideout，Soap、Pillow、Scrap medicine、Scrap material 中 Infirmary L3",
+    "status": "historical",
+    "items": [
+      "soap",
+      "pillow",
+      "scrap_med",
+      "scrap_material"
+    ],
+    "advice": "uncertain"
+  },
+  {
+    "id": "loot-venom-crystal",
+    "kind": "table",
+    "title": "旧版火焰水晶的配方用途",
+    "keywords": [
+      "火焰水晶",
+      "火水晶",
+      "注射剂"
+    ],
+    "answer": "旧版火焰水晶出现在多种注射剂配方中。即使暂时没有任务需要，也应先查计划制作的配方。",
+    "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3835821003",
+    "author": "Venom",
+    "version": "1.4.13",
+    "locator": "Keep: Crafting / Fire crystal",
+    "status": "historical",
+    "items": [
+      "cristallo_red"
+    ],
+    "advice": "uncertain"
+  },
+  {
+    "id": "loot-venom-igor",
+    "kind": "table",
+    "title": "旧版任务保留线索",
+    "keywords": [
+      "伊戈尔",
+      "绷带",
+      "生肉",
+      "U盘"
+    ],
+    "answer": "旧版列出普通绷带、生肉和普通 U 盘的交付用途。数量与当前任务页不一致时应以当前游戏记录为准。",
+    "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3835821003",
+    "author": "Venom",
+    "version": "1.4.13",
+    "locator": "Keep: Crafting 的 Bandage、Raw meat、USB 三行",
+    "status": "historical",
+    "items": [
+      "raw_meat",
+      "bandage",
+      "usb"
+    ],
+    "advice": "uncertain"
+  },
+  {
+    "id": "loot-chart-grid",
+    "kind": "chart",
+    "title": "一图流 · 单格物资优先看哪些",
+    "keywords": [
+      "一图流",
+      "物品去留",
+      "变现",
+      "清仓",
+      "单格",
+      "物品统计表"
+    ],
+    "answer": "按本机原版单格基础价值从高到低，智能手机 7000、金手表 6800、固态硬盘 6500、金打火机 4200、腕表 3500、银手链 3200。都能卖，但要先排除委托、升级和预留量，再按商人实价选择。",
+    "url": "https://steamdb.info/patchnotes/27653889/",
+    "author": "寻迹整理 · CABO Studio 游戏数据",
+    "version": "1.5.2",
+    "locator": "寻迹自制单格价值图。原始统计字段为 VM/ZS_vanilla/gamedata/barter.json 的 basic.value 和 stack_max。构建页仅核对版本",
+    "status": "reviewed",
+    "items": [
+      "smartphone",
+      "wristwatch_gold",
+      "ssd",
+      "zippo_gold",
+      "wristwatch",
+      "bracelet_silver"
+    ],
+    "advice": "uncertain"
+  },
+  {
+    "id": "loot-chart-container",
+    "kind": "chart",
+    "title": "一图流 · 区分废料容器和材料数量",
+    "keywords": [
+      "废料容器",
+      "一图流",
+      "仓库",
+      "统计",
+      "罐子"
+    ],
+    "answer": "六种废料容器与对应材料一一匹配，分弹药、护甲、食物、普通、医疗和武器。钉子、螺母另有容器。没读到内部数量时不能直接按外壳数量计算储量。",
+    "url": "https://steamdb.info/patchnotes/27653889/",
+    "author": "寻迹整理 · CABO Studio 游戏数据",
+    "version": "1.5.2",
+    "locator": "寻迹自制容器对照图。VM/ZS_vanilla/gamedata/container.json#/data/container_scrap_*/container/item_id，另见 container_nail、container_screw_nut。构建页仅核对版本",
+    "status": "reviewed",
+    "items": [
+      "container_scrap_ammo",
+      "container_scrap_armor",
+      "container_scrap_food",
+      "container_scrap_material",
+      "container_scrap_med",
+      "container_scrap_weapon",
+      "container_nail",
+      "container_screw_nut"
+    ],
+    "advice": "keep"
+  },
+  {
+    "id": "loot-chart-sort",
+    "kind": "chart",
+    "title": "一图流 · 清仓前的四步判断",
+    "keywords": [
+      "哪些能卖",
+      "哪些要留",
+      "一图流",
+      "整理仓库",
+      "优先留"
+    ],
+    "answer": "先锁定任务品和钥匙，再按任务与跟踪项目预留完整材料，随后保留自己要用的补给，最后比较多余物品的出售和拆解收益。只有“能卖”标志时，仍然不知道本局是否有剩余。",
+    "url": "https://www.zero-sievert.wiki/items/zero-sievert-junk-items",
+    "author": "寻迹整理 · ZERO Sievert Wiki team",
+    "version": "1.5.2",
+    "locator": "分类表 What you’re holding。寻迹结合本机 27653889 版物品的 can_be_sold、quest_item 和 scrap 字段整理。",
+    "status": "reviewed",
+    "items": [],
+    "advice": "uncertain"
+  },
+  {
+    "id": "loot-chart-bunker",
+    "kind": "chart",
+    "title": "旧版基地模块图示",
+    "keywords": [
+      "一图流",
+      "模块图",
+      "升级",
+      "制弹机",
+      "厨房",
+      "医务室"
+    ],
+    "answer": "旧图右侧并列展示厨房、医务室、制弹机等模块，左侧为安装位置。1.5 系列已改为房间内直接建造；当前用量必须查看本局升级面板，不能照旧图推算。",
+    "url": "https://gamerhour.net/guides/zero-sievert-base-building-guide/",
+    "author": "Yllamiii",
+    "version": "2022 抢先体验版",
+    "locator": "Base Building Guide，Base-Building-Guide-Zero-Sievert-3.jpg，旧版安装菜单中央左侧槽位和右侧模块图例。",
+    "status": "historical",
+    "items": [
+      "base_ammo_1"
+    ],
+    "advice": "uncertain"
+  },
+  {
+    "id": "loot-chart-tacti",
+    "kind": "chart",
+    "title": "旧模块材料一图流待核",
+    "keywords": [
+      "一图流",
+      "模块材料",
+      "TactiCat"
+    ],
+    "answer": "可确认攻略版本为 0.26.1。原图材料数量未能读取，仅留入口，不据此推算任何当前用量。",
+    "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2891627017",
+    "author": "TactiCat",
+    "version": "0.26.1",
+    "locator": "Cheat Sheet 标题及版本。原图表格内容待核对。",
+    "status": "candidate",
+    "items": [],
+    "advice": "uncertain"
+  }
+]

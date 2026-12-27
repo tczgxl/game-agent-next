@@ -1,0 +1,722 @@
+[
+  {
+    "id": "bili-eye-for-value",
+    "kind": "gun",
+    "title": "为什么实际卖价和图鉴不同",
+    "keywords": [
+      "利动人心",
+      "只为牟利",
+      "卖价不同",
+      "物品售价",
+      "出售价格"
+    ],
+    "answer": "视频里的售价技能在本机中文界面叫「利动人心」。它能让玩家在局内看到价格，并为售价加 5%。交易难度里的出售倍率也会影响到手金额，清仓前请看商人实际报价。",
+    "url": "https://www.bilibili.com/video/BV11jSmY3Ep2/?p=1&t=145",
+    "author": "迴梦",
+    "version": "1.5.2",
+    "locator": "P1 02:25 · 2024-11-03，未标补丁号 · 画面与本机 27653889 交叉核对，中文表 2765–2766、2307 行",
+    "status": "reviewed"
+  },
+  {
+    "id": "bili-favor-traders",
+    "kind": "gun",
+    "title": "优先供应影响的是商人商品数量",
+    "keywords": [
+      "商人之友",
+      "优先供应",
+      "商人库存",
+      "商店库存"
+    ],
+    "answer": "旧视频里增加供货的技能，在本机叫「优先供应」。该技能改变商人提供的商品数量，不能用来判断你仓库中某件材料有没有用。",
+    "url": "https://www.bilibili.com/video/BV11jSmY3Ep2/?p=1&t=425",
+    "author": "迴梦",
+    "version": "1.5.2",
+    "locator": "P1 07:05 · 2024-11-03，未标补丁号 · 画面与本机 27653889 交叉核对，中文表 2772–2773 行",
+    "status": "reviewed"
+  },
+  {
+    "id": "bili-marauder-modern",
+    "kind": "gun",
+    "title": "如何区分 Marauder 700 的两种型号",
+    "keywords": [
+      "Marauder 700 现代",
+      "Marauder 700 现代款",
+      "Marauder 700 区别",
+      "现代版步枪"
+    ],
+    "answer": "视频悬停的是现代款。本机原版同名系列有两条记录，现代款重 3.5 kg，基础伤害 65，普通款重 4.2 kg，基础伤害 55。先核对名称后缀，别将两款混在一起比较。",
+    "url": "https://www.bilibili.com/video/BV11jSmY3Ep2/?p=1&t=810",
+    "author": "迴梦",
+    "version": "1.5.2",
+    "locator": "P1 13:30 · 2024-11-03，未标补丁号 · 画面与本机 27653889 交叉核对，物品表 r700_modern、r700_1",
+    "status": "reviewed"
+  },
+  {
+    "id": "bili-sha12",
+    "kind": "gun",
+    "title": "Sha-12 的负重与弹药匹配",
+    "keywords": [
+      "Sha-12 负重",
+      "Sha12 负重",
+      "Sha-12 弹药",
+      "毕业装备重量"
+    ],
+    "answer": "视频第二个装备槽里的 Sha-12 单件重 6 kg，弹匣容量 10，与本机原版基础记录一致。准备带它出发时，先从负重预算里扣掉武器本身，再按弹药类型核对库存。",
+    "url": "https://www.bilibili.com/video/BV11jSmY3Ep2/?p=1&t=880",
+    "author": "迴梦",
+    "version": "1.5.2",
+    "locator": "P1 14:40 · 2024-11-03，未标补丁号 · 画面与本机 27653889 交叉核对，物品表 ash12",
+    "status": "reviewed"
+  },
+  {
+    "id": "bili-chimera",
+    "kind": "gun",
+    "title": "NC 47 CHIMERA 的视频面板为何对不上图鉴",
+    "keywords": [
+      "NC 47 CHIMERA",
+      "NC47 面板",
+      "视频伤害",
+      "攻略数值不一样"
+    ],
+    "answer": "旧片里的 NC 47 CHIMERA 面板和本机基础值有差异。原版表记录的基础伤害是 21，重量 3.7 kg，弹匣容量 30。对照视频前先检查游戏版本和已装配件。",
+    "url": "https://www.bilibili.com/video/BV11jSmY3Ep2/?p=1&t=1020",
+    "author": "迴梦",
+    "version": "1.5.2",
+    "locator": "P1 17:00 · 2024-11-03，未标补丁号 · 画面与本机 27653889 交叉核对，物品表 mk47。旧片画面伤害 22，不作为现版基础伤害",
+    "status": "reviewed"
+  },
+  {
+    "id": "bili-penetration",
+    "kind": "gun",
+    "title": "穿透射击的技能说明",
+    "keywords": [
+      "穿透射击",
+      "武器专精穿透"
+    ],
+    "answer": "「穿透射击」描述的是游戏中子弹穿过第一个目标的效果。不要把这项技能直接换算成枪械图鉴里的额外基础伤害。",
+    "url": "https://www.bilibili.com/video/BV11jSmY3Ep2/?p=1&t=1335",
+    "author": "迴梦",
+    "version": "1.5.2",
+    "locator": "P1 22:15 · 2024-11-03，未标补丁号 · 画面与本机 27653889 交叉核对，中文表 2578–2579 行",
+    "status": "reviewed"
+  },
+  {
+    "id": "bili-vital",
+    "kind": "gun",
+    "title": "一发入魂与基础伤害的关系",
+    "keywords": [
+      "一发入魂",
+      "武器专精一发入魂"
+    ],
+    "answer": "「一发入魂」面板说明包含短暂悬停条件，触发后可忽略部分护甲。它不保证每次命中都击倒游戏里的敌人。",
+    "url": "https://www.bilibili.com/video/BV11jSmY3Ep2/?p=1&t=1405",
+    "author": "迴梦",
+    "version": "1.5.2",
+    "locator": "P1 23:25 · 2024-11-03，未标补丁号 · 画面与本机 27653889 交叉核对，中文表 2590–2591 行",
+    "status": "reviewed"
+  },
+  {
+    "id": "bili-quick-move",
+    "kind": "gun",
+    "title": "转移战利品时怎么区分仓库和装备栏",
+    "keywords": [
+      "仓库快速移动",
+      "转移物品",
+      "快速移动物品",
+      "快速转移"
+    ],
+    "answer": "先确认打开的是储存点，再用「快速移动」绑定键加点击，在随身物品和当前仓库页之间转移。旧视频里绑定的是左 Ctrl，自定义按键以本机控制设置为准。装备槽与快捷栏另有用途，统计时别重复相加。",
+    "url": "https://www.bilibili.com/video/BV11jSmY3Ep2/?p=1&t=775",
+    "author": "迴梦",
+    "version": "1.5.2",
+    "locator": "P1 12:55 · 2024-11-03，未标补丁号 · 画面与本机 27653889 交叉核对，中文表 2742、6138 行。视频画面与 1.5.2 布局可能不同",
+    "status": "reviewed"
+  },
+  {
+    "id": "bili-first-job",
+    "kind": "route",
+    "title": "开局先确认酒保的任务目标",
+    "keywords": [
+      "第一个任务",
+      "第一单",
+      "酒保开局",
+      "新手第一步"
+    ],
+    "answer": "先在地堡找酒保接任务，接受后在个人终端的任务页确认目标。视频画面中列出的多种奖励是选项，别把奖励当成需要上交的材料。",
+    "url": "https://www.bilibili.com/video/BV1ouDrY1ECx/?p=2&t=40",
+    "author": "PD421",
+    "version": "1.5.2",
+    "locator": "P2 00:40 · 专辑标注 1.1，含后补片段 · 画面与本机 27653889 交叉核对，中文表 1368、1371 行",
+    "status": "reviewed"
+  },
+  {
+    "id": "bili-extract-forest",
+    "kind": "route",
+    "title": "森林撤离时怎么知道自己进了圈",
+    "keywords": [
+      "森林撤离",
+      "撤离倒计时",
+      "绿色烟雾"
+    ],
+    "answer": "按个人终端地图上的绿色标记寻找撤离区。进入区域后看屏幕倒计时，停留到结束。旧视频中的绿色烟雾可协助辨认，具体方向随本局生成变化。",
+    "url": "https://www.bilibili.com/video/BV1ouDrY1ECx/?p=2&t=180",
+    "author": "PD421",
+    "version": "1.5.2",
+    "locator": "P2 03:00 · 专辑标注 1.1，含后补片段 · 画面与本机 27653889 交叉核对，中文表 1191、1371、4598、4678、4760 行",
+    "status": "reviewed"
+  },
+  {
+    "id": "bili-valuable-object",
+    "kind": "route",
+    "title": "贵重物品任务去哪里找",
+    "keywords": [
+      "酒保贵重物品",
+      "森林贵重物品",
+      "村庄以南",
+      "贵重物品任务"
+    ],
+    "answer": "从森林村庄向南找任务描述中的包，带回里面的目标物。在「贵重物品」任务交付前把这件目标物单独保留，普通高价战利品不能替代。",
+    "url": "https://www.bilibili.com/video/BV1ouDrY1ECx/?p=2&t=250",
+    "author": "PD421",
+    "version": "1.5.2",
+    "locator": "P2 04:10 · 专辑标注 1.1，含后补片段 · 画面与本机 27653889 交叉核对，中文表 1898–1900 行",
+    "status": "reviewed"
+  },
+  {
+    "id": "bili-orel",
+    "kind": "route",
+    "title": "临时营地通往工业区的主线目标",
+    "keywords": [
+      "临时营地火车站",
+      "奥廖尔",
+      "清除阻碍",
+      "工业区怎么解锁"
+    ],
+    "answer": "临时营地旧火车站这一段，酒保要处理的是奥廖尔。完成后回去交任务，再找绿军的阿尔特莫维奇查看后续。",
+    "url": "https://www.bilibili.com/video/BV1ouDrY1ECx/?p=2&t=565",
+    "author": "PD421",
+    "version": "1.5.2",
+    "locator": "P2 09:25 · 专辑标注 1.1，含后补片段 · 画面与本机 27653889 交叉核对，中文表 2037、2539 行",
+    "status": "reviewed"
+  },
+  {
+    "id": "bili-valve-shortcut",
+    "kind": "route",
+    "title": "旧版沼泽下水道入口示范",
+    "keywords": [
+      "沼泽捷径",
+      "阀门捷径",
+      "土匪窝下水道"
+    ],
+    "answer": "旧片建议先找另一个下水道入口，把土匪窝一侧的捷径留作返回路线。该路线依赖地图与补丁，当前局以实际入口和交互提示为准。",
+    "url": "https://www.bilibili.com/video/BV1ouDrY1ECx/?p=3&t=5",
+    "author": "PD421",
+    "version": "1.1",
+    "locator": "P3 00:05 · 专辑标注 1.1，含后补片段 · 原片画面字幕 00:05 与 02:47，未核对当前地图",
+    "status": "historical"
+  },
+  {
+    "id": "bili-lab-key",
+    "kind": "route",
+    "title": "实验室探险第一阶段的钥匙在哪",
+    "keywords": [
+      "实验室入口钥匙",
+      "损坏的实验室钥匙卡",
+      "马拉特",
+      "实验室探险"
+    ],
+    "answer": "按当前任务说明，到工业区西北角列车坟场寻找马拉特的基地，拿回损坏的实验室钥匙卡。即使物品名里带“损坏”，提交给酒保前也先保留。",
+    "url": "https://www.bilibili.com/video/BV1ouDrY1ECx/?p=4&t=5",
+    "author": "PD421",
+    "version": "1.5.2",
+    "locator": "P4 00:05 · 专辑标注 1.1，含后补片段 · 画面与本机 27653889 交叉核对，中文表 751、2040、2061–2063 行",
+    "status": "reviewed"
+  },
+  {
+    "id": "bili-lab-backup",
+    "kind": "route",
+    "title": "实验室入口钥匙丢了怎么办",
+    "keywords": [
+      "实验室钥匙丢了",
+      "实验室备用卡",
+      "钥匙卡丢失"
+    ],
+    "answer": "先确认已把损坏的卡交回并推进到复制钥匙这一步。任务文本说明此后可找酒保补买。入口卡与实验室主房间、库房卡分别列名，不能混用。",
+    "url": "https://www.bilibili.com/video/BV1ouDrY1ECx/?p=4&t=75",
+    "author": "PD421",
+    "version": "1.5.2",
+    "locator": "P4 01:15 · 专辑标注 1.1，含后补片段 · 画面与本机 27653889 交叉核对，中文表 862–863、870、2038 行",
+    "status": "reviewed"
+  },
+  {
+    "id": "bili-flood",
+    "kind": "route",
+    "title": "铁路被水淹了该去哪里",
+    "keywords": [
+      "铁路被淹",
+      "沼泽关阀门",
+      "下水道控制阀",
+      "关闭阀门"
+    ],
+    "answer": "铁路积水任务要进入沼泽下水道。找到控制阀门，等出现交互提示后关闭，回到任务页检查该目标是否完成。",
+    "url": "https://www.bilibili.com/video/BV1ouDrY1ECx/?p=4&t=355",
+    "author": "PD421",
+    "version": "1.5.2",
+    "locator": "P4 05:55 · 专辑标注 1.1，含后补片段 · 画面与本机 27653889 交叉核对，中文表 2123、2515、2529 行，另见 P3 的路线补充",
+    "status": "reviewed"
+  },
+  {
+    "id": "bili-zakov-bridge",
+    "kind": "route",
+    "title": "通往扎科夫的桥需要准备什么",
+    "keywords": [
+      "通往扎科夫的桥",
+      "输电塔修理包",
+      "商场东北部"
+    ],
+    "answer": "先留好任务给的修理包。商场东北部有通向输电塔区域的地下通道，准备抗辐射药片或防护装备再出发。别把这次输电塔维修和临时营地的无线电塔任务混淆。",
+    "url": "https://www.bilibili.com/video/BV1ouDrY1ECx/?p=6&t=5",
+    "author": "PD421",
+    "version": "1.5.2",
+    "locator": "P6 00:05 · 专辑标注 1.1，含后补片段 · 画面与本机 27653889 交叉核对，中文表 2824–2825、2051 行",
+    "status": "reviewed"
+  },
+  {
+    "id": "bili-return-orel",
+    "kind": "route",
+    "title": "卷土重来为什么又要找奥廖尔",
+    "keywords": [
+      "卷土重来",
+      "再度清除阻碍",
+      "奥廖尔第二次",
+      "酒保补货"
+    ],
+    "answer": "「卷土重来」是旧火车站的后续委托。按任务页面核对这次的目标，之前主线处理过奥廖尔不表示这次已经完成。任务说明提到相关弹药要等下一次补货。",
+    "url": "https://www.bilibili.com/video/BV1ouDrY1ECx/?p=6&t=21",
+    "author": "PD421",
+    "version": "1.5.2",
+    "locator": "P6 00:21 · 专辑标注 1.1，含后补片段 · 画面与本机 27653889 交叉核对，中文表 3103–3104 行",
+    "status": "reviewed"
+  },
+  {
+    "id": "bili-new-devil",
+    "kind": "route",
+    "title": "地下魔影的位置",
+    "keywords": [
+      "地下魔影",
+      "新的恶魔",
+      "商场停车场恶魔",
+      "停车场观察者"
+    ],
+    "answer": "旧版攻略标题里的「新的恶魔」在本机任务表里叫「地下魔影」。目标是商场地下停车场的特殊观察者。",
+    "url": "https://www.bilibili.com/video/BV1ouDrY1ECx/?p=6&t=53",
+    "author": "PD421",
+    "version": "1.5.2",
+    "locator": "P6 00:53 · 专辑标注 1.1，含后补片段 · 画面与本机 27653889 交叉核对，中文表 3109–3111、3818 行",
+    "status": "reviewed"
+  },
+  {
+    "id": "bili-before-wishes",
+    "kind": "route",
+    "title": "观察者基地与最终选择的衔接",
+    "keywords": [
+      "观察者基地入口",
+      "观察者基地地下",
+      "六个开关"
+    ],
+    "answer": "这段旧片末尾进入许愿界面。若尚未推进到这里，而任务页列出了关闭机器的多项目标，先按本机任务说明去城市公园找地下通道，逐项检查六台机器的开关。",
+    "url": "https://www.bilibili.com/video/BV1ouDrY1ECx/?p=9&t=260",
+    "author": "PD421",
+    "version": "1.5.2",
+    "locator": "P9 04:20 · 专辑标注 1.1，含后补片段 · 画面与本机 27653889 交叉核对，原片仅确认进入许愿界面的衔接。前置路线与目标取自中文表 2846–2854 行",
+    "status": "reviewed"
+  },
+  {
+    "id": "bili-wishes",
+    "kind": "route",
+    "title": "结局选择有哪些选项（剧透）",
+    "keywords": [
+      "许愿选项",
+      "复活伊戈尔",
+      "隐藏结局选项",
+      "四个结局"
+    ],
+    "answer": "原片画面展示了四个愿望，本机也有对应的选项文本，分别涉及复活伊戈尔和垃圾佬、永生、财富与和平。你的进度是否满足显示条件，需以本次界面为准。",
+    "url": "https://www.bilibili.com/video/BV1ouDrY1ECx/?p=10&t=95",
+    "author": "PD421",
+    "version": "1.5.2",
+    "locator": "P10 01:35 · 专辑标注 1.1，含后补片段 · 画面与本机 27653889 交叉核对，中文表 3113–3116 行，仅确认选项文本",
+    "status": "reviewed"
+  },
+  {
+    "id": "bili-intro",
+    "kind": "route",
+    "title": "全任务攻略前言与分集索引",
+    "keywords": [
+      "攻略前言",
+      "全任务目录",
+      "PD421"
+    ],
+    "answer": "第一集是前言。按目录，酒保任务从第二集开始，新手教程补录在第十五集。",
+    "url": "https://www.bilibili.com/video/BV1ouDrY1ECx/?p=1&t=13",
+    "author": "PD421",
+    "version": "1.1",
+    "locator": "P1 00:13 · 专辑标注 1.1，含后补片段 · 仅采信分集目录，抽查画面为黑屏，无公开字幕",
+    "status": "candidate"
+  },
+  {
+    "id": "bili-mall-shops",
+    "kind": "route",
+    "title": "商场侦察要找哪五家店",
+    "keywords": [
+      "商场侦察",
+      "商场五家店",
+      "Woody",
+      "伍迪",
+      "Abibas",
+      "Lio-ju",
+      "Skaruvski",
+      "药店",
+      "珠宝店"
+    ],
+    "answer": "打开个人终端核对五个定位目标，分别是 Woody 酒吧、Abibas 鞋店、Lio-ju 服装店、药店和 Skaruvski 珠宝店。看到对应进度为 1/1 即可，不必带回五家店的商品。",
+    "url": "https://www.bilibili.com/video/BV1ouDrY1ECx/?p=5&t=124",
+    "author": "PD421",
+    "version": "1.5.2",
+    "locator": "P5 02:04 · 专辑标注 1.1，含后补片段 · 画面与本机 27653889 交叉核对，中文表 2097、2531–2535 行",
+    "status": "reviewed"
+  },
+  {
+    "id": "bili-grid-documents",
+    "kind": "route",
+    "title": "通往扎科夫的桥放不下来，电网文件在哪",
+    "keywords": [
+      "电网文件",
+      "商场后门",
+      "商场地下",
+      "放下吊桥",
+      "扎科夫大桥"
+    ],
+    "answer": "如果当前委托是「电网文件」，先去商场地下北部、后门附近搜查，把文件带回交任务。输电塔维修是另一项目标，出发前确认当前任务要求。",
+    "url": "https://www.bilibili.com/video/BV1ouDrY1ECx/?p=7&t=5",
+    "author": "PD421",
+    "version": "1.5.2",
+    "locator": "P7 00:05 · 专辑标注 1.1，含后补片段 · 画面与本机 27653889 交叉核对，中文表 2809–2810、2824–2825 行",
+    "status": "reviewed"
+  },
+  {
+    "id": "bili-watcher-entrance",
+    "kind": "route",
+    "title": "酒保让侦察的观察者总部入口在哪",
+    "keywords": [
+      "观察者总部",
+      "总部入口",
+      "观察者基地",
+      "大型广场",
+      "扎科夫"
+    ],
+    "answer": "从扎科夫城北的大型广场附近找总部入口。酒保的侦察任务先看「寻找观察者总部的入口」这一项，后续行动等交任务后再安排。",
+    "url": "https://www.bilibili.com/video/BV1ouDrY1ECx/?p=7&t=425",
+    "author": "PD421",
+    "version": "1.5.2",
+    "locator": "P7 07:05 · 专辑标注 1.1，含后补片段 · 画面与本机 27653889 交叉核对，中文表 2842、2852 行",
+    "status": "reviewed"
+  },
+  {
+    "id": "bili-psi-elevator",
+    "kind": "route",
+    "title": "灵能头盔任务怎么找实验室电梯卡",
+    "keywords": [
+      "灵能头盔",
+      "弗罗洛夫博士",
+      "电梯卡",
+      "实验室电梯",
+      "油厂"
+    ],
+    "answer": "先去工业区油厂搜查上锁的房间，沿弗罗洛夫博士的线索找电梯钥匙卡。拿到卡后先留着，下一步要回临时营地实验室乘电梯。",
+    "url": "https://www.bilibili.com/video/BV1ouDrY1ECx/?p=8&t=40",
+    "author": "PD421",
+    "version": "1.5.2",
+    "locator": "P8 00:40 · 专辑标注 1.1，含后补片段 · 画面与本机 27653889 交叉核对，中文表 2829、2833–2834 行",
+    "status": "reviewed"
+  },
+  {
+    "id": "bili-psi-board",
+    "kind": "route",
+    "title": "实验室刷卡后要带回什么",
+    "keywords": [
+      "实验室刷卡",
+      "灵能头盔",
+      "研究机器",
+      "电路板",
+      "钥匙卡"
+    ],
+    "answer": "带电梯钥匙卡去临时营地实验室。进入研究区后，按任务要求从研究机器里取回电路板。交任务前先保留这块任务电路板，别据此把所有普通零件都锁起来。",
+    "url": "https://www.bilibili.com/video/BV1ouDrY1ECx/?p=8&t=285",
+    "author": "PD421",
+    "version": "1.5.2",
+    "locator": "P8 04:45 · 专辑标注 1.1，含后补片段 · 画面与本机 27653889 交叉核对，画面仅确认刷卡步骤，取回目标见中文表 2833–2834 行",
+    "status": "reviewed"
+  },
+  {
+    "id": "bili-psi-crystal",
+    "kind": "route",
+    "title": "揭开水晶之谜前别漏了头盔",
+    "keywords": [
+      "揭开水晶之谜",
+      "紫色水晶",
+      "沼泽水晶",
+      "灵能头盔",
+      "外神"
+    ],
+    "answer": "任务推进到面对水晶时，出发前确认已带上灵能头盔，再去沼泽。若任务仍是升级头盔，先按任务页完成实验室步骤。",
+    "url": "https://www.bilibili.com/video/BV1ouDrY1ECx/?p=8&t=635",
+    "author": "PD421",
+    "version": "1.5.2",
+    "locator": "P8 10:35 · 专辑标注 1.1，含后补片段 · 画面与本机 27653889 交叉核对，中文表 2829、2833、2835–2836 行",
+    "status": "reviewed"
+  },
+  {
+    "id": "bili-revelations",
+    "kind": "route",
+    "title": "启示录需要搜查哪两处",
+    "keywords": [
+      "启示录",
+      "研究员办公室",
+      "公寓二楼",
+      "中心区",
+      "旧共产主义城区"
+    ],
+    "answer": "水晶之后接到「启示录」，先到城市西北找研究者的办公室，再去中心区与旧共产主义城区交界的公寓二楼找他的住处。任务线索涉及两处，别只查办公室。",
+    "url": "https://www.bilibili.com/video/BV1ouDrY1ECx/?p=8&t=810",
+    "author": "PD421",
+    "version": "1.5.2",
+    "locator": "P8 13:30 · 专辑标注 1.1，含后补片段 · 画面与本机 27653889 交叉核对，片中显示任务开头，地点据中文表 2838–2839 行",
+    "status": "reviewed"
+  },
+  {
+    "id": "bili-motel-officer",
+    "kind": "route",
+    "title": "汽车旅馆任务文件在哪个房间",
+    "keywords": [
+      "汽车旅馆",
+      "尤利·安东诺夫",
+      "参谋文件",
+      "旅馆公文包",
+      "停车场感染源",
+      "临时营地"
+    ],
+    "answer": "绿军委托先清理停车场感染源，再到汽车旅馆最里面的房间，从尤利·安东诺夫身上取回文件并保留到交付。若当前任务写的是「汽车旅馆公文包」，另查右下角房间。",
+    "url": "https://www.bilibili.com/video/BV1ouDrY1ECx/?p=11&t=266",
+    "author": "PD421",
+    "version": "1.5.2",
+    "locator": "P11 04:26 · 专辑标注 1.1，含后补片段 · 画面与本机 27653889 交叉核对，中文表 2118、2510、3306 行",
+    "status": "reviewed"
+  },
+  {
+    "id": "bili-join-green",
+    "kind": "route",
+    "title": "加入绿军会影响哪一方",
+    "keywords": [
+      "绿军声望",
+      "加入绿军",
+      "参军",
+      "敌对阵营",
+      "深红公司"
+    ],
+    "answer": "确认加入绿军后，绿军声望上限变为 1000，可以逐步解锁新装备和额外任务。深红公司会与你敌对，选择前确认还想做哪些委托。",
+    "url": "https://www.bilibili.com/video/BV1ouDrY1ECx/?p=12&t=5",
+    "author": "PD421",
+    "version": "1.5.2",
+    "locator": "P12 00:05 · 专辑标注 1.1，含后补片段 · 画面与本机 27653889 交叉核对，中文表 1176 行，旧片阵营译名与本机不同",
+    "status": "reviewed"
+  },
+  {
+    "id": "bili-bunker-cameras",
+    "kind": "route",
+    "title": "绿军要拆几台地堡摄像头",
+    "keywords": [
+      "绿军内鬼",
+      "地堡摄像头",
+      "拆除监控",
+      "间谍"
+    ],
+    "answer": "绿军内鬼任务要在地堡寻找并拆除三台监控，对照任务页检查 1 号、2 号和 3 号的完成状态。这个步骤不用为安装摄像头预留普通物资。",
+    "url": "https://www.bilibili.com/video/BV1ouDrY1ECx/?p=12&t=180",
+    "author": "PD421",
+    "version": "1.5.2",
+    "locator": "P12 03:00 · 专辑标注 1.1，含后补片段 · 画面与本机 27653889 交叉核对，中文表 2500、2520–2522 行",
+    "status": "reviewed"
+  },
+  {
+    "id": "bili-mall-outpost",
+    "kind": "route",
+    "title": "绿军商场前哨站选址去哪确认",
+    "keywords": [
+      "超市装卸区",
+      "绿军商场前哨站",
+      "商场侦察选址"
+    ],
+    "answer": "接到绿军前哨站选址的委托后，进入商场，找到超市装卸区，再向南查看空地。此任务和酒保的五家店侦察分别记进度。",
+    "url": "https://www.bilibili.com/video/BV1ouDrY1ECx/?p=12&t=285",
+    "author": "PD421",
+    "version": "1.5.2",
+    "locator": "P12 04:45 · 专辑标注 1.1，含后补片段 · 画面与本机 27653889 交叉核对，中文表 2499、2531–2535 行",
+    "status": "reviewed"
+  },
+  {
+    "id": "bili-mall-assassins",
+    "kind": "route",
+    "title": "绿军商场前哨站任务的三个地点",
+    "keywords": [
+      "商场杀手",
+      "深红公司杀手",
+      "Lio-ju",
+      "Abibas",
+      "数码产品店"
+    ],
+    "answer": "绿军商场任务中，按委托提示检查三处，分别是 Lio-ju 服装店、Abibas 鞋店与工具店附近、数码产品店。",
+    "url": "https://www.bilibili.com/video/BV1ouDrY1ECx/?p=12&t=425",
+    "author": "PD421",
+    "version": "1.5.2",
+    "locator": "P12 07:05 · 专辑标注 1.1，含后补片段 · 画面与本机 27653889 交叉核对，中文表 2495 行",
+    "status": "reviewed"
+  },
+  {
+    "id": "bili-zakov-gps",
+    "kind": "route",
+    "title": "扎科夫工地的 GPS 定位器放在哪",
+    "keywords": [
+      "扎科夫工地",
+      "GPS定位器",
+      "扎科夫营地",
+      "工地中央"
+    ],
+    "answer": "任务页写着「在扎科夫的工地放置GPS」时，先留好定位器。去扎科夫东南的工地，走到中央找放置提示。另一条临时营地前哨站任务也会用到定位器，以当前任务的地图为准。",
+    "url": "https://www.bilibili.com/video/BV1ouDrY1ECx/?p=12&t=530",
+    "author": "PD421",
+    "version": "1.5.2",
+    "locator": "P12 08:50 · 专辑标注 1.1，含后补片段 · 画面与本机 27653889 交叉核对，中文表 2745–2747、2498 行",
+    "status": "reviewed"
+  },
+  {
+    "id": "bili-captains",
+    "kind": "route",
+    "title": "小队队长目标分别在哪几张图",
+    "keywords": [
+      "小队队长",
+      "绿军阵营任务",
+      "五张地图"
+    ],
+    "answer": "如果任务页列出了五名小队队长，逐项检查森林、临时营地、工业区、商场和沼泽。只缺一项时，按任务页对应地图安排下次出发。",
+    "url": "https://www.bilibili.com/video/BV1ouDrY1ECx/?p=12&t=740",
+    "author": "PD421",
+    "version": "1.5.2",
+    "locator": "P12 12:20 · 专辑标注 1.1，含后补片段 · 画面与本机 27653889 交叉核对，中文表 2548–2552 行",
+    "status": "reviewed"
+  },
+  {
+    "id": "bili-missing-convoy",
+    "kind": "route",
+    "title": "深红公司清理港口后怎么找失踪车队",
+    "keywords": [
+      "失踪车队",
+      "运送物资",
+      "深红公司车队",
+      "清理港口",
+      "森林车队"
+    ],
+    "answer": "深红公司在清理港口后的物资车队委托，最后线索指向森林。先看委托人和任务描述，确认是这一支线后去森林调查。",
+    "url": "https://www.bilibili.com/video/BV1ouDrY1ECx/?p=13&t=305",
+    "author": "PD421",
+    "version": "1.5.2",
+    "locator": "P13 05:05 · 专辑标注 1.1，含后补片段 · 画面与本机 27653889 交叉核对，中文表 2505 行",
+    "status": "reviewed"
+  },
+  {
+    "id": "bili-join-crimson",
+    "kind": "route",
+    "title": "加入深红公司后绿军会怎样",
+    "keywords": [
+      "深红公司声望",
+      "赤红公司",
+      "加入深红公司",
+      "敌对阵营"
+    ],
+    "answer": "确认加入深红公司后，深红公司声望上限变为 1000，并有新装备和任务可解锁。绿军会与你敌对，加入前先核对自己的任务计划。",
+    "url": "https://www.bilibili.com/video/BV1ouDrY1ECx/?p=14&t=5",
+    "author": "PD421",
+    "version": "1.5.2",
+    "locator": "P14 00:05 · 专辑标注 1.1，含后补片段 · 画面与本机 27653889 交叉核对，中文表 1171 行",
+    "status": "reviewed"
+  },
+  {
+    "id": "bili-camp-gps",
+    "kind": "route",
+    "title": "深红公司要标记哪个前哨站",
+    "keywords": [
+      "深红公司GPS",
+      "临时营地前哨站",
+      "GPS定位器",
+      "绿军前哨站"
+    ],
+    "answer": "如果深红公司委托你侦察绿军在建的前哨站，出发前留好 GPS 定位器，去临时营地找到前哨站并放置。扎科夫工地是另一项任务。",
+    "url": "https://www.bilibili.com/video/BV1ouDrY1ECx/?p=14&t=107",
+    "author": "PD421",
+    "version": "1.5.2",
+    "locator": "P14 01:47 · 专辑标注 1.1，含后补片段 · 画面与本机 27653889 交叉核对，中文表 2498、2747 行",
+    "status": "reviewed"
+  },
+  {
+    "id": "bili-keri-camera",
+    "kind": "route",
+    "title": "深红公司的摄像头应该放哪",
+    "keywords": [
+      "深红公司摄像头",
+      "Keri鞋店",
+      "鞋店监控",
+      "地堡架子",
+      "商场摄像头"
+    ],
+    "answer": "先保留任务摄像头。商场委托要求放在 Keri 鞋店内。若任务名下写的是潜入绿军地堡，则去阿尔捷莫维奇那里的架子，别按商场的路线走。",
+    "url": "https://www.bilibili.com/video/BV1ouDrY1ECx/?p=14&t=311",
+    "author": "PD421",
+    "version": "1.5.2",
+    "locator": "P14 05:11 · 专辑标注 1.1，含后补片段 · 画面与本机 27653889 交叉核对，中文表 2502、2129 行",
+    "status": "reviewed"
+  },
+  {
+    "id": "bili-zakov-pharmacy",
+    "kind": "route",
+    "title": "扎科夫药店任务现在需要交药吗",
+    "keywords": [
+      "扎科夫药店",
+      "药店入口",
+      "深红公司医疗用品"
+    ],
+    "answer": "若任务栏当前目标是「寻找扎科夫药店的入口」，这一阶段先定位入口。任务背景提到需要医疗用品，不能仅凭这句话推断要上交的药品种类和数量。",
+    "url": "https://www.bilibili.com/video/BV1ouDrY1ECx/?p=14&t=549",
+    "author": "PD421",
+    "version": "1.5.2",
+    "locator": "P14 09:09 · 专辑标注 1.1，含后补片段 · 画面与本机 27653889 交叉核对，中文表 2750–2751 行",
+    "status": "reviewed"
+  },
+  {
+    "id": "bili-tutorial-backpack",
+    "kind": "route",
+    "title": "新手怎么区分背包、装备和储存箱",
+    "keywords": [
+      "新手教程",
+      "装备背包",
+      "库存界面",
+      "储存箱",
+      "个人终端"
+    ],
+    "answer": "默认按 Tab 打开库存，确认背包已装在装备栏。地堡吧台左侧的房间有储存箱，打开箱子后再使用快速移动。出发前用个人终端核对任务和地图，默认按 J。",
+    "url": "https://www.bilibili.com/video/BV1ouDrY1ECx/?p=15&t=41",
+    "author": "PD421",
+    "version": "1.5.2",
+    "locator": "P15 00:41 · 专辑标注 1.1，含后补片段 · 画面与本机 27653889 交叉核对，画面核对库存与箱子布局，默认按键和地堡位置见中文表 1370–1372、6138 行",
+    "status": "reviewed"
+  }
+]

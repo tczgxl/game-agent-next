@@ -1,0 +1,72 @@
+[
+  {
+    "Desktop": false,
+    "Seconds": 7200.001,
+    "Samples": 122,
+    "Frames": 107999,
+    "Rate": 15,
+    "MinMiB": 109.8,
+    "MaxMiB": 144.54,
+    "MaxSampleGapSeconds": 60.073,
+    "MinimumIntervalFps": 14.987,
+    "HalfHourMediansMiB": [
+      120.2,
+      121.59,
+      122.35,
+      120.38
+    ],
+    "FirstTenMedianMiB": 118.78,
+    "LastTenMedianMiB": 120.1,
+    "MedianChangeMiB": 1.32,
+    "Final": {
+      "elapsed": 7200.001,
+      "frames": 107999,
+      "fps": 15,
+      "visible": 87000,
+      "hits": 87000,
+      "interrupted": 3000,
+      "cleared": 3000,
+      "stale": 0,
+      "relocks": 0,
+      "maxPushMs": 30.056,
+      "maxClearMs": 14.836,
+      "maxGapToClearMs": 96.13,
+      "privateMiB": 117.85,
+      "workingSetMiB": 79.77,
+      "managedMiB": 22.15,
+      "cpuSeconds": 4440.781
+    }
+  },
+  {
+    "Desktop": true,
+    "Seconds": 7200.1004824,
+    "Samples": 122,
+    "Frames": 107961,
+    "Rate": 14.994374073306552,
+    "MinMiB": 181.0703125,
+    "MaxMiB": 212.1640625,
+    "MaxSampleGapSeconds": 60.228,
+    "MinimumIntervalFps": 14.48,
+    "HalfHourMediansMiB": [
+      193.6,
+      203.73,
+      205.45,
+      203.9
+    ],
+    "FirstTenMedianMiB": 188.93,
+    "LastTenMedianMiB": 202.33,
+    "MedianChangeMiB": 13.4,
+    "Final": {
+      "elapsed": 7200.1004824,
+      "cycles": 239,
+      "frames": 107961,
+      "tracked": 107922,
+      "fps": 14.994374073306552,
+      "privateMiB": 202.43359375,
+      "workingMiB": 171.44140625,
+      "managedMiB": 12.998863220214844,
+      "HandleCount": 684,
+      "cpu": 4812.9375
+    }
+  }
+]

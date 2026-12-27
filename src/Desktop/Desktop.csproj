@@ -1,0 +1,33 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows10.0.19041.0</TargetFramework>
+    <PlatformTarget>x64</PlatformTarget>
+    <UseWPF>true</UseWPF>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <ApplicationIcon>Compass.ico</ApplicationIcon>
+    <AssemblyName>GameAgent.Next</AssemblyName>
+    <RootNamespace>GameAgent.Desktop</RootNamespace>
+    <Version>0.8.3-center.1</Version>
+    <Product>Game Agent Next</Product>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="../Session/Session.csproj"/>
+    <Content Include="../../packs/*.json" Link="packs/%(Filename)%(Extension)" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="../../packs/game-center/**/*" Exclude="../../packs/game-center/steam-1782120/items.json;../../packs/game-center/steam-1782120/field-guide.json"
+             Link="packs/game-center/%(RecursiveDir)%(Filename)%(Extension)" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest"/>
+    <Content Include="../../packs/game-center/steam-1782120/items.json;../../packs/game-center/steam-1782120/field-guide.json"
+             Condition="'$(IncludeLocalPacks)'!='false' And Exists('../../packs/game-center/steam-1782120/items.json') And Exists('../../packs/game-center/steam-1782120/field-guide.json')"
+             Link="packs/game-center/steam-1782120/%(Filename)%(Extension)" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest"/>
+    <Content Include="../../LICENSE" Link="LICENSE" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="../../NOTICE*" Link="%(Filename)%(Extension)" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+  <Target Name="ExcludeUnusedVideoPlugin" AfterTargets="ComputeFilesToPublish">
+    <ItemGroup>
+      <ResolvedFileToPublish Remove="@(ResolvedFileToPublish)" Condition="$([System.String]::Copy('%(ResolvedFileToPublish.Filename)').StartsWith('opencv_videoio_ffmpeg'))"/>
+    </ItemGroup>
+  </Target>
+</Project>

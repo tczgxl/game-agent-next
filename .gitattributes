@@ -1,0 +1,14 @@
+* text=auto
+*.cs text eol=lf
+*.json text eol=lf
+*.py text eol=lf
+*.cjs text eol=lf
+*.script text eol=lf
+*.xaml text eol=lf
+*.cmd text eol=crlf
+*.png binary
+*.ico binary
+*.gamepack binary
+*.rtf binary
+tools/notices/Third-party-licenses.txt -whitespace
+packs/CC-BY-SA-4.0.txt -whitespace

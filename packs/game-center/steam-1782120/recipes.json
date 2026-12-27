@@ -1,0 +1,3004 @@
+{
+  "version": "1.5.2",
+  "entries": [
+    {
+      "id": "base_ammo_1",
+      "name": "建造套件: 弹药1",
+      "condition": "旧表 1.4.13，升级前请核对本局建造界面。",
+      "source": "https://steamcommunity.com/sharedfiles/filedetails/?id=3835821003",
+      "needs": [
+        {
+          "item": "carbone",
+          "count": 10,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "dutch_tape",
+          "count": 1,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "hammer",
+          "count": 1,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "metal_pipe",
+          "count": 2,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "nail",
+          "count": 20,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "scrap_ammo",
+          "count": 120,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "scrap_material",
+          "count": 30,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "screw_nut",
+          "count": 20,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "screwdriver",
+          "count": 1,
+          "note": "旧表单次用量"
+        }
+      ],
+      "verified": false
+    },
+    {
+      "id": "base_ammo_2",
+      "name": "建造套件: 弹药2",
+      "condition": "旧表 1.4.13，升级前请核对本局建造界面。",
+      "source": "https://steamcommunity.com/sharedfiles/filedetails/?id=3835821003",
+      "needs": [
+        {
+          "item": "bolt_cutter",
+          "count": 1,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "carbone",
+          "count": 20,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "drill",
+          "count": 1,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "metal_pipe",
+          "count": 6,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "nail",
+          "count": 40,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "scrap_ammo",
+          "count": 250,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "scrap_material",
+          "count": 60,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "screw_nut",
+          "count": 40,
+          "note": "旧表单次用量"
+        }
+      ],
+      "verified": false
+    },
+    {
+      "id": "base_ammo_3",
+      "name": "建造套件: 弹药3",
+      "condition": "旧表 1.4.13，升级前请核对本局建造界面。",
+      "source": "https://steamcommunity.com/sharedfiles/filedetails/?id=3835821003",
+      "needs": [
+        {
+          "item": "bolt_cutter",
+          "count": 2,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "carbone",
+          "count": 40,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "drill",
+          "count": 4,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "electric_motor",
+          "count": 1,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "metal_pipe",
+          "count": 6,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "nail",
+          "count": 40,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "scrap_ammo",
+          "count": 400,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "scrap_material",
+          "count": 100,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "screw_nut",
+          "count": 40,
+          "note": "旧表单次用量"
+        }
+      ],
+      "verified": false
+    },
+    {
+      "id": "base_ammo_4",
+      "name": "建造套件: 弹药4",
+      "condition": "旧表 1.4.13，升级前请核对本局建造界面。",
+      "source": "https://steamcommunity.com/sharedfiles/filedetails/?id=3835821003",
+      "needs": [
+        {
+          "item": "bolt_cutter",
+          "count": 2,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "drill",
+          "count": 4,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "electric_motor",
+          "count": 2,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "metal_pipe",
+          "count": 10,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "military_circuit",
+          "count": 6,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "nail",
+          "count": 100,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "scrap_ammo",
+          "count": 1000,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "scrap_material",
+          "count": 300,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "screw_nut",
+          "count": 100,
+          "note": "旧表单次用量"
+        }
+      ],
+      "verified": false
+    },
+    {
+      "id": "base_bed_1",
+      "name": "建造套件: 卧室1",
+      "condition": "旧表 1.4.13，升级前请核对本局建造界面。",
+      "source": "https://steamcommunity.com/sharedfiles/filedetails/?id=3835821003",
+      "needs": [
+        {
+          "item": "bulb",
+          "count": 2,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "dutch_tape",
+          "count": 1,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "hammer",
+          "count": 1,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "metal_pipe",
+          "count": 2,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "nail",
+          "count": 30,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "pillow",
+          "count": 1,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "scrap_material",
+          "count": 30,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "screw_nut",
+          "count": 30,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "screwdriver",
+          "count": 1,
+          "note": "旧表单次用量"
+        }
+      ],
+      "verified": false
+    },
+    {
+      "id": "base_bed_2",
+      "name": "建造套件: 卧室2",
+      "condition": "旧表 1.4.13，升级前请核对本局建造界面。",
+      "source": "https://steamcommunity.com/sharedfiles/filedetails/?id=3835821003",
+      "needs": [
+        {
+          "item": "bulb",
+          "count": 6,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "drill",
+          "count": 1,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "dutch_tape",
+          "count": 3,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "hammer",
+          "count": 2,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "metal_pipe",
+          "count": 4,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "nail",
+          "count": 80,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "pillow",
+          "count": 4,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "scrap_material",
+          "count": 100,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "screw_nut",
+          "count": 80,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "screwdriver",
+          "count": 2,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "wires",
+          "count": 10,
+          "note": "旧表单次用量"
+        }
+      ],
+      "verified": false
+    },
+    {
+      "id": "base_forge_1",
+      "name": "建造套件: 锻造台1",
+      "condition": "旧表 1.4.13，升级前请核对本局建造界面。",
+      "source": "https://steamcommunity.com/sharedfiles/filedetails/?id=3835821003",
+      "needs": [
+        {
+          "item": "carbone",
+          "count": 30,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "drill",
+          "count": 1,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "hammer",
+          "count": 2,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "nail",
+          "count": 30,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "gas_tank",
+          "count": 2,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "scrap_material",
+          "count": 120,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "screw_nut",
+          "count": 30,
+          "note": "旧表单次用量"
+        }
+      ],
+      "verified": false
+    },
+    {
+      "id": "base_forge_2",
+      "name": "建造套件: 锻造台2",
+      "condition": "旧表 1.4.13，升级前请核对本局建造界面。",
+      "source": "https://steamcommunity.com/sharedfiles/filedetails/?id=3835821003",
+      "needs": [
+        {
+          "item": "bolt_cutter",
+          "count": 2,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "carbone",
+          "count": 50,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "drill",
+          "count": 3,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "nail",
+          "count": 50,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "gas_tank",
+          "count": 4,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "scrap_material",
+          "count": 120,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "screw_nut",
+          "count": 50,
+          "note": "旧表单次用量"
+        }
+      ],
+      "verified": false
+    },
+    {
+      "id": "base_forge_3",
+      "name": "建造套件: 锻造台3",
+      "condition": "旧表 1.4.13，升级前请核对本局建造界面。",
+      "source": "https://steamcommunity.com/sharedfiles/filedetails/?id=3835821003",
+      "needs": [
+        {
+          "item": "carbone",
+          "count": 100,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "nail",
+          "count": 200,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "gas_tank",
+          "count": 8,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "scrap_material",
+          "count": 400,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "screw_nut",
+          "count": 200,
+          "note": "旧表单次用量"
+        }
+      ],
+      "verified": false
+    },
+    {
+      "id": "base_garden_1",
+      "name": "建造套件: 花园1",
+      "condition": "旧表 1.4.13，升级前请核对本局建造界面。",
+      "source": "https://steamcommunity.com/sharedfiles/filedetails/?id=3835821003",
+      "needs": [
+        {
+          "item": "dutch_tape",
+          "count": 2,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "hammer",
+          "count": 1,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "hose",
+          "count": 2,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "metal_pipe",
+          "count": 4,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "nail",
+          "count": 20,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "scrap_food",
+          "count": 25,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "scrap_material",
+          "count": 70,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "screw_nut",
+          "count": 20,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "screwdriver",
+          "count": 1,
+          "note": "旧表单次用量"
+        }
+      ],
+      "verified": false
+    },
+    {
+      "id": "base_garden_2",
+      "name": "建造套件: 花园2",
+      "condition": "旧表 1.4.13，升级前请核对本局建造界面。",
+      "source": "https://steamcommunity.com/sharedfiles/filedetails/?id=3835821003",
+      "needs": [
+        {
+          "item": "bulb",
+          "count": 5,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "drill",
+          "count": 3,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "hose",
+          "count": 4,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "metal_pipe",
+          "count": 4,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "nail",
+          "count": 40,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "scrap_food",
+          "count": 50,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "scrap_material",
+          "count": 120,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "screw_nut",
+          "count": 40,
+          "note": "旧表单次用量"
+        }
+      ],
+      "verified": false
+    },
+    {
+      "id": "base_gym_1",
+      "name": "建造套件: 健身房1",
+      "condition": "旧表 1.4.13，升级前请核对本局建造界面。",
+      "source": "https://steamcommunity.com/sharedfiles/filedetails/?id=3835821003",
+      "needs": [
+        {
+          "item": "bulb",
+          "count": 6,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "dumbell",
+          "count": 3,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "fan",
+          "count": 3,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "metal_pipe",
+          "count": 4,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "scrap_material",
+          "count": 80,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "metro",
+          "count": 2,
+          "note": "旧表单次用量"
+        }
+      ],
+      "verified": false
+    },
+    {
+      "id": "base_gym_2",
+      "name": "建造套件: 健身房2",
+      "condition": "旧表 1.4.13，升级前请核对本局建造界面。",
+      "source": "https://steamcommunity.com/sharedfiles/filedetails/?id=3835821003",
+      "needs": [
+        {
+          "item": "bulb",
+          "count": 8,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "dumbell",
+          "count": 8,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "fan",
+          "count": 5,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "metal_pipe",
+          "count": 6,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "scrap_material",
+          "count": 130,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "metro",
+          "count": 3,
+          "note": "旧表单次用量"
+        }
+      ],
+      "verified": false
+    },
+    {
+      "id": "base_infirmary_1",
+      "name": "建造套件: 医务室1",
+      "condition": "旧表 1.4.13，升级前请核对本局建造界面。",
+      "source": "https://steamcommunity.com/sharedfiles/filedetails/?id=3835821003",
+      "needs": [
+        {
+          "item": "bulb",
+          "count": 4,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "acqua_ossigenata",
+          "count": 1,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "metal_pipe",
+          "count": 4,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "pillow",
+          "count": 1,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "scrap_material",
+          "count": 30,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "scrap_med",
+          "count": 30,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "screwdriver",
+          "count": 1,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "soap",
+          "count": 2,
+          "note": "旧表单次用量"
+        }
+      ],
+      "verified": false
+    },
+    {
+      "id": "base_infirmary_2",
+      "name": "建造套件: 医务室2",
+      "condition": "旧表 1.4.13，升级前请核对本局建造界面。",
+      "source": "https://steamcommunity.com/sharedfiles/filedetails/?id=3835821003",
+      "needs": [
+        {
+          "item": "bulb",
+          "count": 6,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "drill",
+          "count": 1,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "acqua_ossigenata",
+          "count": 2,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "medikit_long",
+          "count": 10,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "metal_pipe",
+          "count": 4,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "pillow",
+          "count": 2,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "scrap_material",
+          "count": 50,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "scrap_med",
+          "count": 50,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "soap",
+          "count": 4,
+          "note": "旧表单次用量"
+        }
+      ],
+      "verified": false
+    },
+    {
+      "id": "base_infirmary_3",
+      "name": "建造套件: 医务室3",
+      "condition": "旧表 1.4.13，升级前请核对本局建造界面。",
+      "source": "https://steamcommunity.com/sharedfiles/filedetails/?id=3835821003",
+      "needs": [
+        {
+          "item": "bulb",
+          "count": 6,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "car_battery",
+          "count": 2,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "drill",
+          "count": 2,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "acqua_ossigenata",
+          "count": 2,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "medikit_long",
+          "count": 25,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "metal_pipe",
+          "count": 6,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "medikit_3",
+          "count": 4,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "pillow",
+          "count": 2,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "scrap_material",
+          "count": 100,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "scrap_med",
+          "count": 80,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "soap",
+          "count": 4,
+          "note": "旧表单次用量"
+        }
+      ],
+      "verified": false
+    },
+    {
+      "id": "base_kitchen_1",
+      "name": "建造套件: 厨房1",
+      "condition": "旧表 1.4.13，升级前请核对本局建造界面。",
+      "source": "https://steamcommunity.com/sharedfiles/filedetails/?id=3835821003",
+      "needs": [
+        {
+          "item": "bulb",
+          "count": 2,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "pot_cooking",
+          "count": 1,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "fork",
+          "count": 6,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "hammer",
+          "count": 1,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "knife",
+          "count": 6,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "metal_pipe",
+          "count": 2,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "nail",
+          "count": 15,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "scrap_food",
+          "count": 20,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "scrap_material",
+          "count": 30,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "screw_nut",
+          "count": 15,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "screwdriver",
+          "count": 1,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "spoon",
+          "count": 6,
+          "note": "旧表单次用量"
+        }
+      ],
+      "verified": false
+    },
+    {
+      "id": "base_kitchen_2",
+      "name": "建造套件: 厨房2",
+      "condition": "旧表 1.4.13，升级前请核对本局建造界面。",
+      "source": "https://steamcommunity.com/sharedfiles/filedetails/?id=3835821003",
+      "needs": [
+        {
+          "item": "bulb",
+          "count": 5,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "pot_cooking",
+          "count": 4,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "dutch_tape",
+          "count": 2,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "fork",
+          "count": 10,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "hammer",
+          "count": 2,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "knife",
+          "count": 10,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "metal_pipe",
+          "count": 4,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "nail",
+          "count": 30,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "scrap_food",
+          "count": 50,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "scrap_material",
+          "count": 50,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "screw_nut",
+          "count": 30,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "screwdriver",
+          "count": 2,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "spoon",
+          "count": 10,
+          "note": "旧表单次用量"
+        }
+      ],
+      "verified": false
+    },
+    {
+      "id": "base_recycling_1",
+      "name": "建造套件: 回收站1",
+      "condition": "旧表 1.4.13，升级前请核对本局建造界面。",
+      "source": "https://steamcommunity.com/sharedfiles/filedetails/?id=3835821003",
+      "needs": [
+        {
+          "item": "scrap_ammo",
+          "count": 200,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "scrap_armor",
+          "count": 50,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "scrap_food",
+          "count": 30,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "scrap_material",
+          "count": 120,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "scrap_med",
+          "count": 30,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "scrap_weapon",
+          "count": 75,
+          "note": "旧表单次用量"
+        }
+      ],
+      "verified": false
+    },
+    {
+      "id": "base_recycling_2",
+      "name": "建造套件: 回收站2",
+      "condition": "旧表 1.4.13，升级前请核对本局建造界面。",
+      "source": "https://steamcommunity.com/sharedfiles/filedetails/?id=3835821003",
+      "needs": [
+        {
+          "item": "scrap_ammo",
+          "count": 750,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "scrap_armor",
+          "count": 150,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "scrap_food",
+          "count": 80,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "scrap_material",
+          "count": 400,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "scrap_med",
+          "count": 100,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "scrap_weapon",
+          "count": 250,
+          "note": "旧表单次用量"
+        }
+      ],
+      "verified": false
+    },
+    {
+      "id": "base_scavenger_1",
+      "name": "建造套件: 清道夫1",
+      "condition": "旧表 1.4.13，升级前请核对本局建造界面。",
+      "source": "https://steamcommunity.com/sharedfiles/filedetails/?id=3835821003",
+      "needs": [
+        {
+          "item": "water_bottle",
+          "count": 8,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "bread",
+          "count": 10,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "coffee",
+          "count": 2,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "coke",
+          "count": 2,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "pasta",
+          "count": 3,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "gameboy",
+          "count": 1,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "tea_bag",
+          "count": 2,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "tushonka_meat",
+          "count": 5,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "vodka",
+          "count": 5,
+          "note": "旧表单次用量"
+        }
+      ],
+      "verified": false
+    },
+    {
+      "id": "base_scavenger_2",
+      "name": "建造套件: 清道夫2",
+      "condition": "旧表 1.4.13，升级前请核对本局建造界面。",
+      "source": "https://steamcommunity.com/sharedfiles/filedetails/?id=3835821003",
+      "needs": [
+        {
+          "item": "water_bottle",
+          "count": 8,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "coffee",
+          "count": 2,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "gamestation",
+          "count": 2,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "coke",
+          "count": 2,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "medikit_long",
+          "count": 10,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "pasta",
+          "count": 3,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "gameboy",
+          "count": 2,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "russian_chocolate",
+          "count": 5,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "tea_bag",
+          "count": 2,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "vodka",
+          "count": 5,
+          "note": "旧表单次用量"
+        }
+      ],
+      "verified": false
+    },
+    {
+      "id": "base_shooting_range_1",
+      "name": "建造套件: 射击场1",
+      "condition": "旧表 1.4.13，升级前请核对本局建造界面。",
+      "source": "https://steamcommunity.com/sharedfiles/filedetails/?id=3835821003",
+      "needs": [
+        {
+          "item": "dutch_tape",
+          "count": 1,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "hammer",
+          "count": 1,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "metal_pipe",
+          "count": 6,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "nail",
+          "count": 30,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "scrap_ammo",
+          "count": 150,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "scrap_material",
+          "count": 60,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "screw_nut",
+          "count": 30,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "screwdriver",
+          "count": 1,
+          "note": "旧表单次用量"
+        }
+      ],
+      "verified": false
+    },
+    {
+      "id": "base_shooting_range_2",
+      "name": "建造套件: 射击场2",
+      "condition": "旧表 1.4.13，升级前请核对本局建造界面。",
+      "source": "https://steamcommunity.com/sharedfiles/filedetails/?id=3835821003",
+      "needs": [
+        {
+          "item": "bulb",
+          "count": 6,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "hammer",
+          "count": 2,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "metal_pipe",
+          "count": 6,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "nail",
+          "count": 60,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "scrap_ammo",
+          "count": 300,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "scrap_material",
+          "count": 100,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "screw_nut",
+          "count": 60,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "wires",
+          "count": 10,
+          "note": "旧表单次用量"
+        }
+      ],
+      "verified": false
+    },
+    {
+      "id": "base_storage_1",
+      "name": "建造套件: 储存1",
+      "condition": "旧表 1.4.13，升级前请核对本局建造界面。",
+      "source": "https://steamcommunity.com/sharedfiles/filedetails/?id=3835821003",
+      "needs": [
+        {
+          "item": "dutch_tape",
+          "count": 1,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "hammer",
+          "count": 1,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "metal_pipe",
+          "count": 2,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "nail",
+          "count": 10,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "scrap_material",
+          "count": 35,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "screw_nut",
+          "count": 10,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "screwdriver",
+          "count": 1,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "wrench",
+          "count": 1,
+          "note": "旧表单次用量"
+        }
+      ],
+      "verified": false
+    },
+    {
+      "id": "base_storage_2",
+      "name": "建造套件: 储存2",
+      "condition": "旧表 1.4.13，升级前请核对本局建造界面。",
+      "source": "https://steamcommunity.com/sharedfiles/filedetails/?id=3835821003",
+      "needs": [
+        {
+          "item": "drill",
+          "count": 1,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "dutch_tape",
+          "count": 2,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "hammer",
+          "count": 2,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "metal_pipe",
+          "count": 4,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "nail",
+          "count": 40,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "scrap_material",
+          "count": 80,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "screw_nut",
+          "count": 40,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "screwdriver",
+          "count": 1,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "wrench",
+          "count": 1,
+          "note": "旧表单次用量"
+        }
+      ],
+      "verified": false
+    },
+    {
+      "id": "base_storage_3",
+      "name": "建造套件: 储存3",
+      "condition": "旧表 1.4.13，升级前请核对本局建造界面。",
+      "source": "https://steamcommunity.com/sharedfiles/filedetails/?id=3835821003",
+      "needs": [
+        {
+          "item": "bolt_cutter",
+          "count": 2,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "bulb",
+          "count": 10,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "drill",
+          "count": 4,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "hammer",
+          "count": 2,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "metal_pipe",
+          "count": 10,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "nail",
+          "count": 70,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "scrap_material",
+          "count": 250,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "screw_nut",
+          "count": 70,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "metro",
+          "count": 2,
+          "note": "旧表单次用量"
+        }
+      ],
+      "verified": false
+    },
+    {
+      "id": "base_storage_4",
+      "name": "建造套件: 储存4",
+      "condition": "旧表 1.4.13，升级前请核对本局建造界面。",
+      "source": "https://steamcommunity.com/sharedfiles/filedetails/?id=3835821003",
+      "needs": [
+        {
+          "item": "bolt_cutter",
+          "count": 4,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "bulb",
+          "count": 10,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "drill",
+          "count": 6,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "metal_pipe",
+          "count": 15,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "nail",
+          "count": 100,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "scrap_material",
+          "count": 600,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "screw_nut",
+          "count": 100,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "metro",
+          "count": 3,
+          "note": "旧表单次用量"
+        }
+      ],
+      "verified": false
+    },
+    {
+      "id": "base_workshop_1",
+      "name": "建造套件: 工作室1",
+      "condition": "旧表 1.4.13，升级前请核对本局建造界面。",
+      "source": "https://steamcommunity.com/sharedfiles/filedetails/?id=3835821003",
+      "needs": [
+        {
+          "item": "bulb",
+          "count": 2,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "drill",
+          "count": 2,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "hammer",
+          "count": 2,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "nail",
+          "count": 20,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "scrap_armor",
+          "count": 80,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "scrap_material",
+          "count": 120,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "scrap_weapon",
+          "count": 80,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "screw_nut",
+          "count": 20,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "screwdriver",
+          "count": 2,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "wires",
+          "count": 5,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "wrench",
+          "count": 2,
+          "note": "旧表单次用量"
+        }
+      ],
+      "verified": false
+    },
+    {
+      "id": "base_workshop_2",
+      "name": "建造套件: 工作室2",
+      "condition": "旧表 1.4.13，升级前请核对本局建造界面。",
+      "source": "https://steamcommunity.com/sharedfiles/filedetails/?id=3835821003",
+      "needs": [
+        {
+          "item": "bulb",
+          "count": 5,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "drill",
+          "count": 3,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "hammer",
+          "count": 3,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "nail",
+          "count": 50,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "scrap_armor",
+          "count": 150,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "scrap_material",
+          "count": 200,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "scrap_weapon",
+          "count": 150,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "screw_nut",
+          "count": 50,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "screwdriver",
+          "count": 3,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "wires",
+          "count": 10,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "wrench",
+          "count": 3,
+          "note": "旧表单次用量"
+        }
+      ],
+      "verified": false
+    },
+    {
+      "id": "natale_luci_kit",
+      "name": "灯具套件",
+      "condition": "旧表 1.4.13，升级前请核对本局建造界面。",
+      "source": "https://steamcommunity.com/sharedfiles/filedetails/?id=3835821003",
+      "needs": [
+        {
+          "item": "bulb",
+          "count": 24,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "car_battery",
+          "count": 1,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "multi_plug",
+          "count": 2,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "power_outlet",
+          "count": 5,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "relay",
+          "count": 5,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "wires",
+          "count": 10,
+          "note": "旧表单次用量"
+        }
+      ],
+      "verified": false
+    },
+    {
+      "id": "weather_kit",
+      "name": "气象站套件",
+      "condition": "旧表 1.4.13，升级前请核对本局建造界面。",
+      "source": "https://steamcommunity.com/sharedfiles/filedetails/?id=3835821003",
+      "needs": [
+        {
+          "item": "car_battery",
+          "count": 1,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "metal_pipe",
+          "count": 4,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "multi_plug",
+          "count": 1,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "power_outlet",
+          "count": 4,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "relay",
+          "count": 3,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "scrap_material",
+          "count": 100,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "wires",
+          "count": 12,
+          "note": "旧表单次用量"
+        }
+      ],
+      "verified": false
+    },
+    {
+      "id": "medikit_2",
+      "name": "标准医疗包",
+      "condition": "旧表 1.4.13，部分原料或数量未列全。",
+      "source": "https://steamcommunity.com/sharedfiles/filedetails/?id=3835821003",
+      "needs": [
+        {
+          "item": "medikit_1",
+          "count": 1,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "scissors_surgery",
+          "count": 1,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "injector_vuoto",
+          "count": 1,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "scrap_med",
+          "count": 0,
+          "note": "仅确认旧版用途，数量待核"
+        }
+      ],
+      "verified": false
+    },
+    {
+      "id": "medikit_3",
+      "name": "现代医疗包",
+      "condition": "旧表 1.4.13，部分原料或数量未列全。",
+      "source": "https://steamcommunity.com/sharedfiles/filedetails/?id=3835821003",
+      "needs": [
+        {
+          "item": "medikit_2",
+          "count": 1,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "scissors_surgery",
+          "count": 1,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "injector_vuoto",
+          "count": 1,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "scrap_med",
+          "count": 0,
+          "note": "仅确认旧版用途，数量待核"
+        }
+      ],
+      "verified": false
+    },
+    {
+      "id": "anti_bleed_gel",
+      "name": "止血凝胶",
+      "condition": "旧表 1.4.13，部分原料或数量未列全。",
+      "source": "https://steamcommunity.com/sharedfiles/filedetails/?id=3835821003",
+      "needs": [
+        {
+          "item": "bandage",
+          "count": 2,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "injector_vuoto",
+          "count": 1,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "scrap_med",
+          "count": 0,
+          "note": "仅确认旧版用途，数量待核"
+        }
+      ],
+      "verified": false
+    },
+    {
+      "id": "grenade_chemical",
+      "name": "化学手雷",
+      "condition": "旧表 1.4.13，部分原料或数量未列全。旧表标注完成化学活动任务后解锁。",
+      "source": "https://steamcommunity.com/sharedfiles/filedetails/?id=3835821003",
+      "needs": [
+        {
+          "item": "cristallo_verde",
+          "count": 2,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "grenade_rgd5",
+          "count": 1,
+          "note": "旧表单次用量"
+        }
+      ],
+      "verified": false
+    },
+    {
+      "id": "ammo_762x25_chemical",
+      "name": "7.62x25mm 化学",
+      "condition": "旧表 1.4.13，部分原料或数量未列全。旧表标注完成化学活动任务后解锁。",
+      "source": "https://steamcommunity.com/sharedfiles/filedetails/?id=3835821003",
+      "needs": [
+        {
+          "item": "cristallo_verde",
+          "count": 2,
+          "note": "旧表单次用量"
+        }
+      ],
+      "verified": false
+    },
+    {
+      "id": "water_bottle",
+      "name": "瓶装水",
+      "condition": "旧表 1.4.13，部分原料或数量未列全。",
+      "source": "https://steamcommunity.com/sharedfiles/filedetails/?id=3835821003",
+      "needs": [
+        {
+          "item": "water_bottle_rotten",
+          "count": 0,
+          "note": "旧表列出 1 至 2 瓶，用量待核"
+        },
+        {
+          "item": "carbone",
+          "count": 0,
+          "note": "仅确认旧版用途，数量待核"
+        }
+      ],
+      "verified": false
+    },
+    {
+      "id": "bread",
+      "name": "面包",
+      "condition": "旧表 1.4.13，部分原料或数量未列全。",
+      "source": "https://steamcommunity.com/sharedfiles/filedetails/?id=3835821003",
+      "needs": [
+        {
+          "item": "bread_rotten",
+          "count": 2,
+          "note": "旧表单次用量"
+        }
+      ],
+      "verified": false
+    },
+    {
+      "id": "egg_cooked",
+      "name": "煎蛋",
+      "condition": "旧表 1.4.13，部分原料或数量未列全。",
+      "source": "https://steamcommunity.com/sharedfiles/filedetails/?id=3835821003",
+      "needs": [
+        {
+          "item": "egg",
+          "count": 3,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "pepper",
+          "count": 1,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "salt",
+          "count": 2,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "carbone",
+          "count": 0,
+          "note": "仅确认旧版用途，数量待核"
+        }
+      ],
+      "verified": false
+    },
+    {
+      "id": "bandage",
+      "name": "绷带",
+      "condition": "2023 年历史医疗表，现版请核对工作台。",
+      "source": "https://www.mejoress.com/zero-sievert-medication-guide/",
+      "needs": [
+        {
+          "item": "scrap_med",
+          "count": 3,
+          "note": "旧表单次用量"
+        }
+      ],
+      "verified": false
+    },
+    {
+      "id": "pills_anti_rad",
+      "name": "抗辐射药片",
+      "condition": "2023 年历史医疗表，现版请核对工作台。",
+      "source": "https://www.mejoress.com/zero-sievert-medication-guide/",
+      "needs": [
+        {
+          "item": "scrap_med",
+          "count": 5,
+          "note": "旧表单次用量"
+        }
+      ],
+      "verified": false
+    },
+    {
+      "id": "medikit_long",
+      "name": "T-000 医疗包",
+      "condition": "2023 年历史医疗表，现版请核对工作台。",
+      "source": "https://www.mejoress.com/zero-sievert-medication-guide/",
+      "needs": [
+        {
+          "item": "bandage",
+          "count": 1,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "bandage_sterilizzata",
+          "count": 1,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "scissors_surgery",
+          "count": 1,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "scrap_med",
+          "count": 5,
+          "note": "旧表单次用量"
+        }
+      ],
+      "verified": false
+    },
+    {
+      "id": "medikit_1",
+      "name": "临时医疗包",
+      "condition": "2023 年历史医疗表，现版请核对工作台。",
+      "source": "https://www.mejoress.com/zero-sievert-medication-guide/",
+      "needs": [
+        {
+          "item": "bandage",
+          "count": 2,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "scissors_surgery",
+          "count": 1,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "injector_vuoto",
+          "count": 1,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "scrap_med",
+          "count": 6,
+          "note": "旧表单次用量"
+        }
+      ],
+      "verified": false
+    },
+    {
+      "id": "med_wound_1",
+      "name": "急救工具包",
+      "condition": "2023 年历史医疗表，现版请核对工作台。",
+      "source": "https://www.mejoress.com/zero-sievert-medication-guide/",
+      "needs": [
+        {
+          "item": "bandage",
+          "count": 2,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "medikit_long",
+          "count": 2,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "scrap_med",
+          "count": 4,
+          "note": "旧表单次用量"
+        }
+      ],
+      "verified": false
+    },
+    {
+      "id": "bandage_sterilizzata",
+      "name": "消毒绷带",
+      "condition": "2023 年历史医疗表，现版请核对工作台。",
+      "source": "https://www.mejoress.com/zero-sievert-medication-guide/",
+      "needs": [
+        {
+          "item": "bandage",
+          "count": 3,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "water_bottle",
+          "count": 1,
+          "note": "旧表单次用量"
+        }
+      ],
+      "verified": false
+    },
+    {
+      "id": "injector1",
+      "name": "凝血针剂",
+      "condition": "2023 年历史医疗表，现版请核对工作台。",
+      "source": "https://www.mejoress.com/zero-sievert-medication-guide/",
+      "needs": [
+        {
+          "item": "cristallo_red",
+          "count": 3,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "injector_vuoto",
+          "count": 1,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "scrap_med",
+          "count": 10,
+          "note": "旧表单次用量"
+        }
+      ],
+      "verified": false
+    },
+    {
+      "id": "injector2",
+      "name": "耐力针剂",
+      "condition": "2023 年历史医疗表，现版请核对工作台。",
+      "source": "https://www.mejoress.com/zero-sievert-medication-guide/",
+      "needs": [
+        {
+          "item": "cristallo_verde",
+          "count": 2,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "injector_vuoto",
+          "count": 1,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "scrap_med",
+          "count": 10,
+          "note": "旧表单次用量"
+        }
+      ],
+      "verified": false
+    },
+    {
+      "id": "injector3",
+      "name": "大象针剂",
+      "condition": "2023 年历史医疗表，现版请核对工作台。",
+      "source": "https://www.mejoress.com/zero-sievert-medication-guide/",
+      "needs": [
+        {
+          "item": "cristallo_red",
+          "count": 2,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "cristallo_verde",
+          "count": 2,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "injector_vuoto",
+          "count": 1,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "scrap_med",
+          "count": 14,
+          "note": "旧表单次用量"
+        }
+      ],
+      "verified": false
+    },
+    {
+      "id": "injector4",
+      "name": "骆驼针剂",
+      "condition": "2023 年历史医疗表，现版请核对工作台。",
+      "source": "https://www.mejoress.com/zero-sievert-medication-guide/",
+      "needs": [
+        {
+          "item": "cristallo_blu",
+          "count": 1,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "cristallo_verde",
+          "count": 2,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "injector_vuoto",
+          "count": 1,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "scrap_med",
+          "count": 18,
+          "note": "旧表单次用量"
+        }
+      ],
+      "verified": false
+    },
+    {
+      "id": "injector5",
+      "name": "营养针剂",
+      "condition": "2023 年历史医疗表，现版请核对工作台。",
+      "source": "https://www.mejoress.com/zero-sievert-medication-guide/",
+      "needs": [
+        {
+          "item": "cristallo_red",
+          "count": 3,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "injector_vuoto",
+          "count": 1,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "scrap_med",
+          "count": 8,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "scrap_food",
+          "count": 20,
+          "note": "旧表单次用量"
+        }
+      ],
+      "verified": false
+    },
+    {
+      "id": "injector6",
+      "name": "抗辐射针剂",
+      "condition": "2023 年历史医疗表，现版请核对工作台。",
+      "source": "https://www.mejoress.com/zero-sievert-medication-guide/",
+      "needs": [
+        {
+          "item": "cristallo_red",
+          "count": 3,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "injector_vuoto",
+          "count": 1,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "pills_anti_rad",
+          "count": 1,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "scrap_med",
+          "count": 8,
+          "note": "旧表单次用量"
+        }
+      ],
+      "verified": false
+    },
+    {
+      "id": "egg_boiled",
+      "name": "水煮蛋",
+      "condition": "2023 年历史料理表，现版请核对工作台。",
+      "source": "https://www.mejoress.com/zero-sievert-cooking-guide/",
+      "needs": [
+        {
+          "item": "egg",
+          "count": 1,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "carbone",
+          "count": 1,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "water_bottle",
+          "count": 1,
+          "note": "旧表单次用量"
+        }
+      ],
+      "verified": false
+    },
+    {
+      "id": "pasta",
+      "name": "意面",
+      "condition": "2023 年历史料理表，现版请核对工作台。",
+      "source": "https://www.mejoress.com/zero-sievert-cooking-guide/",
+      "needs": [
+        {
+          "item": "scrap_food",
+          "count": 7,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "water_bottle",
+          "count": 1,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "carbone",
+          "count": 4,
+          "note": "旧表单次用量"
+        }
+      ],
+      "verified": false
+    },
+    {
+      "id": "pasta_cooked",
+      "name": "煮面料理",
+      "condition": "2023 年历史料理表，现版请核对工作台。",
+      "source": "https://www.mejoress.com/zero-sievert-cooking-guide/",
+      "needs": [
+        {
+          "item": "pasta",
+          "count": 1,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "carbone",
+          "count": 1,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "water_bottle",
+          "count": 1,
+          "note": "旧表单次用量"
+        }
+      ],
+      "verified": false
+    },
+    {
+      "id": "meat_cooked",
+      "name": "熟肉",
+      "condition": "2023 年历史料理表，现版请核对工作台。",
+      "source": "https://www.mejoress.com/zero-sievert-cooking-guide/",
+      "needs": [
+        {
+          "item": "raw_meat",
+          "count": 1,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "carbone",
+          "count": 1,
+          "note": "旧表单次用量"
+        }
+      ],
+      "verified": false
+    },
+    {
+      "id": "meatballs",
+      "name": "肉丸",
+      "condition": "2023 年历史料理表，现版请核对工作台。",
+      "source": "https://www.mejoress.com/zero-sievert-cooking-guide/",
+      "needs": [
+        {
+          "item": "raw_meat",
+          "count": 2,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "salt",
+          "count": 3,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "pepper",
+          "count": 1,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "carbone",
+          "count": 1,
+          "note": "旧表单次用量"
+        }
+      ],
+      "verified": false
+    },
+    {
+      "id": "stew_meat_beans",
+      "name": "豆子炖肉",
+      "condition": "2023 年历史料理表，现版请核对工作台。",
+      "source": "https://www.mejoress.com/zero-sievert-cooking-guide/",
+      "needs": [
+        {
+          "item": "raw_meat",
+          "count": 2,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "canned_beans",
+          "count": 1,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "water_bottle",
+          "count": 1,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "carbone",
+          "count": 1,
+          "note": "旧表单次用量"
+        }
+      ],
+      "verified": false
+    },
+    {
+      "id": "sandwich_butter",
+      "name": "黄油三明治",
+      "condition": "2023 年历史料理表，现版请核对工作台。",
+      "source": "https://www.mejoress.com/zero-sievert-cooking-guide/",
+      "needs": [
+        {
+          "item": "bread",
+          "count": 2,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "butter",
+          "count": 1,
+          "note": "旧表单次用量"
+        }
+      ],
+      "verified": false
+    },
+    {
+      "id": "sandwich_meat",
+      "name": "夹肉三明治",
+      "condition": "2023 年历史料理表，现版请核对工作台。",
+      "source": "https://www.mejoress.com/zero-sievert-cooking-guide/",
+      "needs": [
+        {
+          "item": "bread",
+          "count": 2,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "meat_cooked",
+          "count": 1,
+          "note": "旧表单次用量"
+        }
+      ],
+      "verified": false
+    },
+    {
+      "id": "sandwich_salame",
+      "name": "萨拉米香肠三明治",
+      "condition": "2023 年历史料理表，现版请核对工作台。",
+      "source": "https://www.mejoress.com/zero-sievert-cooking-guide/",
+      "needs": [
+        {
+          "item": "bread",
+          "count": 1,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "salame",
+          "count": 1,
+          "note": "旧表单次用量"
+        }
+      ],
+      "verified": false
+    },
+    {
+      "id": "sandwich_wurstel",
+      "name": "德式香肠三明治",
+      "condition": "2023 年历史料理表，现版请核对工作台。",
+      "source": "https://www.mejoress.com/zero-sievert-cooking-guide/",
+      "needs": [
+        {
+          "item": "bread",
+          "count": 1,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "wurstel",
+          "count": 1,
+          "note": "旧表单次用量"
+        }
+      ],
+      "verified": false
+    },
+    {
+      "id": "cup_tea",
+      "name": "茶",
+      "condition": "2023 年历史料理表，现版请核对工作台。",
+      "source": "https://www.mejoress.com/zero-sievert-cooking-guide/",
+      "needs": [
+        {
+          "item": "tea_bag",
+          "count": 1,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "carbone",
+          "count": 1,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "water_bottle",
+          "count": 1,
+          "note": "旧表单次用量"
+        }
+      ],
+      "verified": false
+    },
+    {
+      "id": "cup_coffee",
+      "name": "咖啡",
+      "condition": "2023 年历史料理表，现版请核对工作台。",
+      "source": "https://www.mejoress.com/zero-sievert-cooking-guide/",
+      "needs": [
+        {
+          "item": "coffee",
+          "count": 1,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "carbone",
+          "count": 1,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "water_bottle",
+          "count": 1,
+          "note": "旧表单次用量"
+        }
+      ],
+      "verified": false
+    },
+    {
+      "id": "ammo_45",
+      "name": ".45 ACP",
+      "condition": "2022 年历史弹药表，原料按一批计。现版请核对工作台。",
+      "source": "https://gamerdigest.com/zero-sievert-switch-ammo-type/",
+      "needs": [
+        {
+          "item": "scrap_ammo",
+          "count": 30,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "scrap_material",
+          "count": 10,
+          "note": "旧表单次用量"
+        }
+      ],
+      "verified": false
+    },
+    {
+      "id": "ammo_45_ap",
+      "name": ".45 ACP AP",
+      "condition": "2022 年历史弹药表，原料按一批计。现版请核对工作台。",
+      "source": "https://gamerdigest.com/zero-sievert-switch-ammo-type/",
+      "needs": [
+        {
+          "item": "scrap_ammo",
+          "count": 45,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "scrap_material",
+          "count": 15,
+          "note": "旧表单次用量"
+        }
+      ],
+      "verified": false
+    },
+    {
+      "id": "ammo_12x70_slug_ap",
+      "name": "12/70 AP 独头弹",
+      "condition": "2022 年历史弹药表，原料按一批计。现版请核对工作台。",
+      "source": "https://gamerdigest.com/zero-sievert-switch-ammo-type/",
+      "needs": [
+        {
+          "item": "scrap_ammo",
+          "count": 38,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "scrap_material",
+          "count": 17,
+          "note": "旧表单次用量"
+        }
+      ],
+      "verified": false
+    },
+    {
+      "id": "ammo_12x70",
+      "name": "12/70 鹿弹",
+      "condition": "2022 年历史弹药表，原料按一批计。现版请核对工作台。",
+      "source": "https://gamerdigest.com/zero-sievert-switch-ammo-type/",
+      "needs": [
+        {
+          "item": "scrap_ammo",
+          "count": 20,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "scrap_material",
+          "count": 10,
+          "note": "旧表单次用量"
+        }
+      ],
+      "verified": false
+    },
+    {
+      "id": "ammo_12x70_slug",
+      "name": "12/70 独头弹",
+      "condition": "2022 年历史弹药表，原料按一批计。现版请核对工作台。",
+      "source": "https://gamerdigest.com/zero-sievert-switch-ammo-type/",
+      "needs": [
+        {
+          "item": "scrap_ammo",
+          "count": 28,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "scrap_material",
+          "count": 13,
+          "note": "旧表单次用量"
+        }
+      ],
+      "verified": false
+    },
+    {
+      "id": "ammo_545x39_bt",
+      "name": "5.45x39mm BT",
+      "condition": "2022 年历史弹药表，原料按一批计。现版请核对工作台。",
+      "source": "https://gamerdigest.com/zero-sievert-switch-ammo-type/",
+      "needs": [
+        {
+          "item": "scrap_ammo",
+          "count": 38,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "scrap_material",
+          "count": 15,
+          "note": "旧表单次用量"
+        }
+      ],
+      "verified": false
+    },
+    {
+      "id": "ammo_545x39_hp",
+      "name": "5.45x39mm HP",
+      "condition": "2022 年历史弹药表，原料按一批计。现版请核对工作台。",
+      "source": "https://gamerdigest.com/zero-sievert-switch-ammo-type/",
+      "needs": [
+        {
+          "item": "scrap_ammo",
+          "count": 15,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "scrap_material",
+          "count": 4,
+          "note": "旧表单次用量"
+        }
+      ],
+      "verified": false
+    },
+    {
+      "id": "ammo_545x39_sub",
+      "name": "5.45x39mm 亚音速",
+      "condition": "2022 年历史弹药表，原料按一批计。现版请核对工作台。",
+      "source": "https://gamerdigest.com/zero-sievert-switch-ammo-type/",
+      "needs": [
+        {
+          "item": "scrap_ammo",
+          "count": 15,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "scrap_material",
+          "count": 4,
+          "note": "旧表单次用量"
+        }
+      ],
+      "verified": false
+    },
+    {
+      "id": "ammo_556x45_hp",
+      "name": "5.56x45mm HP",
+      "condition": "2022 年历史弹药表，原料按一批计。现版请核对工作台。",
+      "source": "https://gamerdigest.com/zero-sievert-switch-ammo-type/",
+      "needs": [
+        {
+          "item": "scrap_ammo",
+          "count": 18,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "scrap_material",
+          "count": 6,
+          "note": "旧表单次用量"
+        }
+      ],
+      "verified": false
+    },
+    {
+      "id": "ammo_556x45",
+      "name": "5.56x45mm M855",
+      "condition": "2022 年历史弹药表，原料按一批计。现版请核对工作台。",
+      "source": "https://gamerdigest.com/zero-sievert-switch-ammo-type/",
+      "needs": [
+        {
+          "item": "scrap_ammo",
+          "count": 24,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "scrap_material",
+          "count": 8,
+          "note": "旧表单次用量"
+        }
+      ],
+      "verified": false
+    },
+    {
+      "id": "ammo_556x45_m995",
+      "name": "5.56x45mm M995",
+      "condition": "2022 年历史弹药表，原料按一批计。现版请核对工作台。",
+      "source": "https://gamerdigest.com/zero-sievert-switch-ammo-type/",
+      "needs": [
+        {
+          "item": "scrap_ammo",
+          "count": 40,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "scrap_material",
+          "count": 12,
+          "note": "旧表单次用量"
+        }
+      ],
+      "verified": false
+    },
+    {
+      "id": "ammo_556x45_sub",
+      "name": "5.56x45mm 亚音速",
+      "condition": "2022 年历史弹药表，原料按一批计。现版请核对工作台。",
+      "source": "https://gamerdigest.com/zero-sievert-switch-ammo-type/",
+      "needs": [
+        {
+          "item": "scrap_ammo",
+          "count": 18,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "scrap_material",
+          "count": 6,
+          "note": "旧表单次用量"
+        }
+      ],
+      "verified": false
+    },
+    {
+      "id": "ammo_57x28",
+      "name": "5.7x28mm R37",
+      "condition": "2022 年历史弹药表，原料按一批计。现版请核对工作台。",
+      "source": "https://gamerdigest.com/zero-sievert-switch-ammo-type/",
+      "needs": [
+        {
+          "item": "scrap_ammo",
+          "count": 45,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "scrap_material",
+          "count": 16,
+          "note": "旧表单次用量"
+        }
+      ],
+      "verified": false
+    },
+    {
+      "id": "ammo_57x28_ss190",
+      "name": "5.7x28mm SS190",
+      "condition": "2022 年历史弹药表，原料按一批计。现版请核对工作台。",
+      "source": "https://gamerdigest.com/zero-sievert-switch-ammo-type/",
+      "needs": [
+        {
+          "item": "scrap_ammo",
+          "count": 52,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "scrap_material",
+          "count": 16,
+          "note": "旧表单次用量"
+        }
+      ],
+      "verified": false
+    },
+    {
+      "id": "ammo_57x28_sub",
+      "name": "5.7x28mm 亚音速",
+      "condition": "2022 年历史弹药表，原料按一批计。现版请核对工作台。",
+      "source": "https://gamerdigest.com/zero-sievert-switch-ammo-type/",
+      "needs": [
+        {
+          "item": "scrap_ammo",
+          "count": 30,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "scrap_material",
+          "count": 10,
+          "note": "旧表单次用量"
+        }
+      ],
+      "verified": false
+    },
+    {
+      "id": "ammo_762x25",
+      "name": "7.62x25mm FMJ",
+      "condition": "2022 年历史弹药表，原料按一批计。现版请核对工作台。",
+      "source": "https://gamerdigest.com/zero-sievert-switch-ammo-type/",
+      "needs": [
+        {
+          "item": "scrap_ammo",
+          "count": 30,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "scrap_material",
+          "count": 10,
+          "note": "旧表单次用量"
+        }
+      ],
+      "verified": false
+    },
+    {
+      "id": "ammo_762x39_bp",
+      "name": "7.62x39mm BP",
+      "condition": "2022 年历史弹药表，原料按一批计。现版请核对工作台。",
+      "source": "https://gamerdigest.com/zero-sievert-switch-ammo-type/",
+      "needs": [
+        {
+          "item": "scrap_ammo",
+          "count": 37,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "scrap_material",
+          "count": 10,
+          "note": "旧表单次用量"
+        }
+      ],
+      "verified": false
+    },
+    {
+      "id": "ammo_762x39_hp",
+      "name": "7.62x39mm HP",
+      "condition": "2022 年历史弹药表，原料按一批计。现版请核对工作台。",
+      "source": "https://gamerdigest.com/zero-sievert-switch-ammo-type/",
+      "needs": [
+        {
+          "item": "scrap_ammo",
+          "count": 18,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "scrap_material",
+          "count": 6,
+          "note": "旧表单次用量"
+        }
+      ],
+      "verified": false
+    },
+    {
+      "id": "ammo_762x39",
+      "name": "7.62x39mm PS",
+      "condition": "2022 年历史弹药表，原料按一批计。现版请核对工作台。",
+      "source": "https://gamerdigest.com/zero-sievert-switch-ammo-type/",
+      "needs": [
+        {
+          "item": "scrap_ammo",
+          "count": 25,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "scrap_material",
+          "count": 8,
+          "note": "旧表单次用量"
+        }
+      ],
+      "verified": false
+    },
+    {
+      "id": "ammo_762x39_sub",
+      "name": "7.62x39mm 亚音速",
+      "condition": "2022 年历史弹药表，原料按一批计。现版请核对工作台。",
+      "source": "https://gamerdigest.com/zero-sievert-switch-ammo-type/",
+      "needs": [
+        {
+          "item": "scrap_ammo",
+          "count": 18,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "scrap_material",
+          "count": 6,
+          "note": "旧表单次用量"
+        }
+      ],
+      "verified": false
+    },
+    {
+      "id": "ammo_762x51_hp",
+      "name": "7.62x51mm FMJ",
+      "condition": "2022 年历史弹药表，原料按一批计。现版请核对工作台。",
+      "source": "https://gamerdigest.com/zero-sievert-switch-ammo-type/",
+      "needs": [
+        {
+          "item": "scrap_ammo",
+          "count": 30,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "scrap_material",
+          "count": 10,
+          "note": "旧表单次用量"
+        }
+      ],
+      "verified": false
+    },
+    {
+      "id": "ammo_762x51_m61",
+      "name": "7.62x51mm M61",
+      "condition": "2022 年历史弹药表，原料按一批计。现版请核对工作台。",
+      "source": "https://gamerdigest.com/zero-sievert-switch-ammo-type/",
+      "needs": [
+        {
+          "item": "scrap_ammo",
+          "count": 60,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "scrap_material",
+          "count": 20,
+          "note": "旧表单次用量"
+        }
+      ],
+      "verified": false
+    },
+    {
+      "id": "ammo_762x51",
+      "name": "7.62x51mm M80",
+      "condition": "2022 年历史弹药表，原料按一批计。现版请核对工作台。",
+      "source": "https://gamerdigest.com/zero-sievert-switch-ammo-type/",
+      "needs": [
+        {
+          "item": "scrap_ammo",
+          "count": 38,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "scrap_material",
+          "count": 13,
+          "note": "旧表单次用量"
+        }
+      ],
+      "verified": false
+    },
+    {
+      "id": "ammo_762x54R",
+      "name": "7.62x54Rmm钢芯弹",
+      "condition": "2022 年历史弹药表，原料按一批计。现版请核对工作台。",
+      "source": "https://gamerdigest.com/zero-sievert-switch-ammo-type/",
+      "needs": [
+        {
+          "item": "scrap_ammo",
+          "count": 35,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "scrap_material",
+          "count": 10,
+          "note": "旧表单次用量"
+        }
+      ],
+      "verified": false
+    },
+    {
+      "id": "ammo_762x54R_snb",
+      "name": "7.62x54Rmm SNB",
+      "condition": "2022 年历史弹药表，原料按一批计。现版请核对工作台。",
+      "source": "https://gamerdigest.com/zero-sievert-switch-ammo-type/",
+      "needs": [
+        {
+          "item": "scrap_ammo",
+          "count": 60,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "scrap_material",
+          "count": 15,
+          "note": "旧表单次用量"
+        }
+      ],
+      "verified": false
+    },
+    {
+      "id": "ammo_9x18_pbm",
+      "name": "9x18mm PBM",
+      "condition": "2022 年历史弹药表，原料按一批计。现版请核对工作台。",
+      "source": "https://gamerdigest.com/zero-sievert-switch-ammo-type/",
+      "needs": [
+        {
+          "item": "scrap_ammo",
+          "count": 45,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "scrap_material",
+          "count": 16,
+          "note": "旧表单次用量"
+        }
+      ],
+      "verified": false
+    },
+    {
+      "id": "ammo_9x18",
+      "name": "9x18mm PS",
+      "condition": "2022 年历史弹药表，原料按一批计。现版请核对工作台。",
+      "source": "https://gamerdigest.com/zero-sievert-switch-ammo-type/",
+      "needs": [
+        {
+          "item": "scrap_ammo",
+          "count": 30,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "scrap_material",
+          "count": 10,
+          "note": "旧表单次用量"
+        }
+      ],
+      "verified": false
+    },
+    {
+      "id": "ammo_9x19_ap",
+      "name": "9x19mm AP",
+      "condition": "2022 年历史弹药表，原料按一批计。现版请核对工作台。",
+      "source": "https://gamerdigest.com/zero-sievert-switch-ammo-type/",
+      "needs": [
+        {
+          "item": "scrap_ammo",
+          "count": 50,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "scrap_material",
+          "count": 16,
+          "note": "旧表单次用量"
+        }
+      ],
+      "verified": false
+    },
+    {
+      "id": "ammo_9x19",
+      "name": "9x19mm PSO",
+      "condition": "2022 年历史弹药表，原料按一批计。现版请核对工作台。",
+      "source": "https://gamerdigest.com/zero-sievert-switch-ammo-type/",
+      "needs": [
+        {
+          "item": "scrap_ammo",
+          "count": 35,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "scrap_material",
+          "count": 10,
+          "note": "旧表单次用量"
+        }
+      ],
+      "verified": false
+    },
+    {
+      "id": "ammo_9x19_sub",
+      "name": "9x19mm 亚音速",
+      "condition": "2022 年历史弹药表，原料按一批计。现版请核对工作台。",
+      "source": "https://gamerdigest.com/zero-sievert-switch-ammo-type/",
+      "needs": [
+        {
+          "item": "scrap_ammo",
+          "count": 35,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "scrap_material",
+          "count": 10,
+          "note": "旧表单次用量"
+        }
+      ],
+      "verified": false
+    },
+    {
+      "id": "ammo_9x39_bp",
+      "name": "9x39mm BP",
+      "condition": "2022 年历史弹药表，原料按一批计。现版请核对工作台。",
+      "source": "https://gamerdigest.com/zero-sievert-switch-ammo-type/",
+      "needs": [
+        {
+          "item": "scrap_ammo",
+          "count": 42,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "scrap_material",
+          "count": 14,
+          "note": "旧表单次用量"
+        }
+      ],
+      "verified": false
+    },
+    {
+      "id": "ammo_9x39",
+      "name": "9x39mm SP-5",
+      "condition": "2022 年历史弹药表，原料按一批计。现版请核对工作台。",
+      "source": "https://gamerdigest.com/zero-sievert-switch-ammo-type/",
+      "needs": [
+        {
+          "item": "scrap_ammo",
+          "count": 22,
+          "note": "旧表单次用量"
+        },
+        {
+          "item": "scrap_material",
+          "count": 9,
+          "note": "旧表单次用量"
+        }
+      ],
+      "verified": false
+    }
+  ]
+}

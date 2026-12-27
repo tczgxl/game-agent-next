@@ -1,0 +1,141 @@
+{
+  "schema": "xunji.game-center/1",
+  "gameId": "steam:1782120",
+  "title": "ZERO Sievert",
+  "build": "27653889",
+  "contentProfile": "vanilla",
+  "packVersion": "1.3.0",
+  "launchVariants": [
+    {
+      "id": "yyc",
+      "relativeExe": "ZERO Sievert.exe"
+    },
+    {
+      "id": "vm",
+      "relativeExe": "VM/ZERO Sievert.exe"
+    }
+  ],
+  "sources": "sources.json",
+  "knowledge": {
+    "guide": "ZERO-Sievert-新手攻略.gamepack",
+    "format": 1,
+    "id": "zerosievert.start.zh-CN",
+    "version": "1.0.0",
+    "sha256": "f088a05401c7540b965bdcc8bc0e1a09dc5f786e86b641d0a85ff1b0285af0a9",
+    "items": "items.json",
+    "fieldGuide": "field-guide.json"
+  },
+  "stateProvider": {
+    "id": "zero-sievert.mod-api-5",
+    "status": "optional",
+    "transport": "local-mod-log",
+    "fields": [
+      "scene",
+      "health.percent"
+    ]
+  },
+  "skills": [
+    {
+      "id": "guide.lookup",
+      "description": "按游戏内问题查询已核实的提示和解法",
+      "required": [
+        "guide.read"
+      ],
+      "optional": []
+    },
+    {
+      "id": "catalog.lookup",
+      "description": "查询原版物品基础数据",
+      "required": [
+        "catalog.read"
+      ],
+      "optional": []
+    },
+    {
+      "id": "item.keep",
+      "description": "判断指定物品是否值得保留，缺少现场信息时只说通用规则",
+      "required": [
+        "catalog.read"
+      ],
+      "optional": [
+        "item.tracked",
+        "inventory.count",
+        "stash.count"
+      ]
+    },
+    {
+      "id": "guide.sources",
+      "description": "带分 P、时间和版本的攻略检索",
+      "required": [
+        "guide.read"
+      ],
+      "optional": []
+    },
+    {
+      "id": "stock.review",
+      "description": "按活动任务、仓库与随身记录给出保守建议",
+      "required": [
+        "catalog.read"
+      ],
+      "optional": [
+        "item.tracked",
+        "inventory.count",
+        "stash.count"
+      ]
+    }
+  ],
+  "intents": "intents.json",
+  "hashesLF": {
+    "intents.json": "18be8bf1244bf97814ace14b98ccf4722ffb28bc6d5e8bdc55917a5ae8945819",
+    "items.json": "07833c16d1d9882ee3bf259aa823ef3f7be43a9fb8eb1f6d86fe55b1594a4a5b",
+    "sources.json": "81cf75b57fe80ee20724bc3edad42556aa3d73c07e7aaeb3a66880b89b0399dd"
+  },
+  "gameVersion": "1.5.2",
+  "inventoryProviders": [
+    {
+      "transport": "user-authorized-local-save",
+      "schema": "1.5.2",
+      "scope": "session",
+      "pollMs": 2000,
+      "fields": [
+        "preRaid",
+        "stash",
+        "activeDaily",
+        "tracking",
+        "activeStory",
+        "completedStory",
+        "faction"
+      ]
+    },
+    {
+      "transport": "optional-mod-log",
+      "trigger": "user",
+      "fields": [
+        "inventory",
+        "stash",
+        "item.tracked"
+      ]
+    },
+    {
+      "transport": "optional-mod-log",
+      "trigger": "session-consent",
+      "schema": "XJPICK/1",
+      "mod": "xunji.pickup",
+      "fields": [
+        "item_acquired",
+        "carried",
+        "stash",
+        "item.tracked",
+        "questItem",
+        "canSell"
+      ],
+      "expiryMs": 3500
+    }
+  ],
+  "itemUses": {
+    "story": "story.json",
+    "recipes": "recipes.json",
+    "historicalAmounts": "reference-only",
+    "live": "ItemGetTracked"
+  }
+}

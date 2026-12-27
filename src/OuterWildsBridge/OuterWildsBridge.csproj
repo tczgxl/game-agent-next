@@ -1,0 +1,31 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- Build separately from the desktop app. Set -p:ManagedDir=... for another Steam library. -->
+  <PropertyGroup>
+    <TargetFramework>net48</TargetFramework>
+    <AssemblyName>Xunji.OuterWildsBridge</AssemblyName>
+    <Version>0.1.0</Version>
+    <LangVersion>latest</LangVersion>
+    <Nullable>enable</Nullable>
+    <ManagedDir Condition="'$(ManagedDir)' == ''">$(MSBuildProgramFiles32)\Steam\steamapps\common\Outer Wilds\OuterWilds_Data\Managed</ManagedDir>
+    <FrameworkPathOverride>$(ManagedDir)</FrameworkPathOverride>
+    <AutomaticallyUseReferenceAssemblyPackages>false</AutomaticallyUseReferenceAssemblyPackages>
+    <DisableImplicitFrameworkReferences>true</DisableImplicitFrameworkReferences>
+    <NoStdLib>true</NoStdLib>
+  </PropertyGroup>
+  <ItemGroup>
+    <!-- Resolve against the game's actual Unity/Mono API. OWML and the game supply all runtimes. -->
+    <PackageDownload Include="OWML" Version="[2.16.2]" />
+    <Reference Include="mscorlib;System;System.Core;netstandard;UnityEngine;UnityEngine.CoreModule;Assembly-CSharp;Newtonsoft.Json">
+      <HintPath>$(ManagedDir)\%(Identity).dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="OWML.Common;OWML.ModHelper">
+      <HintPath>$(NuGetPackageRoot)\owml\2.16.2\lib\net48\%(Identity).dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <None Update="manifest.json" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+  <Target Name="CheckGameReferences" BeforeTargets="ResolveAssemblyReferences">
+    <Error Condition="!Exists('$(ManagedDir)\Assembly-CSharp.dll')" Text="Set ManagedDir to the local OuterWilds_Data/Managed directory." />
+  </Target>
+</Project>

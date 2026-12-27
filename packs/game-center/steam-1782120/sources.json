@@ -1,0 +1,162 @@
+{
+  "gameId": "steam:1782120",
+  "checkedOn": "2026-12-27",
+  "note": "仅记录可追溯的出处与适用范围。候选和历史资料不进入当前回答。",
+  "sources": [
+    {
+      "id": "guide-local",
+      "status": "verified",
+      "kind": "guide",
+      "build": "27653889",
+      "locator": "VM/ZS_vanilla/languages/chinese_simplified/chinese_simplified.csv",
+      "byCard": {
+        "start": [
+          1368,
+          1371
+        ],
+        "train": [
+          1160,
+          1369
+        ],
+        "stash": [
+          1370
+        ],
+        "pda": [
+          1371
+        ],
+        "extract": [
+          1191,
+          1371,
+          4598,
+          4678,
+          4760
+        ],
+        "mod": [
+          1402,
+          4594
+        ],
+        "shortcut": [
+          1372
+        ],
+        "bleed": [
+          4667,
+          4668
+        ],
+        "death": [
+          4763,
+          4764
+        ],
+        "position": [
+          1191,
+          4678
+        ],
+        "igor": [
+          1371,
+          2098
+        ],
+        "lost": [
+          39,
+          44,
+          4596,
+          4597
+        ],
+        "where": [
+          1369,
+          4598
+        ]
+      },
+      "scope": "行号是本次安装版本定位。shortcut 的键鼠放置操作另见官方更新。"
+    },
+    {
+      "id": "update-15",
+      "status": "verified",
+      "kind": "release-notes",
+      "build": "27653889",
+      "version": "1.5",
+      "url": "https://store.steampowered.com/news/app/1782120/view/706665159038337533",
+      "byCard": {
+        "bed": "New Base Building System",
+        "shortcut": "HUD & Menu Rework",
+        "review": "End-of-Hunt Recap",
+        "position": "HUD & Menu Rework"
+      },
+      "scope": "官方说明与本机 1.5.2 的功能交叉核对"
+    },
+    {
+      "id": "local-items",
+      "status": "verified",
+      "kind": "dataset",
+      "build": "27653889",
+      "locator": "VM/ZS_vanilla/gamedata/{table}.json#/data/{itemId}",
+      "scope": "六类原版物品的部分基础字段。本地查询，未计算技能、配件、商人或 Mod 修正。",
+      "weaponStats": "VM/ZS_vanilla/gamedata/weapon.json#/data/{itemId}/weapon/{damage,ergo,recoil}"
+    },
+    {
+      "id": "bili-guide",
+      "kind": "video",
+      "status": "candidate",
+      "author": "PD421",
+      "url": "https://www.bilibili.com/video/BV1ouDrY1ECx/",
+      "version": "1.1",
+      "audience": [
+        "beginner",
+        "walkthrough"
+      ],
+      "locator": "P2 森林和临时营地，P15 新手教程。未核对时间码。",
+      "scope": "只核对页面信息和分P目录，未提取原片内容。"
+    },
+    {
+      "id": "bili-gear",
+      "kind": "video",
+      "status": "candidate",
+      "author": "迴梦",
+      "url": "https://www.bilibili.com/video/BV11jSmY3Ep2/",
+      "published": "2024-11-03",
+      "version": null,
+      "audience": [
+        "advanced"
+      ],
+      "scope": "毕业装备、枪械和技能。只核对页面简介，版本与片段待验。"
+    },
+    {
+      "id": "venom",
+      "kind": "table",
+      "author": "Venom",
+      "status": "historical",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3835821003",
+      "version": "1.4.13",
+      "scope": "Safe to Sell Loot List，区分规则与个人保留建议。"
+    },
+    {
+      "id": "module-chart",
+      "kind": "image",
+      "author": "TactiCat",
+      "status": "historical",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2891627017",
+      "version": "0.26.1",
+      "scope": "模块材料一图流。未将旧配方计入现版。"
+    },
+    {
+      "id": "qol",
+      "kind": "workshop",
+      "author": "StupidBoy",
+      "status": "candidate",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3834546100",
+      "requiresMods": [
+        "3834546100"
+      ],
+      "scope": "Quality of Life 的作者说明。用于讨论材料追踪，不代表 Mod 已启用或能向寻迹输出数据。"
+    },
+    {
+      "id": "hud-mod",
+      "kind": "workshop",
+      "author": "LOVEIII486",
+      "status": "candidate",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3857332035",
+      "requiresMods": [
+        "3857332035"
+      ],
+      "scope": "HUD Minimap 的按键仅适用于该 Mod，兼容性未验证。"
+    }
+  ]
+}

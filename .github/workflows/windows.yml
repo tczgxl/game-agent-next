@@ -1,0 +1,39 @@
+name: Windows desktop
+on:
+  workflow_dispatch:
+  pull_request:
+  push:
+    branches: [main]
+    tags: ['v*']
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: windows-2025
+    timeout-minutes: 35
+    env:
+      DOTNET_CLI_TELEMETRY_OPTOUT: '1'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: '10.0.x'
+      - run: dotnet restore GameAgentNext.slnx -m:1
+      - run: dotnet build GameAgentNext.slnx -c Release --no-restore -m:1
+      - run: dotnet test GameAgentNext.slnx -c Release --no-build --logger trx
+      - run: dotnet run --project tests/Soak -c Release --no-build -- 12
+      - name: Package and check self-contained app
+        shell: pwsh
+        run: ./tools/Publish.ps1
+      - name: Package reviewed source
+        shell: pwsh
+        run: ./tools/Pack-Source.ps1
+      - uses: actions/upload-artifact@v4
+        with:
+          name: windows-x64-preview
+          if-no-files-found: error
+          path: |
+            artifacts/GameAgentNext-*.zip
+            artifacts/GameAgentNext-*.sha256

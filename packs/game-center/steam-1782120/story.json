@@ -1,0 +1,1168 @@
+{
+  "version": "1.5.2",
+  "entries": [
+    {
+      "id": "ux_barman_letter",
+      "name": "给酒保的信",
+      "condition": "序章结束后到地堡酒吧。",
+      "source": "中文表编号 04911、04912、04807",
+      "faction": "",
+      "match": "save",
+      "repeat": false,
+      "needs": [
+        {
+          "item": "prologue_letter",
+          "count": 1,
+          "note": "交给酒保，与秘密信件分开。"
+        }
+      ]
+    },
+    {
+      "id": "first_step_1",
+      "name": "始于足下",
+      "condition": "酒保开场任务，在森林完成战斗与撤离。",
+      "source": "中文表编号 01890、02121",
+      "faction": "",
+      "match": "save",
+      "repeat": false,
+      "needs": []
+    },
+    {
+      "id": "valuable_item",
+      "name": "贵重物品",
+      "condition": "酒保前期，森林村庄东南院子。",
+      "source": "中文表编号 01897、02123 · https://www.zero-sievert.wiki/quests/zero-sievert-quests",
+      "faction": "",
+      "match": "save",
+      "repeat": false,
+      "needs": [
+        {
+          "item": "toilet_paper_quest",
+          "count": 1,
+          "note": "取回任务专用的高档卫生纸，普通纸不能代替。"
+        }
+      ]
+    },
+    {
+      "id": "base_building",
+      "name": "建设基地",
+      "condition": "按基地界面选模块或升级仓库。各方案的材料由配方另算。",
+      "source": "中文表编号 03268、04526、04545",
+      "faction": "",
+      "match": "save",
+      "repeat": false,
+      "needs": []
+    },
+    {
+      "id": "unlock_makeshift_camp",
+      "name": "前往临时营地",
+      "condition": "处理森林沿线的敌人，打通临时营地。",
+      "source": "中文表编号 01911、02118",
+      "faction": "",
+      "match": "save",
+      "repeat": false,
+      "needs": []
+    },
+    {
+      "id": "battery_camera",
+      "name": "搞点音乐",
+      "condition": "森林地下电视台，地堡收音机的委托。",
+      "source": "中文表编号 03434、03435",
+      "faction": "",
+      "match": "save",
+      "repeat": false,
+      "needs": [
+        {
+          "item": "quest_battery_camera",
+          "count": 1,
+          "note": "取回摄像机电池。AAA 电池不适用。"
+        }
+      ]
+    },
+    {
+      "id": "the_radio_tower",
+      "name": "无线电塔",
+      "condition": "临时营地，先检查无线电塔。",
+      "source": "中文表编号 02041、02119、02043",
+      "faction": "",
+      "match": "save",
+      "repeat": false,
+      "needs": []
+    },
+    {
+      "id": "fix_the_radio_tower",
+      "name": "修复无线电塔",
+      "condition": "调查无线电塔后在临时营地维修。",
+      "source": "中文表编号 02049、02040",
+      "faction": "",
+      "match": "save",
+      "repeat": false,
+      "needs": [
+        {
+          "item": "repair_radio_tower",
+          "count": 1,
+          "note": "任务提供的专用修理箱，已修理就不重复预留。"
+        }
+      ]
+    },
+    {
+      "id": "kill_orel",
+      "name": "扫清道路",
+      "condition": "修复无线电塔后处理旧火车站的奥廖尔。",
+      "source": "中文表编号 02089、02036、02538",
+      "faction": "",
+      "match": "save",
+      "repeat": false,
+      "needs": []
+    },
+    {
+      "id": "find_usb",
+      "name": "哦，不...怎么又是这个！",
+      "condition": "酒保的普通 U 盘委托。",
+      "source": "中文表编号 02115、01925 · §6.9 https://leilie.top/2026-09-14/Game-ZERO-Sievert",
+      "faction": "",
+      "match": "save",
+      "repeat": false,
+      "needs": [
+        {
+          "item": "usb",
+          "count": 2,
+          "note": "普通 U 盘，锯木厂任务盘和标地图的日常盘不通用。"
+        }
+      ]
+    },
+    {
+      "id": "radiation_effect",
+      "name": "辐射效应",
+      "condition": "检查游戏角色的辐射状态，目标是橙色，无物品交付。",
+      "source": "中文表编号 02057、02895、02896",
+      "faction": "",
+      "match": "save",
+      "repeat": false,
+      "needs": []
+    },
+    {
+      "id": "new_arrivals",
+      "name": "新军抵达",
+      "condition": "工业区主码头，两艘废船之间。",
+      "source": "中文表编号 01930、02124、02478",
+      "faction": "",
+      "match": "save",
+      "repeat": false,
+      "needs": [
+        {
+          "item": "gps_marker",
+          "count": 1,
+          "note": "到目标点放置。已放置就不再需要本次这件。"
+        }
+      ]
+    },
+    {
+      "id": "laboratory_key",
+      "name": "实验室钥匙卡",
+      "condition": "工业区西北列车坟场。",
+      "source": "中文表编号 02105、02039",
+      "faction": "",
+      "match": "save",
+      "repeat": false,
+      "needs": [
+        {
+          "item": "key_laboratory_rovinata",
+          "count": 1,
+          "note": "把损坏的卡交给酒保复制。"
+        }
+      ]
+    },
+    {
+      "id": "laboratory_document",
+      "name": "实验室",
+      "condition": "先交损坏的卡，再进临时营地的实验室。",
+      "source": "中文表编号 02112、02037、02236、02249 · trader.json · laboratory_key",
+      "faction": "",
+      "match": "save",
+      "repeat": false,
+      "needs": [
+        {
+          "item": "key_laboratory_makeshift_camp",
+          "count": 1,
+          "note": "进门用，完成前置后可向酒保补买。"
+        },
+        {
+          "item": "key_laboratory_doc_room",
+          "count": 1,
+          "note": "实验室里取得的一次性主房间卡。"
+        },
+        {
+          "item": "document_quest_lab",
+          "count": 1,
+          "note": "交回实验室文件，与日常的 1 号、2 号文件区分。"
+        }
+      ]
+    },
+    {
+      "id": "gate_sewer",
+      "name": "下水道",
+      "condition": "实验室之后，去沼泽下水道关控制阀。捷径钥匙不是交付物。",
+      "source": "中文表编号 02092、02122、02528",
+      "faction": "",
+      "match": "save",
+      "repeat": false,
+      "needs": []
+    },
+    {
+      "id": "weird_phenomena",
+      "name": "异常",
+      "condition": "根据直升机坠毁情报去沼泽。",
+      "source": "中文表编号 01999、02035、02002",
+      "faction": "",
+      "match": "locale",
+      "repeat": false,
+      "needs": [
+        {
+          "item": "scatola_nera",
+          "count": 1,
+          "note": "带回坠机现场的飞行记录仪。"
+        }
+      ]
+    },
+    {
+      "id": "clear_the_swamp",
+      "name": "沼泽扫荡",
+      "condition": "黑匣子调查后，夜间配合绿军行动。",
+      "source": "中文表编号 02005、02120、02007",
+      "faction": "",
+      "match": "locale",
+      "repeat": false,
+      "needs": []
+    },
+    {
+      "id": "the_crystal",
+      "name": "水晶",
+      "condition": "沼泽村庄调查。目标是现场的紫水晶，不用交火焰水晶。",
+      "source": "中文表编号 02109、02126 · roaming.json",
+      "faction": "",
+      "match": "save",
+      "repeat": false,
+      "needs": []
+    },
+    {
+      "id": "chemical_activity",
+      "name": "化学活动",
+      "condition": "沼泽下水道，调查腐牙附近的机器。",
+      "source": "中文表编号 03257、03256、03771",
+      "faction": "",
+      "match": "locale",
+      "repeat": false,
+      "needs": [
+        {
+          "item": "quest_documents_rotking",
+          "count": 1,
+          "note": "取回化学异常文件。"
+        }
+      ]
+    },
+    {
+      "id": "mall_scouting",
+      "name": "商场侦察",
+      "condition": "通往商场的路打通后逐店侦察。",
+      "source": "中文表编号 02096、02125、02530、02531、02532、02533、02534",
+      "faction": "",
+      "match": "locale",
+      "repeat": false,
+      "needs": []
+    },
+    {
+      "id": "stylish_one_p_1",
+      "name": "时髦帅仔",
+      "condition": "商场首领挑战。护甲是奖励。",
+      "source": "中文表编号 02793、02795",
+      "faction": "",
+      "match": "locale",
+      "repeat": false,
+      "needs": []
+    },
+    {
+      "id": "stylish_one_p_2",
+      "name": "死缠烂打",
+      "condition": "商场首领的后续挑战。",
+      "source": "中文表编号 02794、02980",
+      "faction": "",
+      "match": "locale",
+      "repeat": false,
+      "needs": []
+    },
+    {
+      "id": "bowel_problems",
+      "name": "人有三急",
+      "condition": "调查商场四处洗手间，不要求上交卫生纸。",
+      "source": "中文表编号 02797、02798、02799、02800、02801、02802",
+      "faction": "",
+      "match": "locale",
+      "repeat": false,
+      "needs": []
+    },
+    {
+      "id": "power_grid_documents",
+      "name": "电网文件",
+      "condition": "商场地下北侧，靠近后门。",
+      "source": "中文表编号 02808、02809",
+      "faction": "",
+      "match": "locale",
+      "repeat": false,
+      "needs": [
+        {
+          "item": "document_power_grid",
+          "count": 1,
+          "note": "取回电网文件，后续修桥。"
+        }
+      ]
+    },
+    {
+      "id": "underground_extraction",
+      "name": "地下撤离",
+      "condition": "车库东北角，调查撤离点。实际使用撤离点时另看开门提示。",
+      "source": "中文表编号 02803、02804、02805",
+      "faction": "",
+      "match": "locale",
+      "repeat": false,
+      "needs": []
+    },
+    {
+      "id": "the_bridge_to_zakov",
+      "name": "通往扎科夫的桥",
+      "condition": "提交电网文件后，走商场东北地下通道维修输电塔。",
+      "source": "中文表编号 02823、02824、02822",
+      "faction": "",
+      "match": "locale",
+      "repeat": false,
+      "needs": [
+        {
+          "item": "repair_power_grid",
+          "count": 1,
+          "note": "接任务时提供。只用专用电网修理包。"
+        }
+      ]
+    },
+    {
+      "id": "exploring_zakov",
+      "name": "探索扎科夫",
+      "condition": "恢复电网后侦察城市。",
+      "source": "中文表编号 02810、02811",
+      "faction": "",
+      "match": "locale",
+      "repeat": false,
+      "needs": []
+    },
+    {
+      "id": "the_guide",
+      "name": "向导",
+      "condition": "检查各地的撤离点。",
+      "source": "中文表编号 01263、02812",
+      "faction": "",
+      "match": "locale",
+      "repeat": false,
+      "needs": []
+    },
+    {
+      "id": "kill_orel_2",
+      "name": "卷土重来",
+      "condition": "前往扎科夫后，重返临时营地处理奥廖尔。",
+      "source": "中文表编号 03102、03103 · trader.json",
+      "faction": "",
+      "match": "save",
+      "repeat": false,
+      "needs": []
+    },
+    {
+      "id": "a_new_devil",
+      "name": "地下魔影",
+      "condition": "商场地下停车场的战斗任务。",
+      "source": "中文表编号 03108、03109",
+      "faction": "",
+      "match": "locale",
+      "repeat": false,
+      "needs": []
+    },
+    {
+      "id": "the_headquarter",
+      "name": "总部",
+      "condition": "城北广场附近查看总部入口。",
+      "source": "中文表编号 02839、02851、02841",
+      "faction": "",
+      "match": "locale",
+      "repeat": false,
+      "needs": []
+    },
+    {
+      "id": "the_school",
+      "name": "学校",
+      "condition": "查看总部入口之后，搜索学校内的遗体。",
+      "source": "中文表编号 02973、02852、02974",
+      "faction": "",
+      "match": "locale",
+      "repeat": false,
+      "needs": [
+        {
+          "item": "quest_documents_school",
+          "count": 1,
+          "note": "带回学校文件。"
+        }
+      ]
+    },
+    {
+      "id": "machinery",
+      "name": "机器",
+      "condition": "取回学校文件后，操作六个开关。",
+      "source": "中文表编号 02840、02853、02845、02850",
+      "faction": "",
+      "match": "locale",
+      "repeat": false,
+      "needs": []
+    },
+    {
+      "id": "the_underground_railroad",
+      "name": "地下铁路",
+      "condition": "关闭机器后从观察者总部下方穿过旧铁路。",
+      "source": "中文表编号 04100、04101、04107",
+      "faction": "",
+      "match": "locale",
+      "repeat": false,
+      "needs": []
+    },
+    {
+      "id": "the_power_plant",
+      "name": "核电站",
+      "condition": "地下铁路后，检查四处开关。夜视仪是装备建议。",
+      "source": "中文表编号 04109、04102、04103、04104、04105、04106、04108",
+      "faction": "",
+      "match": "locale",
+      "repeat": false,
+      "needs": []
+    },
+    {
+      "id": "the_psy_helmet_p_1",
+      "name": "寻找博士",
+      "condition": "神秘人支线，去工业区油厂找博士。",
+      "source": "中文表编号 02825、02826、02828",
+      "faction": "",
+      "match": "locale",
+      "repeat": false,
+      "needs": [
+        {
+          "item": "key_laboratory_elevator",
+          "count": 1,
+          "note": "找到电梯钥匙后留给下一步使用，不要重复备两把。"
+        }
+      ]
+    },
+    {
+      "id": "the_psy_helmet_p_2",
+      "name": "灵能头盔",
+      "condition": "找到博士后，重返临时营地实验室。",
+      "source": "中文表编号 02831、02832、02236",
+      "faction": "",
+      "match": "locale",
+      "repeat": false,
+      "needs": [
+        {
+          "item": "key_laboratory_makeshift_camp",
+          "count": 1,
+          "note": "重返实验室用，有剩余次数就沿用。"
+        },
+        {
+          "item": "key_laboratory_elevator",
+          "count": 0,
+          "note": "使用上一任务拿到的同一把电梯钥匙。"
+        },
+        {
+          "item": "quest_psy_helmet_circuit",
+          "count": 1,
+          "note": "从研究机器取回电路板交给神秘人。"
+        }
+      ]
+    },
+    {
+      "id": "outer_deity",
+      "name": "外神",
+      "condition": "完成头盔升级后，回沼泽调查水晶。",
+      "source": "中文表编号 02836、02834、02835",
+      "faction": "",
+      "match": "locale",
+      "repeat": false,
+      "needs": [
+        {
+          "item": "psy_helmet",
+          "count": 1,
+          "note": "随身装备，进入任务区域前确认佩戴。"
+        }
+      ]
+    },
+    {
+      "id": "revelations",
+      "name": "启示录",
+      "condition": "外神之后，搜索扎科夫西北办公室与公寓二楼。",
+      "source": "中文表编号 02837、02838、02990、02991",
+      "faction": "",
+      "match": "locale",
+      "repeat": false,
+      "needs": [
+        {
+          "item": "quest_documents_revelations_1",
+          "count": 1,
+          "note": "第一部分，和第二部分各取一份。"
+        },
+        {
+          "item": "quest_documents_revelations_2",
+          "count": 1,
+          "note": "第二部分，不能用第一部分代替。"
+        }
+      ]
+    },
+    {
+      "id": "igor_supplies",
+      "name": "帮助伊戈尔",
+      "condition": "森林伊戈尔仍在时可做。数量另据社区指南，接单后以 PDA 为准。",
+      "source": "中文表编号 02108、02129 · https://www.zero-sievert.wiki/quests/zero-sievert-quests",
+      "faction": "",
+      "match": "save",
+      "repeat": false,
+      "needs": [
+        {
+          "item": "medikit_long",
+          "count": 2,
+          "note": "T-000 医疗包。"
+        },
+        {
+          "item": "bandage",
+          "count": 4,
+          "note": "普通绷带。"
+        },
+        {
+          "item": "raw_meat",
+          "count": 10,
+          "note": "准备生肉。"
+        }
+      ]
+    },
+    {
+      "id": "igor_revenge",
+      "name": "为伊戈尔复仇",
+      "condition": "帮助伊戈尔之后，临时营地。",
+      "source": "中文表编号 02097、02130、02560",
+      "faction": "",
+      "match": "save",
+      "repeat": false,
+      "needs": []
+    },
+    {
+      "id": "mr_junk_ring",
+      "name": "格里戈里的指环",
+      "condition": "垃圾佬委托，在沼泽寻找。",
+      "source": "中文表编号 00708、02131、02132",
+      "faction": "",
+      "match": "save",
+      "repeat": false,
+      "needs": [
+        {
+          "item": "ring_grigory",
+          "count": 1,
+          "note": "专属指环，别用普通首饰代替。"
+        }
+      ]
+    },
+    {
+      "id": "documents_sawmill",
+      "name": "遗失信息",
+      "condition": "绿军入队前，森林锯木厂保险箱。",
+      "source": "中文表编号 02101、02513、01964 · https://www.zero-sievert.wiki/quests/zero-sievert-quests",
+      "faction": "",
+      "match": "save",
+      "repeat": false,
+      "needs": [
+        {
+          "item": "quest_find_usb_sawmill",
+          "count": 1,
+          "note": "带回专用 U 盘。"
+        }
+      ]
+    },
+    {
+      "id": "old_man",
+      "name": "老人",
+      "condition": "绿军关于伊戈尔的委托，注意与伊戈尔支线的选择冲突。",
+      "source": "中文表编号 01955、01956",
+      "faction": "",
+      "match": "save",
+      "repeat": false,
+      "needs": []
+    },
+    {
+      "id": "motel_1",
+      "name": "汽车旅馆",
+      "condition": "绿军入队前，检查临时营地汽车旅馆入口。",
+      "source": "中文表编号 02117、02510、02552",
+      "faction": "",
+      "match": "save",
+      "repeat": false,
+      "needs": []
+    },
+    {
+      "id": "motel_2",
+      "name": "深入汽车旅馆",
+      "condition": "清理旅馆外的感染源后搜最深处房间。",
+      "source": "中文表编号 01912、02509",
+      "faction": "",
+      "match": "save",
+      "repeat": false,
+      "needs": [
+        {
+          "item": "quest_motel_2_document",
+          "count": 1,
+          "note": "从参谋遗体带回文件。同名绝密文件按来源区分。"
+        }
+      ]
+    },
+    {
+      "id": "missing_group_1",
+      "name": "失踪小队",
+      "condition": "绿军入队前，去沼泽调查侦察队。",
+      "source": "中文表编号 01944、02512",
+      "faction": "",
+      "match": "save",
+      "repeat": false,
+      "needs": []
+    },
+    {
+      "id": "missing_group_2",
+      "name": "沼泽狩猎",
+      "condition": "调查失踪小队后处理沼泽里的威胁。",
+      "source": "中文表编号 01947、02506",
+      "faction": "",
+      "match": "save",
+      "repeat": false,
+      "needs": []
+    },
+    {
+      "id": "the_lost_convoy",
+      "name": "失踪车队",
+      "condition": "深红公司入队前，去森林调查失踪的补给车队。",
+      "source": "中文表编号 01906、02504",
+      "faction": "",
+      "match": "locale",
+      "repeat": false,
+      "needs": []
+    },
+    {
+      "id": "vendetta",
+      "name": "反击",
+      "condition": "调查森林补给车队后的战斗任务。",
+      "source": "中文表编号 01908、02505",
+      "faction": "",
+      "match": "locale",
+      "repeat": false,
+      "needs": []
+    },
+    {
+      "id": "retrieve_the_briefcase",
+      "name": "取回公文包",
+      "condition": "深红公司入队前，工业区港口东南角。",
+      "source": "中文表编号 02107、02507",
+      "faction": "",
+      "match": "locale",
+      "repeat": false,
+      "needs": [
+        {
+          "item": "quest_crimson_equipment_bag",
+          "count": 1,
+          "note": "带回装着电子元件的任务公文包。"
+        }
+      ]
+    },
+    {
+      "id": "find_the_hunter",
+      "name": "寻找猎人",
+      "condition": "深红公司入队前，森林村庄北边。",
+      "source": "中文表编号 02116、02511",
+      "faction": "",
+      "match": "locale",
+      "repeat": false,
+      "needs": [
+        {
+          "item": "quest_retrieve_document_village",
+          "count": 1,
+          "note": "搜猎人遗体，带回对应文件。"
+        }
+      ]
+    },
+    {
+      "id": "retrieve_the_documents",
+      "name": "取回文件",
+      "condition": "深红公司入队前，森林村庄警察局。",
+      "source": "中文表编号 02086、02508、02743",
+      "faction": "",
+      "match": "locale",
+      "repeat": false,
+      "needs": [
+        {
+          "item": "quest_document_2",
+          "count": 1,
+          "note": "处理拉扎尔后取回另一份绝密文件。"
+        }
+      ]
+    },
+    {
+      "id": "find_convoy_ga",
+      "name": "意外袭击",
+      "condition": "绿军入队后，调查沼泽遇袭车队。",
+      "source": "中文表编号 02114、02487、02518",
+      "faction": "Green Army",
+      "match": "save",
+      "repeat": false,
+      "needs": []
+    },
+    {
+      "id": "retaliation",
+      "name": "以牙还牙",
+      "condition": "绿军，车队事件后的报复行动。",
+      "source": "中文表编号 01961、02502",
+      "faction": "Green Army",
+      "match": "locale",
+      "repeat": false,
+      "needs": []
+    },
+    {
+      "id": "building_an_outpost",
+      "name": "建立前哨站",
+      "condition": "绿军，报复行动后前往工业区港口西侧。",
+      "source": "中文表编号 02099、02488",
+      "faction": "Green Army",
+      "match": "locale",
+      "repeat": false,
+      "needs": [
+        {
+          "item": "quest_concrete_bag",
+          "count": 1,
+          "note": "在混凝土块附近找任务箱。工业区日常水泥箱另算。"
+        }
+      ]
+    },
+    {
+      "id": "find_the_cctv_cameras",
+      "name": "寻找监控摄像头",
+      "condition": "绿军，在地堡拆除三处摄像头。无需提前买摄像头。",
+      "source": "中文表编号 02104、02499、02519、02520、02521",
+      "faction": "Green Army",
+      "match": "locale",
+      "repeat": false,
+      "needs": []
+    },
+    {
+      "id": "eliminate_the_spy",
+      "name": "铲除内鬼",
+      "condition": "绿军，临时营地调查弗拉索夫。",
+      "source": "中文表编号 02111、02493",
+      "faction": "Green Army",
+      "match": "locale",
+      "repeat": false,
+      "needs": [
+        {
+          "item": "quest_dogtag_spy",
+          "count": 1,
+          "note": "带回其身份牌。"
+        }
+      ]
+    },
+    {
+      "id": "mall_s_outpost",
+      "name": "商场前哨站",
+      "condition": "绿军，调查商场超市装卸区南侧。",
+      "source": "中文表编号 02094、02498、02522",
+      "faction": "Green Army",
+      "match": "locale",
+      "repeat": false,
+      "needs": []
+    },
+    {
+      "id": "trucks_and_generator",
+      "name": "卡车和发电机",
+      "condition": "绿军，选定商场前哨站后。",
+      "source": "中文表编号 02093、02500、02523、02524",
+      "faction": "Green Army",
+      "match": "locale",
+      "repeat": false,
+      "needs": [
+        {
+          "item": "gps_marker",
+          "count": 2,
+          "note": "商场东北发电机、地下停车场卡车各放一个。放过的点不用再备。"
+        }
+      ]
+    },
+    {
+      "id": "eliminate_the_assassins",
+      "name": "干掉杀手",
+      "condition": "绿军，商场战斗任务。",
+      "source": "中文表编号 02102、02494、02554、02555、02556",
+      "faction": "Green Army",
+      "match": "locale",
+      "repeat": false,
+      "needs": []
+    },
+    {
+      "id": "police_station_documents",
+      "name": "警察局文件",
+      "condition": "绿军，扎科夫前哨站建立后。",
+      "source": "中文表编号 02814、02747",
+      "faction": "Green Army",
+      "match": "locale",
+      "repeat": false,
+      "needs": [
+        {
+          "item": "quest_documents_police_station",
+          "count": 1,
+          "note": "取回扎科夫警察局文件，区别于日常文件。"
+        }
+      ]
+    },
+    {
+      "id": "need_for_gasoline",
+      "name": "急需汽油",
+      "condition": "绿军，寻找扎科夫加油站。无需事先囤汽油。",
+      "source": "中文表编号 02815、02816、02817",
+      "faction": "Green Army",
+      "match": "locale",
+      "repeat": false,
+      "needs": []
+    },
+    {
+      "id": "the_war_ga",
+      "name": "战争",
+      "condition": "绿军后期冲突。",
+      "source": "中文表编号 02090、02491 · roaming.json",
+      "faction": "Green Army",
+      "match": "save",
+      "repeat": false,
+      "needs": []
+    },
+    {
+      "id": "the_cctv_camera",
+      "name": "监控摄像头",
+      "condition": "深红公司，入队后去绿军地堡区。",
+      "source": "中文表编号 02100、02128、02071",
+      "faction": "Crimson Corporation",
+      "match": "locale",
+      "repeat": false,
+      "needs": [
+        {
+          "item": "camera_crimson_quest",
+          "count": 1,
+          "note": "在架子附近放置任务摄像头。"
+        }
+      ]
+    },
+    {
+      "id": "high_profile_targets",
+      "name": "重点打击",
+      "condition": "深红公司，针对绿军士官的战斗任务。",
+      "source": "中文表编号 02106、02496",
+      "faction": "Crimson Corporation",
+      "match": "locale",
+      "repeat": false,
+      "needs": []
+    },
+    {
+      "id": "green_army_outpost",
+      "name": "绿军前哨站",
+      "condition": "深红公司，侦察临时营地的绿军前哨站。",
+      "source": "中文表编号 02113、02497、02540",
+      "faction": "Crimson Corporation",
+      "match": "locale",
+      "repeat": false,
+      "needs": [
+        {
+          "item": "gps_marker",
+          "count": 1,
+          "note": "在前哨站完成定位。"
+        }
+      ]
+    },
+    {
+      "id": "the_missing_spy",
+      "name": "失踪内鬼",
+      "condition": "深红公司，到沼泽寻找间谍。",
+      "source": "中文表编号 02091、02492、02541",
+      "faction": "Crimson Corporation",
+      "match": "locale",
+      "repeat": false,
+      "needs": []
+    },
+    {
+      "id": "monitoring_p_1",
+      "name": "监视",
+      "condition": "深红公司，找到间谍后部署监控。",
+      "source": "中文表编号 02098、02490、02542、02543、02544",
+      "faction": "Crimson Corporation",
+      "match": "locale",
+      "repeat": false,
+      "needs": [
+        {
+          "item": "quest_transmitter",
+          "count": 3,
+          "note": "商场正门、东门附近和地下停车场的监控室各放一个。"
+        }
+      ]
+    },
+    {
+      "id": "monitoring_p_2",
+      "name": "天罗地网",
+      "condition": "深红公司，商场 Keri 鞋店。",
+      "source": "中文表编号 02103、02501",
+      "faction": "Crimson Corporation",
+      "match": "locale",
+      "repeat": false,
+      "needs": [
+        {
+          "item": "camera_crimson_quest",
+          "count": 1,
+          "note": "在鞋店装监控，以任务栏为准。"
+        }
+      ]
+    },
+    {
+      "id": "raid_the_outpost",
+      "name": "突袭前哨站",
+      "condition": "深红公司，处理商场的绿军前哨站。",
+      "source": "中文表编号 02110、02546",
+      "faction": "Crimson Corporation",
+      "match": "locale",
+      "repeat": false,
+      "needs": []
+    },
+    {
+      "id": "fire_station_documents",
+      "name": "消防站文件",
+      "condition": "深红公司，扎科夫前哨站建立后。",
+      "source": "中文表编号 02813、02748、02987",
+      "faction": "Crimson Corporation",
+      "match": "locale",
+      "repeat": false,
+      "needs": [
+        {
+          "item": "quest_documents_fire_station",
+          "count": 1,
+          "note": "取回扎科夫消防站文件，区别于日常文件。"
+        }
+      ]
+    },
+    {
+      "id": "health_emergency",
+      "name": "医疗用品告急",
+      "condition": "深红公司，寻找扎科夫药店入口。无需交医疗用品。",
+      "source": "中文表编号 02818、02749、02750",
+      "faction": "Crimson Corporation",
+      "match": "locale",
+      "repeat": false,
+      "needs": []
+    },
+    {
+      "id": "the_war_cc",
+      "name": "战争",
+      "condition": "深红公司后期冲突。",
+      "source": "中文表编号 02090、02489 · roaming.json",
+      "faction": "Crimson Corporation",
+      "match": "save",
+      "repeat": false,
+      "needs": []
+    },
+    {
+      "id": "new_equipment_ga",
+      "name": "新装备",
+      "condition": "绿军，前往商场枪店。",
+      "source": "中文表编号 02095、02495 · barter.json",
+      "faction": "Green Army",
+      "match": "locale",
+      "repeat": false,
+      "needs": [
+        {
+          "item": "quest_retrieve_equipment_ga",
+          "count": 1,
+          "note": "只取绿军任务的装备箱。"
+        }
+      ]
+    },
+    {
+      "id": "new_equipment_cc",
+      "name": "新装备",
+      "condition": "深红公司，前往商场枪店。",
+      "source": "中文表编号 02095、02495 · barter.json",
+      "faction": "Crimson Corporation",
+      "match": "locale",
+      "repeat": false,
+      "needs": [
+        {
+          "item": "quest_retrieve_equipment_cc",
+          "count": 1,
+          "note": "只取深红公司任务的装备箱。"
+        }
+      ]
+    },
+    {
+      "id": "zakov_outpost",
+      "name": "扎科夫前哨站",
+      "condition": "绿军或深红公司，抵达扎科夫后按所属阵营接一次。",
+      "source": "中文表编号 02819、02744、02745、02746",
+      "faction": "",
+      "match": "locale",
+      "repeat": false,
+      "needs": [
+        {
+          "item": "gps_marker",
+          "count": 1,
+          "note": "城市东南工地中心放一个，两个阵营不要重复累计。"
+        }
+      ]
+    },
+    {
+      "id": "nw_line_to_the_plant",
+      "name": "通往电厂的铁路",
+      "condition": "酒保，前往电厂郊外的检修线。",
+      "source": "中文表编号 04548、04550、05943",
+      "faction": "",
+      "match": "save",
+      "repeat": false,
+      "needs": [
+        {
+          "item": "nw_expedition_manifest",
+          "count": 1,
+          "note": "带回侧线附近探险队营地的清单。"
+        }
+      ]
+    },
+    {
+      "id": "nw_cold_storage",
+      "name": "冰冻货箱",
+      "condition": "郊外重复委托，每次独立结算。",
+      "source": "中文表编号 04551、04553、05944",
+      "faction": "",
+      "match": "locale",
+      "repeat": true,
+      "needs": [
+        {
+          "item": "nw_sealed_cargo",
+          "count": 1,
+          "note": "每次取一箱，位置会变。"
+        }
+      ]
+    },
+    {
+      "id": "nw_dead_air",
+      "name": "无声电波",
+      "condition": "在郊外修复水库边中继小屋。",
+      "source": "中文表编号 04561、04562、04571",
+      "faction": "",
+      "match": "locale",
+      "repeat": false,
+      "needs": [
+        {
+          "item": "nw_relay_board",
+          "count": 1,
+          "note": "货场车间找备件，安装到机架。"
+        }
+      ]
+    },
+    {
+      "id": "nw_the_fisherman",
+      "name": "渔夫",
+      "condition": "郊外水库冰面营地。",
+      "source": "中文表编号 04563、04564、04573",
+      "faction": "",
+      "match": "locale",
+      "repeat": false,
+      "needs": [
+        {
+          "item": "nw_fisherman_tin",
+          "count": 1,
+          "note": "从渔夫处取回铁皮罐。"
+        }
+      ]
+    },
+    {
+      "id": "nw_naughty_list",
+      "name": "坏孩子名单",
+      "condition": "郊外坎卜斯首次委托。",
+      "source": "中文表编号 04565、04566、04575",
+      "faction": "",
+      "match": "locale",
+      "repeat": false,
+      "needs": [
+        {
+          "item": "nw_krampus_bell",
+          "count": 1,
+          "note": "首次要交铃铛。后续「狩猎」不再收铃铛。"
+        }
+      ]
+    },
+    {
+      "id": "nw_krampus_hunt",
+      "name": "狩猎",
+      "condition": "重复狩猎，只要求击杀并撤离，铃铛和角归玩家。",
+      "source": "中文表编号 06225、06226",
+      "faction": "",
+      "match": "locale",
+      "repeat": true,
+      "needs": []
+    },
+    {
+      "id": "nw_liquidators_roll",
+      "name": "清理人名册",
+      "condition": "郊外围墙附近的清理人墓地。",
+      "source": "中文表编号 06235、06236、06237",
+      "faction": "",
+      "match": "locale",
+      "repeat": false,
+      "needs": [
+        {
+          "item": "nw_dosimeter_tag",
+          "count": 3,
+          "note": "收集三块剂量计牌。"
+        }
+      ]
+    },
+    {
+      "id": "nw_ice_cores",
+      "name": "冰封之物",
+      "condition": "郊外水库冰钓洞，按次交付。",
+      "source": "中文表编号 06239、06240、06241",
+      "faction": "",
+      "match": "locale",
+      "repeat": true,
+      "needs": [
+        {
+          "item": "nw_ice_core",
+          "count": 2,
+          "note": "每次带两根冰芯。"
+        }
+      ]
+    },
+    {
+      "id": "ud_lost_puppy",
+      "name": "小逃兵",
+      "condition": "Underdogs 扩展。带回一只任务指定的幼犬，品种以 PDA 为准。",
+      "match": "save",
+      "repeat": false,
+      "faction": "",
+      "source": "Underdogs/dlc.json · strings.chinese_simplified.quest_puppy_text",
+      "needs": []
+    },
+    {
+      "id": "ud_nina_delivery",
+      "name": "给妮娜的货",
+      "condition": "Underdogs 扩展。带回工业区码头两台起重机之间的手提箱。",
+      "match": "save",
+      "repeat": false,
+      "faction": "",
+      "source": "Underdogs/dlc.json · strings.chinese_simplified.quest_delivery_text",
+      "needs": []
+    }
+  ]
+}
